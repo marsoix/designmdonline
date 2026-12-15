@@ -1,0 +1,1091 @@
+<!doctype html>
+<html lang="en" data-theme="light" class="is-detail">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CircleCI Design System &amp; DESIGN.md — design-md.online</title>
+  <meta name="description" content="CI/CD platform. Cool-grey bands with deep navy panels, light Inter headlines. 27 colors, the type ramp and components. Copy or download the DESIGN.md.">
+  <link rel="canonical" href="https://design-md.online/design/circleci/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#f4efe4">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="design-md.online">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="CircleCI Design System &amp; DESIGN.md — design-md.online">
+  <meta property="og:description" content="CI/CD platform. Cool-grey bands with deep navy panels, light Inter headlines. 27 colors, the type ramp and components. Copy or download the DESIGN.md.">
+  <meta property="og:url" content="https://design-md.online/design/circleci/">
+  <meta property="og:image" content="https://design-md.online/assets/og.png">
+  <meta property="og:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CircleCI Design System &amp; DESIGN.md — design-md.online">
+  <meta name="twitter:description" content="CI/CD platform. Cool-grey bands with deep navy panels, light Inter headlines. 27 colors, the type ramp and components. Copy or download the DESIGN.md.">
+  <meta name="twitter:image" content="https://design-md.online/assets/og.png">
+  <meta name="twitter:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://design-md.online/design/circleci/#design-md","name":"CircleCI DESIGN.md","description":"CI/CD platform. Cool-grey bands with deep navy panels, light Inter headlines","url":"https://design-md.online/design/circleci/","codeSampleType":"text/markdown","programmingLanguage":"Markdown","about":{"@type":"Thing","name":"Backend, Database & DevOps"},"isPartOf":{"@id":"https://design-md.online/#website"},"publisher":{"@type":"Organization","name":"design-md.online","url":"https://design-md.online/"},"encoding":{"@type":"MediaObject","contentUrl":"https://design-md.online/design/circleci/DESIGN.md","encodingFormat":"text/markdown"},"keywords":"CircleCI, design system, DESIGN.md, Backend, Database & DevOps, Inter, Inter"},{"@type":"BreadcrumbList","@id":"https://design-md.online/design/circleci/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Index","item":"https://design-md.online/"},{"@type":"ListItem","position":2,"name":"Backend, Database & DevOps","item":"https://design-md.online/category/backend-database-and-devops/"},{"@type":"ListItem","position":3,"name":"CircleCI","item":"https://design-md.online/design/circleci/"}]}]}</script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("adm-theme");
+        var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.dataset.theme = theme;
+      } catch (error) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+        <span class="brand-type">design-md<span class="brand-dot">.</span>online</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/#collection">Library</a><a href="/#how">How it works</a><a href="/about/">About</a>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-sun"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg></span>
+          <span class="theme-moon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg></span>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="menu-open"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+          <span class="menu-close"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </header><main id="main">
+  <div class="detail container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Index</a><span>/</span>
+      <a href="/category/backend-database-and-devops/">Backend, Database &amp; DevOps</a><span>/</span>
+      <span aria-current="page">CircleCI</span>
+    </nav>
+
+    <header class="detail-head">
+      <div class="detail-kicker">
+        <a class="kicker-category" href="/category/backend-database-and-devops/">Backend, Database &amp; DevOps</a>
+        <span class="kicker-dot"></span>
+        <span>Light theme</span>
+        <span class="kicker-dot"></span>
+        <span>No. 088 / 334</span>
+      </div>
+      <div class="detail-head-grid">
+        <div class="detail-title">
+          <h1>CircleCI</h1>
+          <p class="detail-tagline">CI/CD platform. Cool-grey bands with deep navy panels, light Inter headlines</p>
+          <div class="detail-badges">
+            <span class="badge"><i class="badge-swatch" style="background:#f4f6f9;border-color:#d7dbe3"></i>#f4f6f9</span>
+            <span class="badge"><i class="badge-swatch" style="background:#00db75;border-color:transparent"></i>#00db75</span>
+            <span class="badge">27 colors</span>
+            <span class="badge">19 type styles</span>
+            <span class="badge">16px radius</span>
+          </div>
+        </div>
+        <aside class="use-card">
+          <p class="aside-label">Use this system</p>
+          <div class="action-list">
+            <button class="action-btn action-btn-primary" type="button" data-copy-url="/design/circleci/DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy DESIGN.md</button>
+            <a class="action-btn" href="/design/circleci/DESIGN.md" download="circleci-DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></svg> Download file</a>
+            <a class="action-btn" href="#document"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Zm0 0v5h5"/></svg> Read the document</a>
+          </div>
+          <p class="action-note">Drop it in your project root, then tell your agent to read it before writing UI.</p>
+        </aside>
+      </div>
+    </header>
+
+    <nav class="identity-nav" aria-label="Jump to tokens">
+      <a href="#palette"><span>Palette</span><b>27 colors</b></a>
+      <a href="#typography"><span>Typography</span><b>19 styles</b></a>
+      <a href="#shape"><span>Shape &amp; space</span><b>16px radius</b></a>
+      <a href="#document"><span>DESIGN.md</span><b>Copy · Download</b></a>
+    </nav>
+
+    <section class="specimen-section" aria-label="Live specimen">
+      
+  <div class="specimen-stage">
+    <div class="specimen-browser">
+      <div class="demo-chrome">
+        <span class="demo-traffic"><i></i><i></i><i></i></span>
+        <span class="demo-url"><span class="demo-lock"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Zm0 0v5h5"/></svg></span>circleci<b>/design</b></span>
+        <span class="demo-live"><i></i>Light theme</span>
+      </div>
+      <div class="specimen-body">
+        
+  <div class="mini mini-large" style="--s-canvas:#f4f6f9;--s-ink:#161616;--s-primary:#00db75;--s-on-primary:#005700;--s-surface:#ffffff;--s-line:#d7dbe3;--s-muted:#030303;--s-aa:#009952;--s-accent:#005700;--s-radius:16px;--s-font-display:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+    <div class="mini-nav">
+      <span class="mini-brand"><span class="mini-logo">C</span><span class="mini-wordmark">CircleCI</span></span>
+      <span class="mini-links"><span>Product</span><span>Company</span><span>Pricing</span></span>
+      <span class="mini-pill">Get started</span>
+    </div>
+    <div class="mini-hero">
+      <div class="mini-copy">
+        <span class="mini-eyebrow">Backend, Database &amp; DevOps</span>
+        <div class="mini-title" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:64px;font-weight:500;line-height:1.2;letter-spacing:0">Infrastructure, made legible.</div>
+        <p class="mini-text">CI/CD platform. Cool-grey bands with deep navy panels, light Inter headlines</p>
+        <div class="mini-actions">
+          <span class="mini-btn mini-btn-solid">Start building</span>
+          <span class="mini-btn mini-btn-ghost">Documentation</span>
+        </div>
+      </div>
+      <div class="mini-specimen">
+        <div class="mini-specimen-top"><span>Type specimen</span><span>Display</span></div>
+        <div class="mini-aa" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</div>
+        <div class="mini-specimen-meta"><span>Inter</span><span>71px</span></div>
+        <div class="mini-swatch-row"><i style="background:#00db75" title="Primary #00db75"></i><i style="background:#005700" title="On Primary #005700"></i><i style="background:#48a35a" title="Primary Edge #48a35a"></i><i style="background:#00f583" title="Primary Glow #00f583"></i><i style="background:#00b35f" title="Arrow Green #00b35f"></i></div>
+      </div>
+    </div>
+    <div class="mini-foot">
+      <span class="mini-foot-item"><i style="background:#00db75"></i>#00db75</span>
+      <span class="mini-foot-item">27 color tokens</span>
+      <span class="mini-foot-item">19 type styles</span>
+      <span class="mini-foot-item">16px radius</span>
+    </div>
+  </div>
+      </div>
+    </div>
+    <aside class="specimen-aside" style="--s-canvas:#f4f6f9;--s-ink:#161616;--s-primary:#00db75;--s-on-primary:#005700;--s-surface:#ffffff;--s-line:#d7dbe3;--s-muted:#030303;--s-aa:#009952;--s-accent:#005700;--s-radius:16px;--s-font-display:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      <div class="aside-block">
+        <span class="aside-label">Core palette</span>
+        <div class="aside-palette">
+          
+            <span class="aside-swatch">
+              <i style="background:#00db75"></i>
+              <span><b>Primary</b><code>#00db75</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#005700"></i>
+              <span><b>On Primary</b><code>#005700</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#48a35a"></i>
+              <span><b>Primary Edge</b><code>#48a35a</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#00f583"></i>
+              <span><b>Primary Glow</b><code>#00f583</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#00b35f"></i>
+              <span><b>Arrow Green</b><code>#00b35f</code></span>
+            </span>
+        </div>
+      </div>
+      <div class="aside-block">
+        <span class="aside-label">Display face</span>
+        <p class="aside-face" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Inter</p>
+        <p class="aside-note">71px · 500 weight</p>
+      </div>
+      <div class="aside-block">
+        <span class="aside-label">Shape</span>
+        <div class="aside-shape-row">
+          <span class="aside-shape" style="border-radius:16px"></span>
+          <span class="aside-note">16px base radius</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+    </section>
+
+    <section class="token-section" id="palette">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">01</span>
+      <p class="eyebrow">Color</p>
+    </div>
+    <h2>Palette <em>&amp; roles.</em></h2>
+    <p class="section-lead">27 tokens extracted from the file. Ratios shown against the light canvas.</p>
+  </div>
+      
+  <div class="swatch-grid">
+    
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#00db75;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.7:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Primary</span>
+            <code>#00db75</code>
+            <span class="swatch-role">Brand · primary</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#005700;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">8.2:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">On Primary</span>
+            <code>#005700</code>
+            <span class="swatch-role">Text · on-primary</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#48a35a;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">2.9:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Primary Edge</span>
+            <code>#48a35a</code>
+            <span class="swatch-role">Brand · primary-edge</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#00f583;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.3:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Primary Glow</span>
+            <code>#00f583</code>
+            <span class="swatch-role">Brand · primary-glow</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#00b35f;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">2.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Arrow Green</span>
+            <code>#00b35f</code>
+            <span class="swatch-role">Brand · arrow-green</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#0055ff;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">5.2:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Accent Blue</span>
+            <code>#0055ff</code>
+            <span class="swatch-role">Brand · accent-blue</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#f4f6f9;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Canvas</span>
+            <code>#f4f6f9</code>
+            <span class="swatch-role">Surface · canvas</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffffff;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Surface</span>
+            <code>#ffffff</code>
+            <span class="swatch-role">Surface · surface</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#d7dbe3;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.3:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Hairline</span>
+            <code>#d7dbe3</code>
+            <span class="swatch-role">Border · hairline</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#1c273a;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">13.8:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Navy</span>
+            <code>#1c273a</code>
+            <span class="swatch-role">Token · navy</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#2e3c52;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">10.3:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Slate</span>
+            <code>#2e3c52</code>
+            <span class="swatch-role">Token · slate</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#3d4f6c;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">7.7:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Slate Light</span>
+            <code>#3d4f6c</code>
+            <span class="swatch-role">Token · slate-light</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#4b6286;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">5.7:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Slate Edge</span>
+            <code>#4b6286</code>
+            <span class="swatch-role">Token · slate-edge</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#273244;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">11.9:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Code Field</span>
+            <code>#273244</code>
+            <span class="swatch-role">Token · code-field</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#161616;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">16.7:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Ink</span>
+            <code>#161616</code>
+            <span class="swatch-role">Text · ink</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#343434;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">11.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Ink Muted</span>
+            <code>#343434</code>
+            <span class="swatch-role">Text · ink-muted</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#fafafa;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">On Dark</span>
+            <code>#fafafa</code>
+            <span class="swatch-role">Token · on-dark</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#b7bbc0;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.8:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">On Dark Muted</span>
+            <code>#b7bbc0</code>
+            <span class="swatch-role">Text · on-dark-muted</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#6b7284;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">4.4:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Arrow Disabled</span>
+            <code>#6b7284</code>
+            <span class="swatch-role">Token · arrow-disabled</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#85d69c;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.6:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Badge Green</span>
+            <code>#85d69c</code>
+            <span class="swatch-role">Brand · badge-green</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#003d00;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">11.6:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Badge Green Ink</span>
+            <code>#003d00</code>
+            <span class="swatch-role">Text · badge-green-ink</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#75cdff;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.6:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Badge Blue</span>
+            <code>#75cdff</code>
+            <span class="swatch-role">Brand · badge-blue</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#00337a;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">11.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Badge Blue Ink</span>
+            <code>#00337a</code>
+            <span class="swatch-role">Text · badge-blue-ink</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#f5b9b2;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.6:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Badge Coral</span>
+            <code>#f5b9b2</code>
+            <span class="swatch-role">Brand · badge-coral</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#7a0000;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">10.6:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Badge Coral Ink</span>
+            <code>#7a0000</code>
+            <span class="swatch-role">Text · badge-coral-ink</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#fff9e6;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Badge Cream</span>
+            <code>#fff9e6</code>
+            <span class="swatch-role">Surface · badge-cream</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#4d2500;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">12.3:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Badge Cream Ink</span>
+            <code>#4d2500</code>
+            <span class="swatch-role">Surface · badge-cream-ink</span>
+          </div>
+        </div>
+  </div>
+    </section>
+
+    <section class="token-section" id="typography">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">02</span>
+      <p class="eyebrow">Typography</p>
+    </div>
+    <h2>The type <em>ramp.</em></h2>
+    <p class="section-lead">Families, sizes, weights and tracking exactly as specified. Local faces fall back to the closest system stack.</p>
+  </div>
+      
+  <div class="type-families">
+    <span class="type-family">Space Grotesk<em>Google</em></span><span class="type-family">Inter<em>Google</em></span><span class="type-family">Space Mono<em>Google</em></span>
+  </div>
+  <div class="type-list">
+    
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Display</span>
+            <span class="type-specs">Inter · 71px · 500 / 1.2 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:60px;font-weight:500;line-height:1.2;letter-spacing:0">Build something worth remembering.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Heading Lg</span>
+            <span class="type-specs">Inter · 32px · 400 / 1.3 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:32px;font-weight:400;line-height:1.3;letter-spacing:0">Clarity at every scale.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Body</span>
+            <span class="type-specs">Inter · 16px · 400 / 1.5 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:16px;font-weight:400;line-height:1.5;letter-spacing:0">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Body Lg</span>
+            <span class="type-specs">Inter · 18px · 400 / 1.6 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:18px;font-weight:400;line-height:1.6;letter-spacing:0">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Menu Label</span>
+            <span class="type-specs">Inter · 20px · 500 / 1.5 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:20px;font-weight:500;line-height:1.5;letter-spacing:0">A small detail, considered.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Code</span>
+            <span class="type-specs">Space Mono · 13px · 400 / 1.625 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Space Mono&quot;, ui-monospace, &quot;SFMono-Regular&quot;, Menlo, Consolas, monospace;font-size:13px;font-weight:400;line-height:1.625;letter-spacing:0">const system = &quot;design&quot;;</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Wordmark</span>
+            <span class="type-specs">Space Grotesk · 170px · 700 / 1.12 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Space Grotesk&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:60px;font-weight:700;line-height:1.12;letter-spacing:0">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Stat</span>
+            <span class="type-specs">Space Grotesk · 57px · 500 / 1.3 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Space Grotesk&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:57px;font-weight:500;line-height:1.3;letter-spacing:0">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Heading Xl</span>
+            <span class="type-specs">Inter · 57px · 400 / 1.3 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:57px;font-weight:400;line-height:1.3;letter-spacing:0">Clarity at every scale.</p>
+        </div>
+  </div>
+    </section>
+
+    <section class="token-section" id="shape">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">03</span>
+      <p class="eyebrow">Shape &amp; space</p>
+    </div>
+    <h2>Radii <em>&amp; rhythm.</em></h2>
+    <p class="section-lead">The geometry and spacing scale that give the system its physical feel.</p>
+  </div>
+      <div class="shape-grid">
+        <div class="shape-block">
+          <h3 class="mini-heading">Corner radii</h3>
+          
+  <div class="radius-grid">
+    
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:0px"></span>
+        <span class="radius-meta"><b>None</b><code>0px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:6px"></span>
+        <span class="radius-meta"><b>Xs</b><code>6px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:8px"></span>
+        <span class="radius-meta"><b>Sm</b><code>8px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:16px"></span>
+        <span class="radius-meta"><b>Lg</b><code>16px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:9999px"></span>
+        <span class="radius-meta"><b>Full</b><code>9999px</code></span>
+      </div>
+  </div>
+        </div>
+        <div class="shape-block">
+          <h3 class="mini-heading">Spacing scale</h3>
+          
+  <div class="spacing-list">
+    
+      <div class="spacing-row">
+        <code class="spacing-value">4px</code>
+        <span class="spacing-bar"><i style="width:3.571428571428571%"></i></span>
+        <span class="spacing-name">Xxs</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">8px</code>
+        <span class="spacing-bar"><i style="width:7.142857142857142%"></i></span>
+        <span class="spacing-name">Xs</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">12px</code>
+        <span class="spacing-bar"><i style="width:10.714285714285714%"></i></span>
+        <span class="spacing-name">Sm</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">16px</code>
+        <span class="spacing-bar"><i style="width:14.285714285714285%"></i></span>
+        <span class="spacing-name">Md</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">24px</code>
+        <span class="spacing-bar"><i style="width:21.428571428571427%"></i></span>
+        <span class="spacing-name">Lg</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">32px</code>
+        <span class="spacing-bar"><i style="width:28.57142857142857%"></i></span>
+        <span class="spacing-name">Xl</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">48px</code>
+        <span class="spacing-bar"><i style="width:42.857142857142854%"></i></span>
+        <span class="spacing-name">Xxl</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">64px</code>
+        <span class="spacing-bar"><i style="width:57.14285714285714%"></i></span>
+        <span class="spacing-name">Gutter</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">112px</code>
+        <span class="spacing-bar"><i style="width:100%"></i></span>
+        <span class="spacing-name">Section</span>
+      </div>
+  </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="doc-block" id="document">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">04</span>
+      <p class="eyebrow">The source</p>
+    </div>
+    <h2>Read the <em>file.</em></h2>
+    <p class="section-lead">The complete DESIGN.md behind CircleCI, rendered for reading — or copy the raw Markdown for your agent.</p>
+  </div>
+      <div class="doc-toolbar">
+        <div class="doc-tabs" role="tablist" aria-label="Document view">
+          <button type="button" class="doc-tab is-active" role="tab" aria-selected="true" data-doc-tab="preview">Rendered</button>
+          <button type="button" class="doc-tab" role="tab" aria-selected="false" data-doc-tab="raw">Raw Markdown</button>
+          <button type="button" class="doc-tab" role="tab" aria-selected="false" data-doc-tab="prompt">Agent prompt</button>
+        </div>
+        <div class="doc-toolbar-actions">
+          <button class="copy-btn" type="button" data-copy-url="/design/circleci/DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Copy file</span></button>
+          <a class="copy-btn" href="/design/circleci/DESIGN.md" download="circleci-DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></svg><span>Download</span></a>
+        </div>
+      </div>
+      <div class="doc-layout">
+        
+  <aside class="doc-toc">
+    <div class="toc-sticky">
+      <span class="aside-label">On this page</span>
+      <nav aria-label="Document contents">
+        <a href="#overview" data-toc-link class="toc-depth-2">Overview</a><a href="#colors" data-toc-link class="toc-depth-2">Colors</a><a href="#brand-accent" data-toc-link class="toc-depth-3">Brand &amp; Accent</a><a href="#surface" data-toc-link class="toc-depth-3">Surface</a><a href="#text" data-toc-link class="toc-depth-3">Text</a><a href="#semantic" data-toc-link class="toc-depth-3">Semantic</a><a href="#brand-gradient" data-toc-link class="toc-depth-3">Brand Gradient</a><a href="#typography" data-toc-link class="toc-depth-2">Typography</a><a href="#font-family" data-toc-link class="toc-depth-3">Font Family</a><a href="#hierarchy" data-toc-link class="toc-depth-3">Hierarchy</a><a href="#principles" data-toc-link class="toc-depth-3">Principles</a><a href="#layout" data-toc-link class="toc-depth-2">Layout</a><a href="#spacing-system" data-toc-link class="toc-depth-3">Spacing System</a><a href="#grid-container" data-toc-link class="toc-depth-3">Grid &amp; Container</a><a href="#whitespace-philosophy" data-toc-link class="toc-depth-3">Whitespace Philosophy</a><a href="#responsive-strategy" data-toc-link class="toc-depth-3">Responsive Strategy</a><a href="#elevation-depth" data-toc-link class="toc-depth-2">Elevation &amp; Depth</a><a href="#decorative-depth" data-toc-link class="toc-depth-3">Decorative Depth</a><a href="#shapes" data-toc-link class="toc-depth-2">Shapes</a><a href="#border-radius-scale" data-toc-link class="toc-depth-3">Border Radius Scale</a><a href="#photography-geometry" data-toc-link class="toc-depth-3">Photography Geometry</a><a href="#components" data-toc-link class="toc-depth-2">Components</a><a href="#buttons" data-toc-link class="toc-depth-3">Buttons</a><a href="#cards-containers" data-toc-link class="toc-depth-3">Cards &amp; Containers</a><a href="#inputs-forms" data-toc-link class="toc-depth-3">Inputs &amp; Forms</a><a href="#navigation" data-toc-link class="toc-depth-3">Navigation</a><a href="#signature-components" data-toc-link class="toc-depth-3">Signature Components</a><a href="#do-s-and-don-ts" data-toc-link class="toc-depth-2">Do&#39;s and Don&#39;ts</a><a href="#do" data-toc-link class="toc-depth-3">Do</a><a href="#don-t" data-toc-link class="toc-depth-3">Don&#39;t</a>
+      </nav>
+    </div>
+  </aside>
+        <div class="doc-main">
+          <div class="doc-pane is-active" data-doc-pane="preview">
+            <article class="prose"><h2 id="overview">Overview<a class="heading-anchor" href="#overview" aria-label="Link to Overview">#</a></h2>
+<p>CircleCI&#39;s marketing site reads like a calm engineering console. Pages sit on a cool off-white <span class="tok-inline"><span class="tok-inline-dot" style="background:#f4f6f9"></span><code>{colors.canvas}</code></span> (#f4f6f9) with white 16px-cornered cards, and their weight comes from deep navy (<span class="tok-inline"><span class="tok-inline-dot" style="background:#1c273a"></span><code>{colors.navy}</code></span>, #1c273a) and slate (<span class="tok-inline"><span class="tok-inline-dot" style="background:#2e3c52"></span><code>{colors.slate}</code></span>, #2e3c52) panels: the hero card, the resource band, the closing CTA and the footer. The only saturated chrome is the mint-green pill (<span class="tok-inline"><span class="tok-inline-dot" style="background:#00db75"></span><code>{colors.primary}</code></span>, #00db75) with its dark-green label, so every &quot;Try for free&quot; and &quot;Sign up&quot; reads instantly.</p>
+<p>Type is almost entirely Inter, and most headlines run at weight 400 (&quot;Any app, deployed anywhere, at any scale&quot; at 57px), so the hierarchy feels light and technical. Two moments break that restraint: Space Grotesk at 170px bold spells lowercase prompts such as &quot;&gt;build the future&quot; edge to edge, and Space Mono sets the CLI snippet &quot;brew install circleci&quot;.</p>
+<p>Density is moderate. Sections breathe on 112px vertical padding inside a 1312px content column with 64px gutters, while comparison tables and FAQ lists on pricing pack rows tightly. Colour blocks run light → dark → light on every page: a pale hero or a navy hero card, canvas feature rows, a dark resource band, a slate wordmark CTA, then the navy footer that ends in a field of pixel bars.</p>
+<p><strong>Key Characteristics:</strong></p>
+<ul><li>Mint-green <span class="tok-inline"><span class="tok-inline-dot" style="background:#00db75"></span><code>{colors.primary}</code></span> pill with a <span class="tok-inline"><span class="tok-inline-dot" style="background:#005700"></span><code>{colors.on-primary}</code></span> label is the only filled brand CTA.</li><li>Pale <span class="tok-inline"><span class="tok-inline-dot" style="background:#f4f6f9"></span><code>{colors.canvas}</code></span> bands alternate with <span class="tok-inline"><span class="tok-inline-dot" style="background:#1c273a"></span><code>{colors.navy}</code></span> and <span class="tok-inline"><span class="tok-inline-dot" style="background:#2e3c52"></span><code>{colors.slate}</code></span> panels.</li><li>Inter at weight 400–500 for nearly all text; headlines stay light.</li><li>Space Grotesk 170px lowercase wordmarks (&quot;&gt;build the future&quot;, &quot;&gt;enable excellence&quot;) close every page.</li><li>16px <code>{rounded.lg}</code> corners on cards, rows, panels and media; pills everywhere else.</li><li>Electric <span class="tok-inline"><span class="tok-inline-dot" style="background:#0055ff"></span><code>{colors.accent-blue}</code></span> lives in pixel-block decorations, check badges and the hero card glow.</li><li>Colour-coded 10px badges (Report, Tutorial, Guide, Case study) label resource cards.</li></ul>
+<h2 id="colors">Colors<a class="heading-anchor" href="#colors" aria-label="Link to Colors">#</a></h2>
+<h3 id="brand-accent">Brand &amp; Accent<a class="heading-anchor" href="#brand-accent" aria-label="Link to Brand &amp; Accent">#</a></h3>
+<ul><li><strong>Mint Green</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#00db75"></span><code>{colors.primary}</code></span> — #00db75): fill of every primary pill: &quot;Sign up&quot;, &quot;Try for free&quot;, &quot;Start now&quot;, &quot;Start building for free&quot;; also the green pixel blocks beside &quot;CircleCI runs on credits&quot;.</li><li><strong>Forest Label</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#005700"></span><code>{colors.on-primary}</code></span> — #005700): label colour on every mint button.</li><li><strong>Button Edge</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#48a35a"></span><code>{colors.primary-edge}</code></span> — #48a35a): 1px border on mint buttons sitting on light bands.</li><li><strong>Glow Edge</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#00f583"></span><code>{colors.primary-glow}</code></span> — #00f583): 1px border on mint buttons sitting on navy or slate panels.</li><li><strong>Arrow Green</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#00b35f"></span><code>{colors.arrow-green}</code></span> — #00b35f): the small arrows after &quot;See full pricing list&quot;, &quot;Learn more&quot; and role-card links.</li><li><strong>Electric Blue</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#0055ff"></span><code>{colors.accent-blue}</code></span> — #0055ff): pixel-block decorations, circular check badges in the pricing comparison, the hero-card glow.</li></ul>
+<h3 id="surface">Surface<a class="heading-anchor" href="#surface" aria-label="Link to Surface">#</a></h3>
+<ul><li><strong>Canvas</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#f4f6f9"></span><code>{colors.canvas}</code></span> — #f4f6f9): page background of most bands and the header&#39;s bottom rule.</li><li><strong>Surface White</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span> — #ffffff): cards, table rows, the header, FAQ and white CTA sections.</li><li><strong>Hairline Grey</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#d7dbe3"></span><code>{colors.hairline}</code></span> — #d7dbe3): the light announcement bar and thin dividers.</li><li><strong>Navy</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#1c273a"></span><code>{colors.navy}</code></span> — #1c273a): hero card, pricing hero, &quot;Learn more&quot; band, footer.</li><li><strong>Slate</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#2e3c52"></span><code>{colors.slate}</code></span> — #2e3c52): wordmark CTA band, quote band, toggle track, dark secondary buttons, dark announcement bar.</li><li><strong>Slate Light</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#3d4f6c"></span><code>{colors.slate-light}</code></span> — #3d4f6c): secondary button fill inside the slate wordmark band.</li><li><strong>Slate Edge</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#4b6286"></span><code>{colors.slate-edge}</code></span> — #4b6286): 1px borders on slate buttons and the CLI field over navy.</li><li><strong>Code Field</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#273244"></span><code>{colors.code-field}</code></span> — #273244): the CLI command box inside the hero card.</li></ul>
+<h3 id="text">Text<a class="heading-anchor" href="#text" aria-label="Link to Text">#</a></h3>
+<ul><li><strong>Ink</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#161616"></span><code>{colors.ink}</code></span> — #161616): headlines, card titles, prices, FAQ questions.</li><li><strong>Body Ink</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#343434"></span><code>{colors.ink-muted}</code></span> — #343434): paragraph copy, nav links, table cells, the FAQ rules.</li><li><strong>On Dark</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#fafafa"></span><code>{colors.on-dark}</code></span> — #fafafa): paragraph copy and links on navy and slate.</li><li><strong>On Dark Muted</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#b7bbc0"></span><code>{colors.on-dark-muted}</code></span> — #b7bbc0): the &quot;macOS — Homebrew&quot; selector label and &quot;Or try it now with our CLI&quot;.</li><li><strong>Arrow Disabled</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#6b7284"></span><code>{colors.arrow-disabled}</code></span> — #6b7284): the inactive carousel arrow.</li></ul>
+<h3 id="semantic">Semantic<a class="heading-anchor" href="#semantic" aria-label="Link to Semantic">#</a></h3>
+<ul><li><strong>Badge Green</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#85d69c"></span><code>{colors.badge-green}</code></span> — #85d69c): &quot;New&quot;, &quot;Report&quot; and &quot;Tutorial&quot; badge fill.</li><li><strong>Badge Green Ink</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#003d00"></span><code>{colors.badge-green-ink}</code></span> — #003d00): label on green badges.</li><li><strong>Badge Blue</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#75cdff"></span><code>{colors.badge-blue}</code></span> — #75cdff): &quot;Blog post&quot; badge fill.</li><li><strong>Badge Blue Ink</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#00337a"></span><code>{colors.badge-blue-ink}</code></span> — #00337a): label on blue badges.</li><li><strong>Badge Coral</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#f5b9b2"></span><code>{colors.badge-coral}</code></span> — #f5b9b2): &quot;Guide&quot; badge fill.</li><li><strong>Badge Coral Ink</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#7a0000"></span><code>{colors.badge-coral-ink}</code></span> — #7a0000): label on coral badges.</li><li><strong>Badge Cream</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#fff9e6"></span><code>{colors.badge-cream}</code></span> — #fff9e6): &quot;Case study&quot; badge fill.</li><li><strong>Badge Cream Ink</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#4d2500"></span><code>{colors.badge-cream-ink}</code></span> — #4d2500): label on cream badges.</li></ul>
+<h3 id="brand-gradient">Brand Gradient<a class="heading-anchor" href="#brand-gradient" aria-label="Link to Brand Gradient">#</a></h3>
+<ul><li><strong>Hero Glow</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#0055ff"></span><code>{colors.accent-blue}</code></span> — #0055ff): radial gradient from the top-right corner of the hero card into <span class="tok-inline"><span class="tok-inline-dot" style="background:#1c273a"></span><code>{colors.navy}</code></span> at 50%. The pricing toggle carries a 1px left-to-right ring from <span class="tok-inline"><span class="tok-inline-dot" style="background:#00db75"></span><code>{colors.primary}</code></span> to <span class="tok-inline"><span class="tok-inline-dot" style="background:#0055ff"></span><code>{colors.accent-blue}</code></span>.</li></ul>
+<h2 id="typography">Typography<a class="heading-anchor" href="#typography" aria-label="Link to Typography">#</a></h2>
+<h3 id="font-family">Font Family<a class="heading-anchor" href="#font-family" aria-label="Link to Font Family">#</a></h3>
+<p>Inter carries headlines, body, buttons and navigation. Space Grotesk is reserved for the 170px wordmarks and the 57px stat figures. Space Mono sets the CLI command. All three are free Google Fonts.</p>
+<h3 id="hierarchy">Hierarchy<a class="heading-anchor" href="#hierarchy" aria-label="Link to Hierarchy">#</a></h3>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Token</th><th style="text-align:left">Size</th><th style="text-align:left">Weight</th><th style="text-align:left">Line height</th><th style="text-align:left">Letter spacing</th><th style="text-align:left">Use</th></tr></thead><tbody><tr><td style="text-align:left"><code>{typography.wordmark}</code></td><td style="text-align:left">170px</td><td style="text-align:left">700</td><td style="text-align:left">1.12</td><td style="text-align:left">0</td><td style="text-align:left">&quot;&gt;build the future&quot;, &quot;Join 2mil+ devs&quot;</td></tr><tr><td style="text-align:left"><code>{typography.stat}</code></td><td style="text-align:left">57px</td><td style="text-align:left">500</td><td style="text-align:left">1.3</td><td style="text-align:left">0</td><td style="text-align:left">&quot;70%&quot;, &quot;2 mil+&quot;, &quot;Buy / Build / Repeat&quot;</td></tr><tr><td style="text-align:left"><code>{typography.display}</code></td><td style="text-align:left">71px</td><td style="text-align:left">500</td><td style="text-align:left">1.2</td><td style="text-align:left">0</td><td style="text-align:left">Page H1s</td></tr><tr><td style="text-align:left"><code>{typography.heading-xl}</code></td><td style="text-align:left">57px</td><td style="text-align:left">400</td><td style="text-align:left">1.3</td><td style="text-align:left">0</td><td style="text-align:left">Section titles, prices</td></tr><tr><td style="text-align:left"><code>{typography.quote}</code></td><td style="text-align:left">47px</td><td style="text-align:left">400</td><td style="text-align:left">1.3</td><td style="text-align:left">0</td><td style="text-align:left">Featured customer quotes</td></tr><tr><td style="text-align:left"><code>{typography.heading-lg}</code></td><td style="text-align:left">32px</td><td style="text-align:left">400</td><td style="text-align:left">1.3</td><td style="text-align:left">0</td><td style="text-align:left">Tier names, dark feature titles</td></tr><tr><td style="text-align:left"><code>{typography.heading-md}</code></td><td style="text-align:left">24px</td><td style="text-align:left">400</td><td style="text-align:left">1.3</td><td style="text-align:left">0</td><td style="text-align:left">Card titles, &quot;Trusted by&quot;</td></tr><tr><td style="text-align:left"><code>{typography.menu-label}</code></td><td style="text-align:left">20px</td><td style="text-align:left">500</td><td style="text-align:left">1.5</td><td style="text-align:left">0</td><td style="text-align:left">Mega-menu labels</td></tr><tr><td style="text-align:left"><code>{typography.body-lg}</code></td><td style="text-align:left">18px</td><td style="text-align:left">400</td><td style="text-align:left">1.6</td><td style="text-align:left">0</td><td style="text-align:left">Lead copy, table cells</td></tr><tr><td style="text-align:left"><code>{typography.body-strong}</code></td><td style="text-align:left">18px</td><td style="text-align:left">600</td><td style="text-align:left">1.6</td><td style="text-align:left">0</td><td style="text-align:left">FAQ questions, quote names</td></tr><tr><td style="text-align:left"><code>{typography.button}</code></td><td style="text-align:left">18px</td><td style="text-align:left">500</td><td style="text-align:left">1.6</td><td style="text-align:left">0</td><td style="text-align:left">Pill buttons, arrow links</td></tr><tr><td style="text-align:left"><code>{typography.button-sm}</code></td><td style="text-align:left">16px</td><td style="text-align:left">500</td><td style="text-align:left">20px</td><td style="text-align:left">0</td><td style="text-align:left">Header &quot;Sign up&quot;</td></tr><tr><td style="text-align:left"><code>{typography.body}</code></td><td style="text-align:left">16px</td><td style="text-align:left">400</td><td style="text-align:left">1.5</td><td style="text-align:left">0</td><td style="text-align:left">Default text, footer links</td></tr><tr><td style="text-align:left"><code>{typography.nav-link}</code></td><td style="text-align:left">15px</td><td style="text-align:left">400</td><td style="text-align:left">1.5</td><td style="text-align:left">0</td><td style="text-align:left">Header links</td></tr><tr><td style="text-align:left"><code>{typography.caption}</code></td><td style="text-align:left">14px</td><td style="text-align:left">400</td><td style="text-align:left">1.6</td><td style="text-align:left">0</td><td style="text-align:left">Announcement bar, fine print</td></tr><tr><td style="text-align:left"><code>{typography.eyebrow}</code></td><td style="text-align:left">14px</td><td style="text-align:left">700</td><td style="text-align:left">1.6</td><td style="text-align:left">1.75px</td><td style="text-align:left">Uppercase footer headings</td></tr><tr><td style="text-align:left"><code>{typography.code}</code></td><td style="text-align:left">13px</td><td style="text-align:left">400</td><td style="text-align:left">1.625</td><td style="text-align:left">0</td><td style="text-align:left">CLI command</td></tr><tr><td style="text-align:left"><code>{typography.micro}</code></td><td style="text-align:left">12px</td><td style="text-align:left">400</td><td style="text-align:left">1.5</td><td style="text-align:left">0</td><td style="text-align:left">CLI platform selector</td></tr><tr><td style="text-align:left"><code>{typography.badge}</code></td><td style="text-align:left">10px</td><td style="text-align:left">700</td><td style="text-align:left">1.2</td><td style="text-align:left">0</td><td style="text-align:left">Resource badges</td></tr></tbody></table></div>
+<h3 id="principles">Principles<a class="heading-anchor" href="#principles" aria-label="Link to Principles">#</a></h3>
+<p>Headlines stay at weight 400 even at 57px, so size alone builds hierarchy and the pages feel calm. Weight 500 marks action: H1s, buttons and arrow links. The Space Grotesk wordmark is lowercase, set flush to the viewport edge and allowed to crop, which makes the closing band feel like a terminal prompt. Body copy runs at 18px on a 1.6 line height for comfortable reading on wide columns.</p>
+<h2 id="layout">Layout<a class="heading-anchor" href="#layout" aria-label="Link to Layout">#</a></h2>
+<h3 id="spacing-system">Spacing System<a class="heading-anchor" href="#spacing-system" aria-label="Link to Spacing System">#</a></h3>
+<p>An 8px base: <code>{spacing.xxs}</code> 4px, <code>{spacing.xs}</code> 8px, <code>{spacing.sm}</code> 12px, <code>{spacing.md}</code> 16px, <code>{spacing.lg}</code> 24px, <code>{spacing.xl}</code> 32px, <code>{spacing.xxl}</code> 48px. Bands use <code>{spacing.section}</code> 112px top and bottom; the page gutter is <code>{spacing.gutter}</code> 64px.</p>
+<h3 id="grid-container">Grid &amp; Container<a class="heading-anchor" href="#grid-container" aria-label="Link to Grid &amp; Container">#</a></h3>
+<p>Content sits in a 1312px column inside a 1440px container with 64px side padding. Pricing tiers, role cards and resource cards run three across at 416px or 304px; testimonials run in two staggered 520px columns, and feature rows split text and media.</p>
+<h3 id="whitespace-philosophy">Whitespace Philosophy<a class="heading-anchor" href="#whitespace-philosophy" aria-label="Link to Whitespace Philosophy">#</a></h3>
+<p>White space is spent vertically: each feature gets its own row with a lone icon, a 24px title and a short paragraph beside one media frame, so the long home page feels unhurried.</p>
+<h3 id="responsive-strategy">Responsive Strategy<a class="heading-anchor" href="#responsive-strategy" aria-label="Link to Responsive Strategy">#</a></h3>
+<h4 id="breakpoints">Breakpoints<a class="heading-anchor" href="#breakpoints" aria-label="Link to Breakpoints">#</a></h4>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Name</th><th style="text-align:left">Width</th><th style="text-align:left">Change</th></tr></thead><tbody><tr><td style="text-align:left">Base</td><td style="text-align:left">&lt; 1024px</td><td style="text-align:left">32px gutter, stacked columns</td></tr><tr><td style="text-align:left">lg</td><td style="text-align:left">1024px</td><td style="text-align:left">Gutter grows to 64px, three-up grids</td></tr><tr><td style="text-align:left">2xl</td><td style="text-align:left">1536px</td><td style="text-align:left">Container capped at 1440px</td></tr></tbody></table></div>
+<h4 id="touch-targets">Touch Targets<a class="heading-anchor" href="#touch-targets" aria-label="Link to Touch Targets">#</a></h4>
+<p>Pill buttons are 47px tall and carousel arrows 48px; the header &quot;Sign up&quot; is 38px.</p>
+<h4 id="collapsing-strategy">Collapsing Strategy<a class="heading-anchor" href="#collapsing-strategy" aria-label="Link to Collapsing Strategy">#</a></h4>
+<p>Three-up card rows and split feature rows stack to one column below lg; the 170px wordmark already crops at the viewport edge and scales down with it.</p>
+<h4 id="image-behavior">Image Behavior<a class="heading-anchor" href="#image-behavior" aria-label="Link to Image Behavior">#</a></h4>
+<p>Product illustrations sit in 16px-cornered media frames that keep their aspect ratio; logos in &quot;Trusted by&quot; stay monochrome.</p>
+<h2 id="elevation-depth">Elevation &amp; Depth<a class="heading-anchor" href="#elevation-depth" aria-label="Link to Elevation &amp; Depth">#</a></h2>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Level</th><th style="text-align:left">Treatment</th><th style="text-align:left">Use</th></tr></thead><tbody><tr><td style="text-align:left">0</td><td style="text-align:left">Flat, no shadow</td><td style="text-align:left">Cards, rows, chips, bands</td></tr><tr><td style="text-align:left">1</td><td style="text-align:left">1px border</td><td style="text-align:left">Slate buttons, CLI field, logo frame</td></tr><tr><td style="text-align:left">2</td><td style="text-align:left">rgba(0,0,0,0.1) 0 4px 6px -1px + 0 2px 4px -2px</td><td style="text-align:left">Glass CTA strip, mega menu</td></tr></tbody></table></div>
+<h3 id="decorative-depth">Decorative Depth<a class="heading-anchor" href="#decorative-depth" aria-label="Link to Decorative Depth">#</a></h3>
+<p>Depth comes from colour, not shadow: white cards on canvas, navy panels with a blue radial glow, and stepped pixel blocks in <span class="tok-inline"><span class="tok-inline-dot" style="background:#0055ff"></span><code>{colors.accent-blue}</code></span>, <span class="tok-inline"><span class="tok-inline-dot" style="background:#00db75"></span><code>{colors.primary}</code></span> or <span class="tok-inline"><span class="tok-inline-dot" style="background:#f4f6f9"></span><code>{colors.canvas}</code></span> that bite into band edges.</p>
+<h2 id="shapes">Shapes<a class="heading-anchor" href="#shapes" aria-label="Link to Shapes">#</a></h2>
+<h3 id="border-radius-scale">Border Radius Scale<a class="heading-anchor" href="#border-radius-scale" aria-label="Link to Border Radius Scale">#</a></h3>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Token</th><th style="text-align:left">Value</th><th style="text-align:left">Use</th></tr></thead><tbody><tr><td style="text-align:left"><code>{rounded.none}</code></td><td style="text-align:left">0px</td><td style="text-align:left">Bands, FAQ rows</td></tr><tr><td style="text-align:left"><code>{rounded.xs}</code></td><td style="text-align:left">6px</td><td style="text-align:left">CLI platform selector</td></tr><tr><td style="text-align:left"><code>{rounded.sm}</code></td><td style="text-align:left">8px</td><td style="text-align:left">CLI command field, menu items</td></tr><tr><td style="text-align:left"><code>{rounded.lg}</code></td><td style="text-align:left">16px</td><td style="text-align:left">Cards, rows, media frames, hero card</td></tr><tr><td style="text-align:left"><code>{rounded.full}</code></td><td style="text-align:left">9999px</td><td style="text-align:left">Buttons, badges, toggle</td></tr></tbody></table></div>
+<h3 id="photography-geometry">Photography Geometry<a class="heading-anchor" href="#photography-geometry" aria-label="Link to Photography Geometry">#</a></h3>
+<p>There is little photography: small circular avatars in testimonials and 16px-cornered illustration frames. Resource cards carry flat patterned artwork across their top third.</p>
+<h2 id="components">Components<a class="heading-anchor" href="#components" aria-label="Link to Components">#</a></h2>
+<h3 id="buttons">Buttons<a class="heading-anchor" href="#buttons" aria-label="Link to Buttons">#</a></h3>
+<p><strong><code>button-header-signup</code></strong> — &quot;Sign up&quot; at the right of the header after &quot;Log in&quot;, the only filled header control.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#00db75"></span><code>{colors.primary}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#005700"></span><code>{colors.on-primary}</code></span> label in <code>{typography.button-sm}</code>, <code>{rounded.full}</code>, padding 8px 16px, 38px tall, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#48a35a"></span><code>{colors.primary-edge}</code></span> border. Search and globe icons sit to its left.</li></ul>
+<p><strong><code>button-primary</code></strong> — &quot;Explore the product&quot;, &quot;Start now&quot;, &quot;Build your plan&quot;, &quot;Start building now&quot; on light bands.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#00db75"></span><code>{colors.primary}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#005700"></span><code>{colors.on-primary}</code></span> label in <code>{typography.button}</code> followed by an arrow, <code>{rounded.full}</code>, padding 8px 24px, 47px tall, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#48a35a"></span><code>{colors.primary-edge}</code></span> border.</li></ul>
+<p><strong><code>button-primary-on-dark</code></strong> — &quot;Try for free&quot; in the hero card, &quot;Watch the video&quot;, &quot;Start building for free&quot; in the wordmark band.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#00db75"></span><code>{colors.primary}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#005700"></span><code>{colors.on-primary}</code></span> label in <code>{typography.button}</code> with arrow, <code>{rounded.full}</code>, padding 8px 24px, 47px tall. The border switches to a brighter 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#00f583"></span><code>{colors.primary-glow}</code></span> against navy.</li></ul>
+<p><strong><code>button-slate</code></strong> — &quot;Watch a demo&quot; on the product hero and &quot;Learn more about CircleCI&quot; in the white CTA section.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#2e3c52"></span><code>{colors.slate}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span> label in <code>{typography.body-lg}</code>, <code>{rounded.full}</code>, padding 8px 24px, 47px tall, 1px near-black <span class="tok-inline"><span class="tok-inline-dot" style="background:#161616"></span><code>{colors.ink}</code></span> border; sits beside <code>button-primary</code>.</li></ul>
+<p><strong><code>button-slate-on-dark</code></strong> — &quot;Watch a demo&quot; beside &quot;Try for free&quot; inside the navy hero card.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#2e3c52"></span><code>{colors.slate}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span> label in <code>{typography.body-lg}</code>, <code>{rounded.full}</code>, padding 8px 24px, 47px tall, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#4b6286"></span><code>{colors.slate-edge}</code></span> border that separates it from the navy.</li></ul>
+<p><strong><code>button-slate-light</code></strong> — &quot;Watch a demo&quot;, &quot;Build your plan&quot; in the slate wordmark band.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#3d4f6c"></span><code>{colors.slate-light}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span> label in <code>{typography.body-lg}</code>, <code>{rounded.full}</code>, padding 8px 24px, 47px tall, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#4b6286"></span><code>{colors.slate-edge}</code></span> border; always right of the mint button.</li></ul>
+<p><strong><code>button-carousel-arrow</code></strong> — the &quot;Next&quot; circle beside the &quot;Learn more&quot; heading on the demo page.</p>
+<ul><li>Transparent, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span> border, <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span> arrow icon, <code>{rounded.full}</code>, 48px square, paired with the Previous arrow at the right of the band.</li></ul>
+<p><strong><code>button-carousel-arrow-disabled</code></strong> — the &quot;Previous&quot; circle before the carousel has moved.</p>
+<ul><li>Otherwise identical to <code>button-carousel-arrow</code>, with border and arrow in <span class="tok-inline"><span class="tok-inline-dot" style="background:#6b7284"></span><code>{colors.arrow-disabled}</code></span>, 48px, <code>{rounded.full}</code>.</li></ul>
+<p><strong><code>link-arrow</code></strong> — &quot;Get started&quot;, &quot;Learn about test orchestration&quot;, &quot;See full pricing list&quot;, &quot;Compare features&quot;.</p>
+<ul><li>No fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#343434"></span><code>{colors.ink-muted}</code></span> label in <code>{typography.button}</code>, then an arrow in <span class="tok-inline"><span class="tok-inline-dot" style="background:#00b35f"></span><code>{colors.arrow-green}</code></span> (a down arrow for &quot;Compare features&quot;); used under feature paragraphs.</li></ul>
+<p><strong><code>link-arrow-on-dark</code></strong> — &quot;Learn about Smarter Testing&quot;, &quot;Learn about Chunk&quot;, &quot;Read more&quot; on navy and slate.</p>
+<ul><li>Otherwise identical to <code>link-arrow</code>: <span class="tok-inline"><span class="tok-inline-dot" style="background:#fafafa"></span><code>{colors.on-dark}</code></span> label in <code>{typography.button}</code>, with the arrow in <span class="tok-inline"><span class="tok-inline-dot" style="background:#00db75"></span><code>{colors.primary}</code></span> for contrast on dark.</li></ul>
+<p><strong><code>segmented-toggle</code></strong> — &quot;Cloud / Server&quot; switch under the pricing headline.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#2e3c52"></span><code>{colors.slate}</code></span> track, <code>{rounded.full}</code>, padding 8px, 63px tall, 288px wide, wrapped in a 1px ring that runs from <span class="tok-inline"><span class="tok-inline-dot" style="background:#00db75"></span><code>{colors.primary}</code></span> to <span class="tok-inline"><span class="tok-inline-dot" style="background:#0055ff"></span><code>{colors.accent-blue}</code></span>; the inactive label &quot;Server&quot; is white.</li></ul>
+<p><strong><code>segmented-toggle-active</code></strong> — the selected &quot;Cloud&quot; segment inside the toggle.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#161616"></span><code>{colors.ink}</code></span> label in <code>{typography.button}</code>, <code>{rounded.full}</code>, padding 8px 24px, 47px tall, 128px wide, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#161616"></span><code>{colors.ink}</code></span> border.</li></ul>
+<h3 id="cards-containers">Cards &amp; Containers<a class="heading-anchor" href="#cards-containers" aria-label="Link to Cards &amp; Containers">#</a></h3>
+<p><strong><code>hero-gradient-card</code></strong> — the home hero card holding &quot;Validate everything. Assume nothing.&quot; and the Chunk task mockup.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#1c273a"></span><code>{colors.navy}</code></span> fill with a <span class="tok-inline"><span class="tok-inline-dot" style="background:#0055ff"></span><code>{colors.accent-blue}</code></span> radial glow at top right, H1 in <code>{typography.display}</code> <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span>, <code>{rounded.lg}</code>, padding 40px 0 0 40px, 1312 × 542px.</li></ul>
+<p><strong><code>chip-tech</code></strong> — &quot;Jupyter Notebook&quot;, &quot;Claude Code&quot;, &quot;Cursor&quot;, &quot;GPU&quot; in three scrolling rows under &quot;Any app, deployed anywhere&quot;.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#343434"></span><code>{colors.ink-muted}</code></span> label in <code>{typography.body}</code> after a line icon, <code>{rounded.lg}</code>, padding 8px 16px, 52px tall; rows drift sideways.</li></ul>
+<p><strong><code>media-frame</code></strong> — illustration panels beside &quot;Confidence meets AI speed&quot;, &quot;5x fewer tokens&quot;, &quot;Knowledge is power&quot;.</p>
+<ul><li>An image frame with <code>{rounded.lg}</code> corners, 624px wide on the home page and 683px on product; the artwork paints navy panels and blue gradients, with no border or shadow.</li></ul>
+<p><strong><code>testimonial-card</code></strong> — Nick Wilson, Sojin Park and other quotes under &quot;Join 2mil+ devs&quot;.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span> fill, quote in <code>{typography.body-lg}</code> <span class="tok-inline"><span class="tok-inline-dot" style="background:#343434"></span><code>{colors.ink-muted}</code></span>, <code>{rounded.lg}</code>, padding 24px 32px, 520px wide. A small round avatar, the name in weight 600 and the role in weight 300 close it.</li></ul>
+<p><strong><code>resource-card</code></strong> — &quot;2026 State of Software Delivery&quot;, &quot;CircleCI onboarding toolkit&quot;, &quot;Explore case studies&quot; in the dark band.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span> fill, <code>{rounded.lg}</code>, 304px wide; patterned artwork on top, then a badge, a title in <code>{typography.heading-md}</code> <span class="tok-inline"><span class="tok-inline-dot" style="background:#161616"></span><code>{colors.ink}</code></span> and a bottom arrow.</li></ul>
+<p><strong><code>role-card</code></strong> — &quot;Developers&quot;, &quot;Platform engineers&quot;, &quot;Security engineers&quot;, &quot;AI agents&quot; on the product page.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span> fill, <code>{rounded.lg}</code>, padding 32px, 416 × 196px. A line icon, the label in <code>{typography.heading-md}</code> <span class="tok-inline"><span class="tok-inline-dot" style="background:#161616"></span><code>{colors.ink}</code></span>, then a <span class="tok-inline"><span class="tok-inline-dot" style="background:#00b35f"></span><code>{colors.arrow-green}</code></span> arrow; three per row.</li></ul>
+<p><strong><code>pricing-tier-card</code></strong> — Free, Performance and Scale on the navy pricing hero.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span> fill, <code>{rounded.lg}</code>, padding 48px 64px, 416 × 650px. Tier name in <code>{typography.heading-lg}</code> <span class="tok-inline"><span class="tok-inline-dot" style="background:#161616"></span><code>{colors.ink}</code></span>, tagline, caption, price &quot;$0&quot; or &quot;$15&quot; in <code>{typography.heading-xl}</code>, a <code>button-primary</code>, then a checked list.</li></ul>
+<p><strong><code>bracket-stat-card</code></strong> — &quot;Buy / Build / Repeat&quot; on pricing and &quot;70% / 2 mil+ / 100s&quot; on the demo page.</p>
+<ul><li>No fill; only <code>{rounded.lg}</code> corner brackets in 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#343434"></span><code>{colors.ink-muted}</code></span> at top and bottom. Figure in <code>{typography.stat}</code> <span class="tok-inline"><span class="tok-inline-dot" style="background:#161616"></span><code>{colors.ink}</code></span>, padding 56px 32px 36px, 299px wide.</li></ul>
+<p><strong><code>row-compare</code></strong> — &quot;Credits&quot;, &quot;Users&quot;, &quot;(x86) Docker&quot;, &quot;Windows VM&quot; in the pricing comparison.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span> fill, <code>{typography.body-lg}</code> <span class="tok-inline"><span class="tok-inline-dot" style="background:#343434"></span><code>{colors.ink-muted}</code></span> cells, <code>{rounded.lg}</code>, padding 24px, 77px tall, stacked with small gaps; values are text, an em dash or a <span class="tok-inline"><span class="tok-inline-dot" style="background:#0055ff"></span><code>{colors.accent-blue}</code></span> check circle. Expandable rows add a chevron.</li></ul>
+<p><strong><code>row-faq</code></strong> — &quot;What are credits?&quot;, &quot;Do credits expire?&quot; under &quot;Frequently asked questions&quot;.</p>
+<ul><li>No fill, question in <code>{typography.body-strong}</code> <span class="tok-inline"><span class="tok-inline-dot" style="background:#161616"></span><code>{colors.ink}</code></span>, a down arrow at the far right, <code>{rounded.none}</code>, 46px tall, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#343434"></span><code>{colors.ink-muted}</code></span> bottom rule; 656px wide in the right column.</li></ul>
+<p><strong><code>badge-green</code></strong> — &quot;New&quot; in the announcement bar, &quot;Report&quot; and &quot;Tutorial&quot; on resource cards.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#85d69c"></span><code>{colors.badge-green}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#003d00"></span><code>{colors.badge-green-ink}</code></span> label in <code>{typography.badge}</code>, <code>{rounded.full}</code>, padding 0 8px, 20px tall. Sits above the card title or before the announcement text.</li></ul>
+<p><strong><code>badge-blue</code></strong> — &quot;Blog post&quot; on the &quot;CircleCI delivers 664% ROI&quot; card.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#75cdff"></span><code>{colors.badge-blue}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#00337a"></span><code>{colors.badge-blue-ink}</code></span> label in <code>{typography.badge}</code>, <code>{rounded.full}</code>, padding 0 8px, 20px tall; otherwise identical to <code>badge-green</code>.</li></ul>
+<p><strong><code>badge-coral</code></strong> — &quot;Guide&quot; on the &quot;CircleCI Overview&quot; resource card.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#f5b9b2"></span><code>{colors.badge-coral}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#7a0000"></span><code>{colors.badge-coral-ink}</code></span> label in <code>{typography.badge}</code>, <code>{rounded.full}</code>, padding 0 8px, 20px tall; otherwise identical to <code>badge-green</code>.</li></ul>
+<p><strong><code>badge-cream</code></strong> — &quot;Case study&quot; on the &quot;Explore case studies&quot; resource card.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#fff9e6"></span><code>{colors.badge-cream}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#4d2500"></span><code>{colors.badge-cream-ink}</code></span> label in <code>{typography.badge}</code>, <code>{rounded.full}</code>, padding 0 8px, 20px tall; otherwise identical to <code>badge-green</code>.</li></ul>
+<h3 id="inputs-forms">Inputs &amp; Forms<a class="heading-anchor" href="#inputs-forms" aria-label="Link to Inputs &amp; Forms">#</a></h3>
+<p><strong><code>code-field-cli</code></strong> — the &quot;$ brew install circleci&quot; box under &quot;Or try it now with our CLI&quot;.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#273244"></span><code>{colors.code-field}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span> command in <code>{typography.code}</code> after a faded &quot;$&quot;, <code>{rounded.sm}</code>, padding 8px 6px 8px 12px, 47px tall, 576px wide, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#4b6286"></span><code>{colors.slate-edge}</code></span> border, a copy icon at the right.</li></ul>
+<p><strong><code>select-cli-platform</code></strong> — the &quot;macOS — Homebrew&quot; dropdown beside the CLI prompt.</p>
+<ul><li>Transparent over navy, <span class="tok-inline"><span class="tok-inline-dot" style="background:#b7bbc0"></span><code>{colors.on-dark-muted}</code></span> label in <code>{typography.micro}</code> with a chevron, <code>{rounded.xs}</code>, padding 2px 8px, 24px tall, faint 1px white border at 15%.</li></ul>
+<h3 id="navigation">Navigation<a class="heading-anchor" href="#navigation" aria-label="Link to Navigation">#</a></h3>
+<p><strong><code>nav-header</code></strong> — logo, Product, Solutions, Resources, Why CircleCI, Pricing, search, globe, &quot;Log in&quot;, &quot;Sign up&quot;.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span> bar, <span class="tok-inline"><span class="tok-inline-dot" style="background:#343434"></span><code>{colors.ink-muted}</code></span> links in <code>{typography.nav-link}</code> with small chevrons, 73px tall, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#f4f6f9"></span><code>{colors.canvas}</code></span> bottom border; links padded 24px 12px.</li></ul>
+<p><strong><code>announcement-bar</code></strong> — &quot;Smarter Testing is GA: Run fewer tests. Get faster feedback.&quot; with &quot;Get started&quot; on light pages.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#d7dbe3"></span><code>{colors.hairline}</code></span> strip, <span class="tok-inline"><span class="tok-inline-dot" style="background:#343434"></span><code>{colors.ink-muted}</code></span> copy in <code>{typography.caption}</code>, 42px tall, full width, led by <code>badge-green</code> and ending in an underlined <span class="tok-inline"><span class="tok-inline-dot" style="background:#161616"></span><code>{colors.ink}</code></span> link with arrow.</li></ul>
+<p><strong><code>announcement-bar-dark</code></strong> — the same strip above the navy pricing hero.</p>
+<ul><li>Otherwise identical to <code>announcement-bar</code>: <span class="tok-inline"><span class="tok-inline-dot" style="background:#2e3c52"></span><code>{colors.slate}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span> copy in <code>{typography.caption}</code>, 42px tall, so it merges into the dark hero.</li></ul>
+<p><strong><code>footer</code></strong> — logo plus Product, Hosting options, Solutions, Resources, Pricing, Company columns, then legal links and social icons.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#1c273a"></span><code>{colors.navy}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#fafafa"></span><code>{colors.on-dark}</code></span> links in <code>{typography.body}</code>, six columns 224px apart, ending in a field of <span class="tok-inline"><span class="tok-inline-dot" style="background:#2e3c52"></span><code>{colors.slate}</code></span> pixel bars.</li></ul>
+<p><strong><code>footer-heading</code></strong> — &quot;PRODUCT&quot;, &quot;HOSTING OPTIONS&quot;, &quot;SOLUTIONS&quot;, &quot;COMPANY&quot;.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#fafafa"></span><code>{colors.on-dark}</code></span> text in <code>{typography.eyebrow}</code>, uppercase with 1.75px tracking, heading each footer column; &quot;HOSTING OPTIONS&quot; starts a second group under Product.</li></ul>
+<h3 id="signature-components">Signature Components<a class="heading-anchor" href="#signature-components" aria-label="Link to Signature Components">#</a></h3>
+<p><strong><code>band-wordmark-cta</code></strong> — &quot;&gt;build the future&quot;, &quot;&gt;build faster today&quot;, &quot;&gt;enable excellence&quot; before every footer.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#2e3c52"></span><code>{colors.slate}</code></span> band, 399px tall, lowercase wordmark in <code>{typography.wordmark}</code> <span class="tok-inline"><span class="tok-inline-dot" style="background:#fafafa"></span><code>{colors.on-dark}</code></span> cropped at the left edge, with <code>button-primary-on-dark</code> and <code>button-slate-light</code> bottom right.</li></ul>
+<p><strong><code>band-dark-learn</code></strong> — the &quot;Learn more&quot; band holding resource cards.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#1c273a"></span><code>{colors.navy}</code></span> fill, padding 112px 0, title in <code>{typography.heading-xl}</code> <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span>, three <code>resource-card</code> tiles in a row; the demo page adds carousel arrows.</li></ul>
+<p><strong><code>band-pricing-hero</code></strong> — &quot;The most flexible usage-based CI/CD anywhere&quot; with the tier cards.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#1c273a"></span><code>{colors.navy}</code></span> fill, H1 in <code>{typography.display}</code> <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span>, the <code>segmented-toggle</code>, three <code>pricing-tier-card</code>, a fine-print line, and fully rounded bottom corners; blue pixel blocks cut in at right.</li></ul>
+<p><strong><code>strip-glass-cta</code></strong> — &quot;&gt;build now&quot; on the demo page.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span> at 70% opacity over the canvas/slate seam, <span class="tok-inline"><span class="tok-inline-dot" style="background:#1c273a"></span><code>{colors.navy}</code></span> wordmark in <code>{typography.wordmark}</code> tightened to -4.25px, <code>{rounded.lg}</code>, 175px tall, level 2 shadow, buttons at right.</li></ul>
+<p><strong><code>stat-headline</code></strong> — &quot;Join 2mil+ devs&quot; with &quot;And get that green build feeling&quot;.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#161616"></span><code>{colors.ink}</code></span> text in <code>{typography.wordmark}</code> on canvas, 190px line, full column width, followed by a 24px subline and the testimonial grid.</li></ul>
+<p><strong><code>quote-feature</code></strong> — the Klara quote &quot;CircleCI brings visibility into our coding environment&quot; on product.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#161616"></span><code>{colors.ink}</code></span> text in <code>{typography.quote}</code> on canvas, 984px wide, after a <code>logo-frame</code>; author row with a round avatar, bold name, role and a &quot;Read more&quot; link.</li></ul>
+<p><strong><code>quote-feature-on-slate</code></strong> — the LINE quote on the demo page.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#2e3c52"></span><code>{colors.slate}</code></span> band, padding 112px 0, quote in <code>{typography.quote}</code> <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface}</code></span>, a white-bordered <code>logo-frame</code> above, author row and <code>link-arrow-on-dark</code> &quot;Read more&quot; at right.</li></ul>
+<p><strong><code>logo-frame</code></strong> — the boxed &quot;klara&quot; and &quot;LINE&quot; logos above featured quotes.</p>
+<ul><li>Transparent, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#161616"></span><code>{colors.ink}</code></span> border (white on slate), logo in <span class="tok-inline"><span class="tok-inline-dot" style="background:#161616"></span><code>{colors.ink}</code></span>, <code>{rounded.lg}</code>, padding 32px, 192 × 96px.</li></ul>
+<p><strong><code>pixel-block-decor</code></strong> — stepped blocks at band edges: blue on the pricing hero, green beside &quot;Buy&quot;, canvas above white sections.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#0055ff"></span><code>{colors.accent-blue}</code></span> fill (or <span class="tok-inline"><span class="tok-inline-dot" style="background:#00db75"></span><code>{colors.primary}</code></span>, <span class="tok-inline"><span class="tok-inline-dot" style="background:#f4f6f9"></span><code>{colors.canvas}</code></span>), <code>{rounded.lg}</code> outer corners, joined into L and stair shapes that bite into the band edge.</li></ul>
+<h2 id="do-s-and-don-ts">Do&#39;s and Don&#39;ts<a class="heading-anchor" href="#do-s-and-don-ts" aria-label="Link to Do&#39;s and Don&#39;ts">#</a></h2>
+<h3 id="do">Do<a class="heading-anchor" href="#do" aria-label="Link to Do">#</a></h3>
+<ul><li>Use <span class="tok-inline"><span class="tok-inline-dot" style="background:#00db75"></span><code>{colors.primary}</code></span> with a <span class="tok-inline"><span class="tok-inline-dot" style="background:#005700"></span><code>{colors.on-primary}</code></span> label for every primary CTA, always as a <code>{rounded.full}</code> pill with an arrow.</li><li>Swap the button border to <span class="tok-inline"><span class="tok-inline-dot" style="background:#00f583"></span><code>{colors.primary-glow}</code></span> when the mint button sits on <span class="tok-inline"><span class="tok-inline-dot" style="background:#1c273a"></span><code>{colors.navy}</code></span> or <span class="tok-inline"><span class="tok-inline-dot" style="background:#2e3c52"></span><code>{colors.slate}</code></span>.</li><li>Pair the mint button with a slate secondary: <code>button-slate</code> on light, <code>button-slate-on-dark</code> in the hero card, <code>button-slate-light</code> in the wordmark band.</li><li>Keep headlines in Inter weight 400 and let size carry hierarchy; reserve weight 500 for <code>{typography.display}</code> and buttons.</li><li>Close each page with <code>band-wordmark-cta</code>: lowercase <code>{typography.wordmark}</code> cropped at the edge.</li><li>Put white cards (<code>resource-card</code>, <code>role-card</code>, <code>row-compare</code>) on <span class="tok-inline"><span class="tok-inline-dot" style="background:#f4f6f9"></span><code>{colors.canvas}</code></span> or navy with <code>{rounded.lg}</code> and no shadow.</li><li>Label resource cards with one colour-coded badge (<code>badge-green</code>, <code>badge-blue</code>, <code>badge-coral</code>, <code>badge-cream</code>).</li></ul>
+<h3 id="don-t">Don&#39;t<a class="heading-anchor" href="#don-t" aria-label="Link to Don&#39;t">#</a></h3>
+<ul><li>Don&#39;t use <span class="tok-inline"><span class="tok-inline-dot" style="background:#0055ff"></span><code>{colors.accent-blue}</code></span> for buttons or links; it belongs to pixel blocks, check badges and the hero glow.</li><li>Don&#39;t add shadows to cards; only <code>strip-glass-cta</code> and the menu use level 2.</li><li>Don&#39;t set body text in pure black; paragraphs use <span class="tok-inline"><span class="tok-inline-dot" style="background:#343434"></span><code>{colors.ink-muted}</code></span> and headings <span class="tok-inline"><span class="tok-inline-dot" style="background:#161616"></span><code>{colors.ink}</code></span>.</li><li>Don&#39;t use square corners on cards or panels; <code>{rounded.none}</code> is for bands and <code>row-faq</code> only.</li><li>Don&#39;t bold large Inter headlines; the only heavy display face is Space Grotesk.</li><li>Don&#39;t place the mint pill on a mint or green-tinted band; it needs canvas, white or navy behind it.</li><li>Don&#39;t mix more than one badge colour on a single card.</li></ul></article>
+          </div>
+          <div class="doc-pane" data-doc-pane="raw" hidden>
+            <pre class="doc-raw" data-doc-raw data-raw-url="/design/circleci/DESIGN.md">Loading DESIGN.md…</pre>
+          </div>
+          <div class="doc-pane" data-doc-pane="prompt" hidden>
+            <div class="prompt-pane">
+              <p class="prompt-pane-lead">Paste this into your coding agent after dropping the file into your project.</p>
+              <pre data-prompt-text>Read DESIGN.md at the project root before writing any UI.
+
+Design system: CircleCI (Backend, Database &amp; DevOps, light theme).
+Treat the file as the source of truth for:
+- colors and their roles
+- typography: families, sizes, weights, line heights and tracking
+- spacing, radii and elevation
+- component states, motion and voice
+
+Do not invent tokens, fonts or spacing values outside the file. If a rule is ambiguous, choose the most restrained interpretation and note the decision.
+
+Now build the screen I describe below.</pre>
+              <button class="button button-primary button-sm" type="button" data-copy-target="[data-prompt-text]"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy prompt</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="prevnext" aria-label="Browse systems">
+      <a class="prevnext-link prevnext-prev" href="/design/kafka/"><span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg> Previous</span><b>Apache Kafka</b><em>Backend, Database &amp; DevOps</em></a>
+      <a class="prevnext-link prevnext-next" href="/design/clickhouse/"><span>Next <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span><b>ClickHouse</b><em>Backend, Database &amp; DevOps</em></a>
+    </nav>
+
+    
+    <section class="related">
+      <div class="section-heading related-head">
+        <div class="section-heading-top">
+          <p class="eyebrow">More in Backend, Database &amp; DevOps</p>
+          <a class="text-link" href="/category/backend-database-and-devops/">All 40 systems <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+        <h2>Keep <em>looking.</em></h2>
+      </div>
+      <div class="card-grid card-grid-related">
+        
+  <a class="system-card" href="/design/algolia/" data-category="backend-database-and-devops" data-mode="light" data-search="algolia search and discovery api. midnight-navy bands, tightly tracked sora headlines, electric-blue gradient ctas backend, database &amp; devops algolia sora sora sora sora sora sora sora sora sora sora sora sora sora sora sora sora sora sora sora sora sora sora sora sora inter inter inter inter hind primary primary primary light primary-light primary deep primary-deep accent blue accent-blue link sky link-sky panel border panel-border lime lime on primary on-primary canvas canvas surface surface surface table surface-table midnight midnight midnight line midnight-line amount field amount-field hairline hairline input border input-border ink ink ink heading ink-heading ink graphite ink-graphite ink muted ink-muted lavender lavender frost frost input text input-text label ink label-ink danger danger">
+    <div class="card-visual" style="--s-canvas:#f6f6f6;--s-ink:#23263b;--s-primary:#1e59ff;--s-on-primary:#ffffff;--s-surface:#ffffff;--s-line:#d6d6e7;--s-muted:#040406;--s-aa:#1e59ff;--s-accent:#457aff;--s-radius:8px;--s-font-display:&quot;Sora&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-word">
+        <span class="cv-number">085</span>
+        <span class="cv-corner" style="background:#1e59ff"></span>
+        <span class="cv-wordmark" style="font-family:&quot;Sora&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Algolia</span>
+        <span class="cv-wordmark-line"></span>
+        <span class="cv-foot"><span>Backend, Database &amp; DevOps</span><span>Light</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Algolia</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Search and discovery API. Midnight-navy bands, tightly tracked Sora headlines, electric-blue gradient CTAs</p>
+      <div class="card-meta">
+        <span>Backend, Database &amp; DevOps</span>
+        <span class="meta-dot"></span>
+        <span>25 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/aws/" data-category="backend-database-and-devops" data-mode="light" data-search="amazon web services cloud platform. squid-ink console, orange accent, service-dense navigation, squared corners. backend, database &amp; devops aws amazon ember amazon ember amazon ember amazon ember amazon ember amazon ember amazon ember amazon ember amazon ember amazon ember amazon ember amazon ember primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#16191f;--s-primary:#ff9900;--s-on-primary:#404040;--s-surface:#f2f3f3;--s-line:#d5dbdb;--s-muted:#050606;--s-aa:#cc7a00;--s-accent:#d17d00;--s-radius:2px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-glyph">
+        <span class="cv-number">086</span>
+        <span class="cv-mode">Light</span>
+        <span class="cv-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span>
+        <span class="cv-glyph-foot"><span>Amazon Ember</span><span>56px</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Amazon Web Services</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Cloud platform. Squid-ink console, orange accent, service-dense navigation, squared corners.</p>
+      <div class="card-meta">
+        <span>Backend, Database &amp; DevOps</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/azure/" data-category="backend-database-and-devops" data-mode="light" data-search="microsoft azure cloud platform. fluent console, azure blue, service-dense navigation, squared panels. backend, database &amp; devops azure segoe ui segoe ui segoe ui segoe ui segoe ui segoe ui segoe ui segoe ui segoe ui segoe ui segoe ui segoe ui primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#242424;--s-primary:#0078d4;--s-on-primary:#ffffff;--s-surface:#f3f2f1;--s-line:#e1dfdd;--s-muted:#050505;--s-aa:#0078d4;--s-accent:#0062ae;--s-radius:4px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-ui">
+        <span class="cv-number">102</span>
+        <span class="cv-mode">Light</span>
+        <div class="cv-window">
+          <div class="cv-bar"><i></i><i></i><i></i><span></span></div>
+          <div class="cv-nav"><b>Microsoft Azure</b><span></span><span></span><em></em></div>
+          <div class="cv-hero">
+            <div class="cv-lines"><i class="l1"></i><i class="l2"></i><i class="l3"></i><span class="cv-btn"></span></div>
+            <div class="cv-tile"><span class="cv-tile-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Microsoft Azure</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Cloud platform. Fluent console, Azure blue, service-dense navigation, squared panels.</p>
+      <div class="card-meta">
+        <span>Backend, Database &amp; DevOps</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/clickhouse/" data-category="backend-database-and-devops" data-mode="dark" data-search="clickhouse fast analytics database. yellow-accented, technical documentation style backend, database &amp; devops clickhouse inter inter inter inter inter inter inter inter inter inter inter inter jetbrains mono inter inter primary primary primary active primary-active primary disabled primary-disabled ink ink body body body strong body-strong muted muted muted soft muted-soft hairline hairline hairline strong hairline-strong canvas canvas surface soft surface-soft surface card surface-card surface elevated surface-elevated surface yellow band surface-yellow-band on primary on-primary on dark on-dark on yellow on-yellow accent emerald accent-emerald accent rose accent-rose accent blue accent-blue success success warning warning error error">
+    <div class="card-visual" style="--s-canvas:#0a0a0a;--s-ink:#ffffff;--s-primary:#faff69;--s-on-primary:#0a0a0a;--s-surface:#1a1a1a;--s-line:#2a2a2a;--s-muted:#f9f9f9;--s-aa:#faff69;--s-accent:#f59e0b;--s-radius:8px;--s-font-display:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-pal">
+        <span class="cv-number">089</span>
+        <span class="cv-mode">Dark</span>
+        <div class="cv-strips">
+          <span style="background:#faff69"></span><span style="background:#e6eb52"></span><span style="background:#3a3a1f"></span><span style="background:#ffffff"></span><span style="background:#cccccc"></span>
+        </div>
+        <div class="cv-pal-meta">
+          <span class="cv-pal-name" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">ClickHouse</span>
+          <span class="cv-pal-hex">#faff69</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>ClickHouse</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Fast analytics database. Yellow-accented, technical documentation style</p>
+      <div class="card-meta">
+        <span>Backend, Database &amp; DevOps</span>
+        <span class="meta-dot"></span>
+        <span>24 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/cloudflare/" data-category="backend-database-and-devops" data-mode="light" data-search="cloudflare edge platform. white docs, orange cloud, developer-dense dashboards, mono accents. backend, database &amp; devops cloudflare inter inter inter inter inter inter inter inter inter inter inter inter primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#1d1d1d;--s-primary:#f6821f;--s-on-primary:#333333;--s-surface:#f7f7f7;--s-line:#e5e5e5;--s-muted:#050505;--s-aa:#d16f1a;--s-accent:#0051c3;--s-radius:6px;--s-font-display:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-word">
+        <span class="cv-number">090</span>
+        <span class="cv-corner" style="background:#f6821f"></span>
+        <span class="cv-wordmark" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Cloudflare</span>
+        <span class="cv-wordmark-line"></span>
+        <span class="cv-foot"><span>Backend, Database &amp; DevOps</span><span>Light</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Cloudflare</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Edge platform. White docs, orange cloud, developer-dense dashboards, mono accents.</p>
+      <div class="card-meta">
+        <span>Backend, Database &amp; DevOps</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/composio/" data-category="backend-database-and-devops" data-mode="dark" data-search="composio tool integration platform. modern dark with colorful integration icons backend, database &amp; devops composio abcdiatype abcdiatype abcdiatype abcdiatype abcdiatype abcdiatype abcdiatype abcdiatype abcdiatype abcdiatype abcdiatype jetbrains mono abcdiatype abcdiatype primary primary primary active primary-active primary glow primary-glow ink ink body body body strong body-strong muted muted muted soft muted-soft hairline hairline hairline soft hairline-soft hairline strong hairline-strong canvas canvas canvas deep canvas-deep surface card surface-card surface card elevated surface-card-elevated surface strong surface-strong on primary on-primary on dark on-dark accent cyan accent-cyan accent violet accent-violet semantic error semantic-error semantic success semantic-success">
+    <div class="card-visual" style="--s-canvas:#0f0f0f;--s-ink:#ffffff;--s-primary:#0007cd;--s-on-primary:#ffffff;--s-surface:#181818;--s-line:#222222;--s-muted:#f9f9f9;--s-aa:#4d51dc;--s-accent:#0005a3;--s-radius:8px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-glyph">
+        <span class="cv-number">091</span>
+        <span class="cv-mode">Dark</span>
+        <span class="cv-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span>
+        <span class="cv-glyph-foot"><span>abcDiatype</span><span>72px</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Composio</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Tool integration platform. Modern dark with colorful integration icons</p>
+      <div class="card-meta">
+        <span>Backend, Database &amp; DevOps</span>
+        <span class="meta-dot"></span>
+        <span>22 colors</span>
+      </div>
+    </div>
+  </a>
+      </div>
+    </section>
+  </div></main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-lead">
+        <div class="footer-brand">
+          <span class="brand-mark brand-mark-lg"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+          <p class="footer-wordmark">design-md<span>.</span>online<br><em>index</em></p>
+          <p class="footer-blurb">A field guide to design systems, written for humans and their agents.</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <p class="footer-heading">Library</p>
+            <a href="/#collection">All systems</a>
+            <a href="/#categories">Categories</a>
+            <a href="/#how">How it works</a>
+            <a href="/about/">About the index</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">Categories</p>
+            <a href="/category/ai-and-llm-platforms/">AI &amp; LLM Platforms</a><a href="/category/developer-tools-and-ides/">Developer Tools &amp; IDEs</a><a href="/category/backend-database-and-devops/">Backend, Database &amp; DevOps</a><a href="/category/productivity-and-saas/">Productivity &amp; SaaS</a><a href="/category/design-and-creative-tools/">Design &amp; Creative Tools</a><a href="/category/fintech-and-crypto/">Fintech &amp; Crypto</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">For agents</p>
+            <a href="/llms.txt">llms.txt</a>
+            <a href="/data/systems.json">systems.json</a>
+            <a href="/sitemap.xml">sitemap.xml</a>
+            <a href="/design/stripe/DESIGN.md" download>Example DESIGN.md</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>An independent, open-source index of the awesome-design-md collection.</p>
+        <p>Brand names and design languages belong to their owners. Built for study, not imitation.</p>
+      </div>
+    </div>
+  </footer><div class="toast" role="status" aria-live="polite" data-toast></div><script src="/assets/app.js" defer></script></body></html>

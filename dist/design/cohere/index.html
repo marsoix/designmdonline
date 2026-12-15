@@ -1,0 +1,989 @@
+<!doctype html>
+<html lang="en" data-theme="light" class="is-detail">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cohere Design System &amp; DESIGN.md — design-md.online</title>
+  <meta name="description" content="Enterprise AI platform. Vibrant gradients, data-rich dashboard aesthetic. 23 colors, the type ramp and components. Copy or download the DESIGN.md.">
+  <link rel="canonical" href="https://design-md.online/design/cohere/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#f4efe4">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="design-md.online">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Cohere Design System &amp; DESIGN.md — design-md.online">
+  <meta property="og:description" content="Enterprise AI platform. Vibrant gradients, data-rich dashboard aesthetic. 23 colors, the type ramp and components. Copy or download the DESIGN.md.">
+  <meta property="og:url" content="https://design-md.online/design/cohere/">
+  <meta property="og:image" content="https://design-md.online/assets/og.png">
+  <meta property="og:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cohere Design System &amp; DESIGN.md — design-md.online">
+  <meta name="twitter:description" content="Enterprise AI platform. Vibrant gradients, data-rich dashboard aesthetic. 23 colors, the type ramp and components. Copy or download the DESIGN.md.">
+  <meta name="twitter:image" content="https://design-md.online/assets/og.png">
+  <meta name="twitter:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://design-md.online/design/cohere/#design-md","name":"Cohere DESIGN.md","description":"Enterprise AI platform. Vibrant gradients, data-rich dashboard aesthetic","url":"https://design-md.online/design/cohere/","codeSampleType":"text/markdown","programmingLanguage":"Markdown","about":{"@type":"Thing","name":"AI & LLM Platforms"},"isPartOf":{"@id":"https://design-md.online/#website"},"publisher":{"@type":"Organization","name":"design-md.online","url":"https://design-md.online/"},"encoding":{"@type":"MediaObject","contentUrl":"https://design-md.online/design/cohere/DESIGN.md","encodingFormat":"text/markdown"},"keywords":"Cohere, design system, DESIGN.md, AI & LLM Platforms, CohereText, Unica77 Cohere Web"},{"@type":"BreadcrumbList","@id":"https://design-md.online/design/cohere/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Index","item":"https://design-md.online/"},{"@type":"ListItem","position":2,"name":"AI & LLM Platforms","item":"https://design-md.online/category/ai-and-llm-platforms/"},{"@type":"ListItem","position":3,"name":"Cohere","item":"https://design-md.online/design/cohere/"}]}]}</script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("adm-theme");
+        var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.dataset.theme = theme;
+      } catch (error) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+        <span class="brand-type">design-md<span class="brand-dot">.</span>online</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/#collection">Library</a><a href="/#how">How it works</a><a href="/about/">About</a>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-sun"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg></span>
+          <span class="theme-moon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg></span>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="menu-open"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+          <span class="menu-close"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </header><main id="main">
+  <div class="detail container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Index</a><span>/</span>
+      <a href="/category/ai-and-llm-platforms/">AI &amp; LLM Platforms</a><span>/</span>
+      <span aria-current="page">Cohere</span>
+    </nav>
+
+    <header class="detail-head">
+      <div class="detail-kicker">
+        <a class="kicker-category" href="/category/ai-and-llm-platforms/">AI &amp; LLM Platforms</a>
+        <span class="kicker-dot"></span>
+        <span>Light theme</span>
+        <span class="kicker-dot"></span>
+        <span>No. 006 / 334</span>
+      </div>
+      <div class="detail-head-grid">
+        <div class="detail-title">
+          <h1>Cohere</h1>
+          <p class="detail-tagline">Enterprise AI platform. Vibrant gradients, data-rich dashboard aesthetic</p>
+          <div class="detail-badges">
+            <span class="badge"><i class="badge-swatch" style="background:#ffffff;border-color:#d9d9dd"></i>#ffffff</span>
+            <span class="badge"><i class="badge-swatch" style="background:#17171c;border-color:transparent"></i>#17171c</span>
+            <span class="badge">23 colors</span>
+            <span class="badge">12 type styles</span>
+            <span class="badge">16px radius</span>
+          </div>
+        </div>
+        <aside class="use-card">
+          <p class="aside-label">Use this system</p>
+          <div class="action-list">
+            <button class="action-btn action-btn-primary" type="button" data-copy-url="/design/cohere/DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy DESIGN.md</button>
+            <a class="action-btn" href="/design/cohere/DESIGN.md" download="cohere-DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></svg> Download file</a>
+            <a class="action-btn" href="#document"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Zm0 0v5h5"/></svg> Read the document</a>
+          </div>
+          <p class="action-note">Drop it in your project root, then tell your agent to read it before writing UI.</p>
+        </aside>
+      </div>
+    </header>
+
+    <nav class="identity-nav" aria-label="Jump to tokens">
+      <a href="#palette"><span>Palette</span><b>23 colors</b></a>
+      <a href="#typography"><span>Typography</span><b>12 styles</b></a>
+      <a href="#shape"><span>Shape &amp; space</span><b>16px radius</b></a>
+      <a href="#document"><span>DESIGN.md</span><b>Copy · Download</b></a>
+    </nav>
+
+    <section class="specimen-section" aria-label="Live specimen">
+      
+  <div class="specimen-stage">
+    <div class="specimen-browser">
+      <div class="demo-chrome">
+        <span class="demo-traffic"><i></i><i></i><i></i></span>
+        <span class="demo-url"><span class="demo-lock"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Zm0 0v5h5"/></svg></span>cohere<b>/design</b></span>
+        <span class="demo-live"><i></i>Light theme</span>
+      </div>
+      <div class="specimen-body">
+        
+  <div class="mini mini-large" style="--s-canvas:#ffffff;--s-ink:#212121;--s-primary:#17171c;--s-on-primary:#ffffff;--s-surface:#f6f6f6;--s-line:#d9d9dd;--s-muted:#070708;--s-aa:#17171c;--s-accent:#003c33;--s-radius:16px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+    <div class="mini-nav">
+      <span class="mini-brand"><span class="mini-logo">C</span><span class="mini-wordmark">Cohere</span></span>
+      <span class="mini-links"><span>Product</span><span>Company</span><span>Pricing</span></span>
+      <span class="mini-pill">Get started</span>
+    </div>
+    <div class="mini-hero">
+      <div class="mini-copy">
+        <span class="mini-eyebrow">AI &amp; LLM Platforms</span>
+        <div class="mini-title" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:64px;font-weight:400;line-height:1;letter-spacing:-1.92px">Intelligence, with a point of view.</div>
+        <p class="mini-text">Enterprise AI platform. Vibrant gradients, data-rich dashboard aesthetic</p>
+        <div class="mini-actions">
+          <span class="mini-btn mini-btn-solid">Start building</span>
+          <span class="mini-btn mini-btn-ghost">Documentation</span>
+        </div>
+      </div>
+      <div class="mini-specimen">
+        <div class="mini-specimen-top"><span>Type specimen</span><span>Hero Display</span></div>
+        <div class="mini-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</div>
+        <div class="mini-specimen-meta"><span>CohereText</span><span>96px</span></div>
+        <div class="mini-swatch-row"><i style="background:#17171c" title="Primary #17171c"></i><i style="background:#000000" title="Cohere Black #000000"></i><i style="background:#212121" title="Ink #212121"></i><i style="background:#003c33" title="Deep Green #003c33"></i><i style="background:#071829" title="Dark Navy #071829"></i></div>
+      </div>
+    </div>
+    <div class="mini-foot">
+      <span class="mini-foot-item"><i style="background:#17171c"></i>#17171c</span>
+      <span class="mini-foot-item">23 color tokens</span>
+      <span class="mini-foot-item">12 type styles</span>
+      <span class="mini-foot-item">16px radius</span>
+    </div>
+  </div>
+      </div>
+    </div>
+    <aside class="specimen-aside" style="--s-canvas:#ffffff;--s-ink:#212121;--s-primary:#17171c;--s-on-primary:#ffffff;--s-surface:#f6f6f6;--s-line:#d9d9dd;--s-muted:#070708;--s-aa:#17171c;--s-accent:#003c33;--s-radius:16px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      <div class="aside-block">
+        <span class="aside-label">Core palette</span>
+        <div class="aside-palette">
+          
+            <span class="aside-swatch">
+              <i style="background:#17171c"></i>
+              <span><b>Primary</b><code>#17171c</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#000000"></i>
+              <span><b>Cohere Black</b><code>#000000</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#212121"></i>
+              <span><b>Ink</b><code>#212121</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#003c33"></i>
+              <span><b>Deep Green</b><code>#003c33</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#071829"></i>
+              <span><b>Dark Navy</b><code>#071829</code></span>
+            </span>
+        </div>
+      </div>
+      <div class="aside-block">
+        <span class="aside-label">Display face</span>
+        <p class="aside-face" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">CohereText</p>
+        <p class="aside-note">96px · 400 weight</p>
+      </div>
+      <div class="aside-block">
+        <span class="aside-label">Shape</span>
+        <div class="aside-shape-row">
+          <span class="aside-shape" style="border-radius:16px"></span>
+          <span class="aside-note">16px base radius</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+    </section>
+
+    <section class="token-section" id="palette">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">01</span>
+      <p class="eyebrow">Color</p>
+    </div>
+    <h2>Palette <em>&amp; roles.</em></h2>
+    <p class="section-lead">23 tokens extracted from the file. Ratios shown against the light canvas.</p>
+  </div>
+      
+  <div class="swatch-grid">
+    
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#17171c;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">17.9:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Primary</span>
+            <code>#17171c</code>
+            <span class="swatch-role">Brand · primary</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#000000;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">21.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Cohere Black</span>
+            <code>#000000</code>
+            <span class="swatch-role">Token · cohere-black</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#212121;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">16.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Ink</span>
+            <code>#212121</code>
+            <span class="swatch-role">Text · ink</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#003c33;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">12.4:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Deep Green</span>
+            <code>#003c33</code>
+            <span class="swatch-role">Brand · deep-green</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#071829;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">17.9:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Dark Navy</span>
+            <code>#071829</code>
+            <span class="swatch-role">Token · dark-navy</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffffff;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Canvas</span>
+            <code>#ffffff</code>
+            <span class="swatch-role">Surface · canvas</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#eeece7;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.2:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Soft Stone</span>
+            <code>#eeece7</code>
+            <span class="swatch-role">Token · soft-stone</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#edfce9;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Pale Green</span>
+            <code>#edfce9</code>
+            <span class="swatch-role">Brand · pale-green</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#f1f5ff;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Pale Blue</span>
+            <code>#f1f5ff</code>
+            <span class="swatch-role">Brand · pale-blue</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#d9d9dd;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.4:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Hairline</span>
+            <code>#d9d9dd</code>
+            <span class="swatch-role">Border · hairline</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#e5e7eb;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.2:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Border Light</span>
+            <code>#e5e7eb</code>
+            <span class="swatch-role">Border · border-light</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#f2f2f2;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Card Border</span>
+            <code>#f2f2f2</code>
+            <span class="swatch-role">Border · card-border</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#93939f;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">3.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Muted</span>
+            <code>#93939f</code>
+            <span class="swatch-role">Text · muted</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#75758a;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">4.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Slate</span>
+            <code>#75758a</code>
+            <span class="swatch-role">Token · slate</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#616161;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">6.2:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Body Muted</span>
+            <code>#616161</code>
+            <span class="swatch-role">Text · body-muted</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#1863dc;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">5.4:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Action Blue</span>
+            <code>#1863dc</code>
+            <span class="swatch-role">Brand · action-blue</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#4c6ee6;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">4.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Focus Blue</span>
+            <code>#4c6ee6</code>
+            <span class="swatch-role">Brand · focus-blue</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ff7759;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">2.6:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Coral</span>
+            <code>#ff7759</code>
+            <span class="swatch-role">Brand · coral</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffad9b;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.8:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Coral Soft</span>
+            <code>#ffad9b</code>
+            <span class="swatch-role">Brand · coral-soft</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#9b60aa;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">4.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Form Focus</span>
+            <code>#9b60aa</code>
+            <span class="swatch-role">Token · form-focus</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffffff;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">On Primary</span>
+            <code>#ffffff</code>
+            <span class="swatch-role">Text · on-primary</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffffff;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">On Dark</span>
+            <code>#ffffff</code>
+            <span class="swatch-role">Token · on-dark</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#b30000;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">7.2:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Error</span>
+            <code>#b30000</code>
+            <span class="swatch-role">Semantic · error</span>
+          </div>
+        </div>
+  </div>
+    </section>
+
+    <section class="token-section" id="typography">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">02</span>
+      <p class="eyebrow">Typography</p>
+    </div>
+    <h2>The type <em>ramp.</em></h2>
+    <p class="section-lead">Families, sizes, weights and tracking exactly as specified. Local faces fall back to the closest system stack.</p>
+  </div>
+      
+  <div class="type-families">
+    <span class="type-family">CohereText<em class="is-local">Local</em></span><span class="type-family">Unica77 Cohere Web<em class="is-local">Local</em></span><span class="type-family">CohereMono<em class="is-local">Local</em></span>
+  </div>
+  <div class="type-list">
+    
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Hero Display</span>
+            <span class="type-specs">CohereText · 96px · 400 / 1 · -1.92px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:60px;font-weight:400;line-height:1;letter-spacing:-1.92px">Build something worth remembering.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Section Display</span>
+            <span class="type-specs">Unica77 Cohere Web · 60px · 400 / 1 · -1.2px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:60px;font-weight:400;line-height:1;letter-spacing:-1.2px">Build something worth remembering.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Body</span>
+            <span class="type-specs">Unica77 Cohere Web · 16px · 400 / 1.5 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:16px;font-weight:400;line-height:1.5;letter-spacing:0">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Caption</span>
+            <span class="type-specs">Unica77 Cohere Web · 14px · 400 / 1.4 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:14px;font-weight:400;line-height:1.4;letter-spacing:0">A small detail, considered.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Mono Label</span>
+            <span class="type-specs">CohereMono · 14px · 400 / 1.4 · 0.28px</span>
+          </div>
+          <p class="type-sample" style="font-family:ui-monospace, &quot;SFMono-Regular&quot;, Menlo, Consolas, monospace;font-size:14px;font-weight:400;line-height:1.4;letter-spacing:0.28px">const system = &quot;design&quot;;</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Product Display</span>
+            <span class="type-specs">CohereText · 72px · 400 / 1 · -1.44px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:60px;font-weight:400;line-height:1;letter-spacing:-1.44px">Build something worth remembering.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Section Heading</span>
+            <span class="type-specs">Unica77 Cohere Web · 48px · 400 / 1.2 · -0.48px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:48px;font-weight:400;line-height:1.2;letter-spacing:-0.48px">Clarity at every scale.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Card Heading</span>
+            <span class="type-specs">Unica77 Cohere Web · 32px · 400 / 1.2 · -0.32px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:32px;font-weight:400;line-height:1.2;letter-spacing:-0.32px">Clarity at every scale.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Feature Heading</span>
+            <span class="type-specs">Unica77 Cohere Web · 24px · 400 / 1.3 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:24px;font-weight:400;line-height:1.3;letter-spacing:0">Clarity at every scale.</p>
+        </div>
+  </div>
+    </section>
+
+    <section class="token-section" id="shape">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">03</span>
+      <p class="eyebrow">Shape &amp; space</p>
+    </div>
+    <h2>Radii <em>&amp; rhythm.</em></h2>
+    <p class="section-lead">The geometry and spacing scale that give the system its physical feel.</p>
+  </div>
+      <div class="shape-grid">
+        <div class="shape-block">
+          <h3 class="mini-heading">Corner radii</h3>
+          
+  <div class="radius-grid">
+    
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:4px"></span>
+        <span class="radius-meta"><b>Xs</b><code>4px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:8px"></span>
+        <span class="radius-meta"><b>Sm</b><code>8px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:16px"></span>
+        <span class="radius-meta"><b>Md</b><code>16px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:22px"></span>
+        <span class="radius-meta"><b>Lg</b><code>22px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:30px"></span>
+        <span class="radius-meta"><b>Xl</b><code>30px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:32px"></span>
+        <span class="radius-meta"><b>Pill</b><code>32px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:9999px"></span>
+        <span class="radius-meta"><b>Full</b><code>9999px</code></span>
+      </div>
+  </div>
+        </div>
+        <div class="shape-block">
+          <h3 class="mini-heading">Spacing scale</h3>
+          
+  <div class="spacing-list">
+    
+      <div class="spacing-row">
+        <code class="spacing-value">2px</code>
+        <span class="spacing-bar"><i style="width:2.5%"></i></span>
+        <span class="spacing-name">Xxs</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">6px</code>
+        <span class="spacing-bar"><i style="width:7.5%"></i></span>
+        <span class="spacing-name">Xs</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">8px</code>
+        <span class="spacing-bar"><i style="width:10%"></i></span>
+        <span class="spacing-name">Sm</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">12px</code>
+        <span class="spacing-bar"><i style="width:15%"></i></span>
+        <span class="spacing-name">Md</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">16px</code>
+        <span class="spacing-bar"><i style="width:20%"></i></span>
+        <span class="spacing-name">Lg</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">24px</code>
+        <span class="spacing-bar"><i style="width:30%"></i></span>
+        <span class="spacing-name">Xl</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">32px</code>
+        <span class="spacing-bar"><i style="width:40%"></i></span>
+        <span class="spacing-name">Xxl</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">80px</code>
+        <span class="spacing-bar"><i style="width:100%"></i></span>
+        <span class="spacing-name">Section</span>
+      </div>
+  </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="doc-block" id="document">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">04</span>
+      <p class="eyebrow">The source</p>
+    </div>
+    <h2>Read the <em>file.</em></h2>
+    <p class="section-lead">The complete DESIGN.md behind Cohere, rendered for reading — or copy the raw Markdown for your agent.</p>
+  </div>
+      <div class="doc-toolbar">
+        <div class="doc-tabs" role="tablist" aria-label="Document view">
+          <button type="button" class="doc-tab is-active" role="tab" aria-selected="true" data-doc-tab="preview">Rendered</button>
+          <button type="button" class="doc-tab" role="tab" aria-selected="false" data-doc-tab="raw">Raw Markdown</button>
+          <button type="button" class="doc-tab" role="tab" aria-selected="false" data-doc-tab="prompt">Agent prompt</button>
+        </div>
+        <div class="doc-toolbar-actions">
+          <button class="copy-btn" type="button" data-copy-url="/design/cohere/DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Copy file</span></button>
+          <a class="copy-btn" href="/design/cohere/DESIGN.md" download="cohere-DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></svg><span>Download</span></a>
+        </div>
+      </div>
+      <div class="doc-layout">
+        
+  <aside class="doc-toc">
+    <div class="toc-sticky">
+      <span class="aside-label">On this page</span>
+      <nav aria-label="Document contents">
+        <a href="#overview" data-toc-link class="toc-depth-2">Overview</a><a href="#colors" data-toc-link class="toc-depth-2">Colors</a><a href="#brand-accent" data-toc-link class="toc-depth-3">Brand &amp; Accent</a><a href="#surface-background" data-toc-link class="toc-depth-3">Surface &amp; Background</a><a href="#text-rules" data-toc-link class="toc-depth-3">Text &amp; Rules</a><a href="#semantic" data-toc-link class="toc-depth-3">Semantic</a><a href="#gradient-system" data-toc-link class="toc-depth-3">Gradient System</a><a href="#typography" data-toc-link class="toc-depth-2">Typography</a><a href="#font-family" data-toc-link class="toc-depth-3">Font Family</a><a href="#hierarchy" data-toc-link class="toc-depth-3">Hierarchy</a><a href="#principles" data-toc-link class="toc-depth-3">Principles</a><a href="#layout" data-toc-link class="toc-depth-2">Layout</a><a href="#spacing-system" data-toc-link class="toc-depth-3">Spacing System</a><a href="#grid-container" data-toc-link class="toc-depth-3">Grid &amp; Container</a><a href="#whitespace-philosophy" data-toc-link class="toc-depth-3">Whitespace Philosophy</a><a href="#elevation-depth" data-toc-link class="toc-depth-2">Elevation &amp; Depth</a><a href="#shapes" data-toc-link class="toc-depth-2">Shapes</a><a href="#radius-scale" data-toc-link class="toc-depth-3">Radius Scale</a><a href="#image-treatment" data-toc-link class="toc-depth-3">Image Treatment</a><a href="#components" data-toc-link class="toc-depth-2">Components</a><a href="#button-primary" data-toc-link class="toc-depth-3">button-primary</a><a href="#button-secondary" data-toc-link class="toc-depth-3">button-secondary</a><a href="#button-pill-outline" data-toc-link class="toc-depth-3">button-pill-outline</a><a href="#announcement-bar" data-toc-link class="toc-depth-3">announcement-bar</a><a href="#hero-photo-card" data-toc-link class="toc-depth-3">hero-photo-card</a><a href="#agent-console-card" data-toc-link class="toc-depth-3">agent-console-card</a><a href="#trust-logo-strip" data-toc-link class="toc-depth-3">trust-logo-strip</a><a href="#capability-card" data-toc-link class="toc-depth-3">capability-card</a><a href="#dark-feature-band" data-toc-link class="toc-depth-3">dark-feature-band</a><a href="#product-card" data-toc-link class="toc-depth-3">product-card</a><a href="#blog-filter-chip" data-toc-link class="toc-depth-3">blog-filter-chip</a><a href="#research-table" data-toc-link class="toc-depth-3">research-table</a><a href="#contact-form-card" data-toc-link class="toc-depth-3">contact-form-card</a><a href="#footer-newsletter" data-toc-link class="toc-depth-3">footer-newsletter</a><a href="#do-s-and-don-ts" data-toc-link class="toc-depth-2">Do&#39;s and Don&#39;ts</a><a href="#do" data-toc-link class="toc-depth-3">Do</a><a href="#don-t" data-toc-link class="toc-depth-3">Don&#39;t</a><a href="#responsive-behavior" data-toc-link class="toc-depth-2">Responsive Behavior</a><a href="#breakpoints" data-toc-link class="toc-depth-3">Breakpoints</a><a href="#touch-targets" data-toc-link class="toc-depth-3">Touch Targets</a><a href="#collapsing-strategy" data-toc-link class="toc-depth-3">Collapsing Strategy</a><a href="#iteration-guide" data-toc-link class="toc-depth-2">Iteration Guide</a><a href="#known-gaps" data-toc-link class="toc-depth-2">Known Gaps</a>
+      </nav>
+    </div>
+  </aside>
+        <div class="doc-main">
+          <div class="doc-pane is-active" data-doc-pane="preview">
+            <article class="prose"><h2 id="overview">Overview<a class="heading-anchor" href="#overview" aria-label="Link to Overview">#</a></h2>
+<p>Cohere&#39;s current web presence feels like a sober enterprise AI command center with editorial restraint. The home page opens on a huge typographic declaration over a white canvas, then uses photography, dark product mockups, trust logos, and generous empty space to make AI infrastructure feel controlled rather than speculative. Product pages invert the tone into deep green-black or dark navy bands, while blog and research pages move toward publishing-system clarity: large filters, thin rules, dense lists, and pale technical backgrounds.</p>
+<p>What makes the system distinctive is the mix of austere black-and-white UI with bursts of tactile brand imagery. The site avoids decorative chrome in the normal interface; color arrives through photography, abstract 3D media, coral blog taxonomy chips, blue research links, and dark product environments. Cards are rounded but not cute. Type is large, tight, and almost monospaced in spirit, creating a research-lab cadence across marketing, product, and editorial surfaces.</p>
+<p><strong>Key Characteristics:</strong></p>
+<ul><li>Monumental display headlines with very tight line height and negative tracking.</li><li>White editorial canvases interrupted by deep green, dark navy, and image-led CTA bands.</li><li>Rounded media cards and product cards, usually 8px to 22px.</li><li>Pill CTAs in near-black or white, with most secondary actions rendered as underlined text links.</li><li>Trust-logo strips with monochrome partner marks and very wide vertical spacing.</li><li>Agent-console mockups using dark panels, small status chips, and product integration badges.</li><li>Blog and research surfaces with prominent taxonomy chips, long rule-separated lists, and search fields.</li></ul>
+<h2 id="colors">Colors<a class="heading-anchor" href="#colors" aria-label="Link to Colors">#</a></h2>
+<h3 id="brand-accent">Brand &amp; Accent<a class="heading-anchor" href="#brand-accent" aria-label="Link to Brand &amp; Accent">#</a></h3>
+<ul><li><strong>Cohere Black</strong> (<code>#000000</code>): Announcement bar, highest-contrast text, and the global brand anchor.</li><li><strong>Near-Black Primary</strong> (<code>#17171c</code>): Primary CTA buttons, dark footer, and deep UI cards.</li><li><strong>Deep Enterprise Green</strong> (<code>#003c33</code>): Product hero bands for North and Command-style dark sections.</li><li><strong>Dark Navy</strong> (<code>#071829</code>): Financial-services and security-oriented solution bands.</li><li><strong>Action Blue</strong> (<code>#1863dc</code>): Editorial links, pagination, and secondary action emphasis.</li><li><strong>Coral</strong> (<code>#ff7759</code>): Blog category chips, taxonomy outlines, and warm product markers.</li><li><strong>Soft Coral</strong> (<code>#ffad9b</code>): Pale chip borders and segmented article-label details.</li></ul>
+<h3 id="surface-background">Surface &amp; Background<a class="heading-anchor" href="#surface-background" aria-label="Link to Surface &amp; Background">#</a></h3>
+<ul><li><strong>Canvas White</strong> (<code>#ffffff</code>): Dominant page background and form/card surface.</li><li><strong>Soft Stone</strong> (<code>#eeece7</code>): Product cards, testimonial placeholders, and warm neutral surface blocks.</li><li><strong>Pale Green Wash</strong> (<code>#edfce9</code>): North page section backdrop behind stacked dark capability panels.</li><li><strong>Pale Blue Wash</strong> (<code>#f1f5ff</code>): Blog CTA surface behind abstract 3D imagery.</li><li><strong>Card Border</strong> (<code>#f2f2f2</code>): Softest card containment line.</li></ul>
+<h3 id="text-rules">Text &amp; Rules<a class="heading-anchor" href="#text-rules" aria-label="Link to Text &amp; Rules">#</a></h3>
+<ul><li><strong>Ink</strong> (<code>#212121</code>): Default body text and most link text on light backgrounds.</li><li><strong>Muted Slate</strong> (<code>#93939f</code>): Footer links, dates, metadata, and de-emphasized labels.</li><li><strong>Slate</strong> (<code>#75758a</code>): Research separators and tertiary text.</li><li><strong>Hairline</strong> (<code>#d9d9dd</code>): Standard list rules and section dividers.</li><li><strong>Border Light</strong> (<code>#e5e7eb</code>): Secondary divider and utility rule.</li></ul>
+<h3 id="semantic">Semantic<a class="heading-anchor" href="#semantic" aria-label="Link to Semantic">#</a></h3>
+<ul><li><strong>Focus Blue</strong> (<code>#4c6ee6</code>): Keyboard focus and ring color.</li><li><strong>Form Focus Violet</strong> (<code>#9b60aa</code>): Focus border for text inputs.</li><li><strong>Error Red</strong> (<code>#b30000</code>): Extracted ring/shadow color associated with validation-like states.</li></ul>
+<h3 id="gradient-system">Gradient System<a class="heading-anchor" href="#gradient-system" aria-label="Link to Gradient System">#</a></h3>
+<p>Cohere does not use gradients as a generic UI fill. Gradients and color fields are media-led: abstract 3D hero imagery, deep blue open-science particle fields, red-orange product video posters, and dark green-to-black product environments. Keep UI surfaces flat; reserve gradient richness for large media panels and CTA image bands.</p>
+<h2 id="typography">Typography<a class="heading-anchor" href="#typography" aria-label="Link to Typography">#</a></h2>
+<h3 id="font-family">Font Family<a class="heading-anchor" href="#font-family" aria-label="Link to Font Family">#</a></h3>
+<ul><li><strong>Display</strong>: <code>CohereText</code>, falling back to <code>Space Grotesk</code>, <code>Inter</code>, <code>ui-sans-serif</code>, and <code>system-ui</code>.</li><li><strong>Body/UI</strong>: <code>Unica77 Cohere Web</code>, falling back to <code>Inter</code>, <code>Arial</code>, <code>ui-sans-serif</code>, and <code>system-ui</code>.</li><li><strong>Technical labels</strong>: <code>CohereMono</code>, falling back to <code>Arial</code>, <code>ui-sans-serif</code>, and <code>system-ui</code>.</li><li><strong>Icons</strong>: Cohere uses custom icon fonts and thin-line geometric illustrations.</li></ul>
+<h3 id="hierarchy">Hierarchy<a class="heading-anchor" href="#hierarchy" aria-label="Link to Hierarchy">#</a></h3>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Role</th><th style="text-align:left">Font</th><th style="text-align:right">Size</th><th style="text-align:right">Weight</th><th style="text-align:right">Line Height</th><th style="text-align:right">Letter Spacing</th><th style="text-align:left">Notes</th></tr></thead><tbody><tr><td style="text-align:left">Hero Display</td><td style="text-align:left">CohereText</td><td style="text-align:right">96px</td><td style="text-align:right">400</td><td style="text-align:right">1.00</td><td style="text-align:right">-1.92px</td><td style="text-align:left">Home page declaration scale.</td></tr><tr><td style="text-align:left">Product Display</td><td style="text-align:left">CohereText</td><td style="text-align:right">72px</td><td style="text-align:right">400</td><td style="text-align:right">1.00</td><td style="text-align:right">-1.44px</td><td style="text-align:left">Product and research hero headlines.</td></tr><tr><td style="text-align:left">Section Display</td><td style="text-align:left">Unica77</td><td style="text-align:right">60px</td><td style="text-align:right">400</td><td style="text-align:right">1.00</td><td style="text-align:right">-1.2px</td><td style="text-align:left">Large product-page headings.</td></tr><tr><td style="text-align:left">Section Heading</td><td style="text-align:left">Unica77</td><td style="text-align:right">48px</td><td style="text-align:right">400</td><td style="text-align:right">1.20</td><td style="text-align:right">-0.48px</td><td style="text-align:left">Split hero and CTA headings.</td></tr><tr><td style="text-align:left">Card Heading</td><td style="text-align:left">Unica77</td><td style="text-align:right">32px</td><td style="text-align:right">400</td><td style="text-align:right">1.20</td><td style="text-align:right">-0.32px</td><td style="text-align:left">Feature card and list section titles.</td></tr><tr><td style="text-align:left">Feature Heading</td><td style="text-align:left">Unica77</td><td style="text-align:right">24px</td><td style="text-align:right">400</td><td style="text-align:right">1.30</td><td style="text-align:right">0</td><td style="text-align:left">Cards, filters, and article titles.</td></tr><tr><td style="text-align:left">Body Large</td><td style="text-align:left">Unica77</td><td style="text-align:right">18px</td><td style="text-align:right">400</td><td style="text-align:right">1.40</td><td style="text-align:right">0</td><td style="text-align:left">Lead text and larger paragraphs.</td></tr><tr><td style="text-align:left">Body</td><td style="text-align:left">Unica77</td><td style="text-align:right">16px</td><td style="text-align:right">400</td><td style="text-align:right">1.50</td><td style="text-align:right">0</td><td style="text-align:left">Default copy and link text.</td></tr><tr><td style="text-align:left">Button</td><td style="text-align:left">Unica77</td><td style="text-align:right">14px</td><td style="text-align:right">500</td><td style="text-align:right">1.71</td><td style="text-align:right">0</td><td style="text-align:left">Compact CTA labels.</td></tr><tr><td style="text-align:left">Caption</td><td style="text-align:left">Unica77</td><td style="text-align:right">14px</td><td style="text-align:right">400</td><td style="text-align:right">1.40</td><td style="text-align:right">0</td><td style="text-align:left">Metadata and small explanatory text.</td></tr><tr><td style="text-align:left">Mono Label</td><td style="text-align:left">CohereMono</td><td style="text-align:right">14px</td><td style="text-align:right">400</td><td style="text-align:right">1.40</td><td style="text-align:right">0.28px</td><td style="text-align:left">Uppercase technical labels.</td></tr><tr><td style="text-align:left">Micro</td><td style="text-align:left">Unica77</td><td style="text-align:right">12px</td><td style="text-align:right">400</td><td style="text-align:right">1.40</td><td style="text-align:right">0</td><td style="text-align:left">Footer, nav microcopy, and small links.</td></tr></tbody></table></div>
+<h3 id="principles">Principles<a class="heading-anchor" href="#principles" aria-label="Link to Principles">#</a></h3>
+<ul><li>Use massive type sparingly; Cohere pages often have one oversized headline and then settle into restrained 16px-24px UI copy.</li><li>Keep display type tight. Hero copy should feel compact and carved, not airy.</li><li>Avoid heavy bold weights. Size, spacing, and surface contrast do most of the hierarchy work.</li><li>Use uppercase mono labels for category and system markers, especially on product and research pages.</li><li>Editorial pages can use coral chips and blue links, but the base typography remains black and measured.</li></ul>
+<h2 id="layout">Layout<a class="heading-anchor" href="#layout" aria-label="Link to Layout">#</a></h2>
+<h3 id="spacing-system">Spacing System<a class="heading-anchor" href="#spacing-system" aria-label="Link to Spacing System">#</a></h3>
+<p>The system uses an 8px base with many one-off alignment values: <code>2px</code>, <code>6px</code>, <code>8px</code>, <code>10px</code>, <code>12px</code>, <code>16px</code>, <code>20px</code>, <code>22px</code>, <code>24px</code>, <code>28px</code>, <code>32px</code>, <code>36px</code>, <code>40px</code>, <code>56px</code>, <code>60px</code>, <code>64px</code>, and <code>80px</code>.</p>
+<p>Large sections rely on dramatic vertical breathing room. The home page places a trust-logo strip far below the hero media. Product pages often hold dark panels inside fields of empty white space, then transition to dense forms or footers only near the end.</p>
+<h3 id="grid-container">Grid &amp; Container<a class="heading-anchor" href="#grid-container" aria-label="Link to Grid &amp; Container">#</a></h3>
+<ul><li>Global nav uses a three-zone layout: logo left, menu centered, sign-in/CTA right.</li><li>Home hero is centered text above a two-card media composition: a wide product mockup card beside a narrower photography card.</li><li>Feature sections commonly use 3-column cards on desktop.</li><li>Product pages alternate centered hero blocks, trust-logo strips, large single-feature bands, and 2- or 3-column card grids.</li><li>Research pages use full-width lists with date and chip columns instead of decorative cards.</li><li>Forms use two-column input rows inside a rounded white card on dark or stone section backgrounds.</li></ul>
+<h3 id="whitespace-philosophy">Whitespace Philosophy<a class="heading-anchor" href="#whitespace-philosophy" aria-label="Link to Whitespace Philosophy">#</a></h3>
+<p>Cohere uses whitespace as a trust signal. Large empty intervals separate the brand claim, customer proof, product proof, and CTA. Dense content appears only where it serves the information architecture: research paper rows, blog card grids, and contact form fields.</p>
+<h2 id="elevation-depth">Elevation &amp; Depth<a class="heading-anchor" href="#elevation-depth" aria-label="Link to Elevation &amp; Depth">#</a></h2>
+<p>Cohere is mostly flat. Depth comes from surface alternation, media contrast, rounded corners, and thin borders rather than drop shadows.</p>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Level</th><th style="text-align:left">Treatment</th><th style="text-align:left">Use</th></tr></thead><tbody><tr><td style="text-align:left">Flat</td><td style="text-align:left">No shadow, white or dark field</td><td style="text-align:left">Hero copy, research lists, editorial surfaces</td></tr><tr><td style="text-align:left">Bordered</td><td style="text-align:left">1px <code>#d9d9dd</code>, <code>#e5e7eb</code>, or dark translucent rules</td><td style="text-align:left">Research rows, forms, pale cards, footer inputs</td></tr><tr><td style="text-align:left">Media Lift</td><td style="text-align:left">Rounded image or video over contrasting section color</td><td style="text-align:left">Hero photo cards, product videos, CTA imagery</td></tr><tr><td style="text-align:left">Dark Product Field</td><td style="text-align:left">Deep green or navy full-width band</td><td style="text-align:left">Command, North, financial services, security sections</td></tr></tbody></table></div>
+<h2 id="shapes">Shapes<a class="heading-anchor" href="#shapes" aria-label="Link to Shapes">#</a></h2>
+<h3 id="radius-scale">Radius Scale<a class="heading-anchor" href="#radius-scale" aria-label="Link to Radius Scale">#</a></h3>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Token</th><th style="text-align:right">Value</th><th style="text-align:left">Role</th></tr></thead><tbody><tr><td style="text-align:left"><code>xs</code></td><td style="text-align:right">4px</td><td style="text-align:left">Small images, search fields, article thumbnails, utility elements</td></tr><tr><td style="text-align:left"><code>sm</code></td><td style="text-align:right">8px</td><td style="text-align:left">Blog chips, cards, small media, dialogs</td></tr><tr><td style="text-align:left"><code>md</code></td><td style="text-align:right">16px</td><td style="text-align:left">Medium product cards and grouped blocks</td></tr><tr><td style="text-align:left"><code>lg</code></td><td style="text-align:right">22px</td><td style="text-align:left">Signature media-card and soft placeholder radius</td></tr><tr><td style="text-align:left"><code>xl</code></td><td style="text-align:right">30px</td><td style="text-align:left">Research/topic filter pills</td></tr><tr><td style="text-align:left"><code>pill</code></td><td style="text-align:right">32px</td><td style="text-align:left">Primary CTA buttons</td></tr><tr><td style="text-align:left"><code>full</code></td><td style="text-align:right">9999px</td><td style="text-align:left">Round status elements and fully pill-shaped controls</td></tr></tbody></table></div>
+<h3 id="image-treatment">Image Treatment<a class="heading-anchor" href="#image-treatment" aria-label="Link to Image Treatment">#</a></h3>
+<p>Images are not decorative backdrops for text except in CTA bands. Most imagery sits as rounded cards with visible corners: product videos, enterprise photography, article thumbnails, and abstract 3D renders. The dominant radii are 8px and 22px.</p>
+<h2 id="components">Components<a class="heading-anchor" href="#components" aria-label="Link to Components">#</a></h2>
+<h3 id="button-primary"><strong><code>button-primary</code></strong><a class="heading-anchor" href="#button-primary" aria-label="Link to button-primary">#</a></h3>
+<p>Near-black or white pill CTA, depending on surface contrast. Uses 14px-16px Unica77, 12px 24px padding, and a 32px pill radius. This is the primary action style for &quot;Request a demo&quot;, &quot;Submit&quot;, and hero CTAs.</p>
+<h3 id="button-secondary"><strong><code>button-secondary</code></strong><a class="heading-anchor" href="#button-secondary" aria-label="Link to button-secondary">#</a></h3>
+<p>Text-only action link, usually underlined or rule-aligned, with no filled background. Used for &quot;Explore products&quot;, &quot;Try the Playground&quot;, newsletter signup, and secondary hero actions.</p>
+<h3 id="button-pill-outline"><strong><code>button-pill-outline</code></strong><a class="heading-anchor" href="#button-pill-outline" aria-label="Link to button-pill-outline">#</a></h3>
+<p>Outlined pill control with transparent fill, 1px dark border, and 30px radius. Used for research filters, topic tags, and lightweight taxonomy controls.</p>
+<h3 id="announcement-bar"><strong><code>announcement-bar</code></strong><a class="heading-anchor" href="#announcement-bar" aria-label="Link to announcement-bar">#</a></h3>
+<p>Full-width black strip above the nav, 36px tall, centered microcopy with an underlined &quot;Learn more&quot; link and a close control at the far right.</p>
+<h3 id="hero-photo-card"><strong><code>hero-photo-card</code></strong><a class="heading-anchor" href="#hero-photo-card" aria-label="Link to hero-photo-card">#</a></h3>
+<p>Rounded media card used in the home hero and solution pages. It combines photography or abstract imagery with an overlaid dark agent-console module. Radius is usually 22px on large cards and 8px on smaller thumbnails.</p>
+<h3 id="agent-console-card"><strong><code>agent-console-card</code></strong><a class="heading-anchor" href="#agent-console-card" aria-label="Link to agent-console-card">#</a></h3>
+<p>Dark product mockup panel showing agent names, status chips, integration badges, prompt fields, and generated response cards. Background is near-black, text is white or muted, and small accent chips use product colors.</p>
+<h3 id="trust-logo-strip"><strong><code>trust-logo-strip</code></strong><a class="heading-anchor" href="#trust-logo-strip" aria-label="Link to trust-logo-strip">#</a></h3>
+<p>Centered copy above a row of monochrome customer logos. It is intentionally quiet: no cards, no borders, just large horizontal spacing and black or white logos depending on the background.</p>
+<h3 id="capability-card"><strong><code>capability-card</code></strong><a class="heading-anchor" href="#capability-card" aria-label="Link to capability-card">#</a></h3>
+<p>Content block with thin-line geometric illustration, 24px heading, body copy, and a text link. On light backgrounds, cards often have only a top rule or a subtle image/card relationship rather than full boxing.</p>
+<h3 id="dark-feature-band"><strong><code>dark-feature-band</code></strong><a class="heading-anchor" href="#dark-feature-band" aria-label="Link to dark-feature-band">#</a></h3>
+<p>Deep green or navy full-width section used for product capabilities, security claims, and feature breakdowns. Text turns white; cards use darker translucent surfaces, pale borders, and abstract line illustrations.</p>
+<h3 id="product-card"><strong><code>product-card</code></strong><a class="heading-anchor" href="#product-card" aria-label="Link to product-card">#</a></h3>
+<p>Warm stone card used for product/model summaries. Typically 3-column on desktop, with 8px radius, generous padding, a small pill button, a divider line, and checkmark bullet rows.</p>
+<h3 id="blog-filter-chip"><strong><code>blog-filter-chip</code></strong><a class="heading-anchor" href="#blog-filter-chip" aria-label="Link to blog-filter-chip">#</a></h3>
+<p>Large coral taxonomy chip used on the blog index. Active chips invert to coral fill with dark text; inactive chips use coral outline and pale fill. Typography is oversized relative to typical filters, making the taxonomy a hero-level control.</p>
+<h3 id="research-table"><strong><code>research-table</code></strong><a class="heading-anchor" href="#research-table" aria-label="Link to research-table">#</a></h3>
+<p>Rule-separated publication list with title left, topic pills centered, and date right. Rows are tall, white, and border-driven; filters above use many compact outlined pills.</p>
+<h3 id="contact-form-card"><strong><code>contact-form-card</code></strong><a class="heading-anchor" href="#contact-form-card" aria-label="Link to contact-form-card">#</a></h3>
+<p>Rounded white form panel set against dark green or warm stone sections. Inputs are rectangular with thin gray borders, 12px-16px padding, and compact labels/placeholders. Submit uses the same near-black pill style as primary CTAs.</p>
+<h3 id="footer-newsletter"><strong><code>footer-newsletter</code></strong><a class="heading-anchor" href="#footer-newsletter" aria-label="Link to footer-newsletter">#</a></h3>
+<p>Dark footer subscription block with coral &quot;AI moves fast&quot; label, white headline, muted legal microcopy, a single-line email field, and arrow submit marker. Footer columns use white section labels and muted links.</p>
+<h2 id="do-s-and-don-ts">Do&#39;s and Don&#39;ts<a class="heading-anchor" href="#do-s-and-don-ts" aria-label="Link to Do&#39;s and Don&#39;ts">#</a></h2>
+<h3 id="do">Do<a class="heading-anchor" href="#do" aria-label="Link to Do">#</a></h3>
+<ul><li>Use white canvas as the default surface; introduce dark green or navy as full-width product bands.</li><li>Keep primary CTAs pill-shaped and near-black on light surfaces.</li><li>Use 22px radius on major media cards and placeholders.</li><li>Use coral for editorial taxonomy and small warm accents, not as the main CTA system.</li><li>Use monochrome trust logos with wide spacing.</li><li>Use thin-line geometric illustrations for research and capability icons.</li><li>Let photography and product mockups carry color, while the UI shell stays restrained.</li></ul>
+<h3 id="don-t">Don&#39;t<a class="heading-anchor" href="#don-t" aria-label="Link to Don&#39;t">#</a></h3>
+<ul><li>Do not turn coral or blue into broad decorative surface colors.</li><li>Do not add heavy drop shadows to cards.</li><li>Do not make every section card-based; Cohere often uses unframed rows, rules, and open space.</li><li>Do not use rounded cards below 8px for major media.</li><li>Do not replace the display/body type split with one generic sans-serif voice.</li><li>Do not render undocumented interaction variants in documentation or previews.</li><li>Do not use saturated gradients as normal UI backgrounds; keep gradients media-led.</li></ul>
+<h2 id="responsive-behavior">Responsive Behavior<a class="heading-anchor" href="#responsive-behavior" aria-label="Link to Responsive Behavior">#</a></h2>
+<h3 id="breakpoints">Breakpoints<a class="heading-anchor" href="#breakpoints" aria-label="Link to Breakpoints">#</a></h3>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Name</th><th style="text-align:right">Width</th><th style="text-align:left">Key Changes</th></tr></thead><tbody><tr><td style="text-align:left">Small Mobile</td><td style="text-align:right">&lt;425px</td><td style="text-align:left">Single-column cards, compact nav, reduced hero headline scale</td></tr><tr><td style="text-align:left">Mobile</td><td style="text-align:right">425-640px</td><td style="text-align:left">Hero media stacks, card grids become one column, form rows stack</td></tr><tr><td style="text-align:left">Large Mobile</td><td style="text-align:right">640-768px</td><td style="text-align:left">Wider one-column layouts with larger media cards</td></tr><tr><td style="text-align:left">Tablet</td><td style="text-align:right">768-1024px</td><td style="text-align:left">Two-column cards begin, nav spacing tightens</td></tr><tr><td style="text-align:left">Desktop</td><td style="text-align:right">1024-1440px</td><td style="text-align:left">Full nav, 3-column card grids, split hero compositions</td></tr><tr><td style="text-align:left">Large Desktop</td><td style="text-align:right">1440-2560px</td><td style="text-align:left">Wide containers and large empty vertical intervals</td></tr></tbody></table></div>
+<h3 id="touch-targets">Touch Targets<a class="heading-anchor" href="#touch-targets" aria-label="Link to Touch Targets">#</a></h3>
+<p>Primary CTAs and pills meet comfortable touch sizing through 12px-24px padding and pill radii. Research filter chips and blog category chips are larger than standard tags, making dense taxonomy surfaces usable on touch devices.</p>
+<h3 id="collapsing-strategy">Collapsing Strategy<a class="heading-anchor" href="#collapsing-strategy" aria-label="Link to Collapsing Strategy">#</a></h3>
+<ul><li>Nav collapses from full horizontal links to a compact mobile menu.</li><li>Hero media moves from split cards to stacked cards.</li><li>Product and capability grids collapse from 3 columns to 2 and then 1.</li><li>Form fields collapse from paired rows to a single column.</li><li>Research rows preserve their rule-separated structure but stack metadata below titles on smaller widths.</li></ul>
+<h2 id="iteration-guide">Iteration Guide<a class="heading-anchor" href="#iteration-guide" aria-label="Link to Iteration Guide">#</a></h2>
+<ol><li>Start from a white canvas or a full-width dark green/navy band; avoid mid-tone page backgrounds unless the screenshot shows a specific CTA/form section.</li><li>Use <code>button-primary</code> for the single highest-priority action and <code>button-secondary</code> for the companion action.</li><li>Use <code>hero-photo-card</code> or <code>agent-console-card</code> when a page needs visual energy; avoid invented dashboard data.</li><li>For editorial pages, combine <code>blog-filter-chip</code>, <code>button-pill-outline</code>, and <code>research-table</code> instead of generic marketing cards.</li><li>Keep component examples structurally honest: placeholder product frames are better than invented product content.</li></ol>
+<h2 id="known-gaps">Known Gaps<a class="heading-anchor" href="#known-gaps" aria-label="Link to Known Gaps">#</a></h2>
+<ul><li>Exact proprietary font files are not bundled; use the documented fallbacks when implementing externally.</li><li>Mobile screenshots were not regenerated in this public update, so mobile behavior is documented from the desktop system and existing responsive patterns.</li><li>Some live pages lazy-load content blocks late; blank testimonial placeholders are documented as placeholder skeleton surfaces rather than filled testimonial cards.</li></ul></article>
+          </div>
+          <div class="doc-pane" data-doc-pane="raw" hidden>
+            <pre class="doc-raw" data-doc-raw data-raw-url="/design/cohere/DESIGN.md">Loading DESIGN.md…</pre>
+          </div>
+          <div class="doc-pane" data-doc-pane="prompt" hidden>
+            <div class="prompt-pane">
+              <p class="prompt-pane-lead">Paste this into your coding agent after dropping the file into your project.</p>
+              <pre data-prompt-text>Read DESIGN.md at the project root before writing any UI.
+
+Design system: Cohere (AI &amp; LLM Platforms, light theme).
+Treat the file as the source of truth for:
+- colors and their roles
+- typography: families, sizes, weights, line heights and tracking
+- spacing, radii and elevation
+- component states, motion and voice
+
+Do not invent tokens, fonts or spacing values outside the file. If a rule is ambiguous, choose the most restrained interpretation and note the decision.
+
+Now build the screen I describe below.</pre>
+              <button class="button button-primary button-sm" type="button" data-copy-target="[data-prompt-text]"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy prompt</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="prevnext" aria-label="Browse systems">
+      <a class="prevnext-link prevnext-prev" href="/design/claude/"><span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg> Previous</span><b>Claude</b><em>AI &amp; LLM Platforms</em></a>
+      <a class="prevnext-link prevnext-next" href="/design/deepseek/"><span>Next <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span><b>DeepSeek</b><em>AI &amp; LLM Platforms</em></a>
+    </nav>
+
+    
+    <section class="related">
+      <div class="section-heading related-head">
+        <div class="section-heading-top">
+          <p class="eyebrow">More in AI &amp; LLM Platforms</p>
+          <a class="text-link" href="/category/ai-and-llm-platforms/">All 43 systems <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+        <h2>Keep <em>looking.</em></h2>
+      </div>
+      <div class="card-grid card-grid-related">
+        
+  <a class="system-card" href="/design/anthropic/" data-category="ai-and-llm-platforms" data-mode="light" data-search="anthropic ai safety lab. warm ivory paper, sans lead-ins running into serif sentences, oat-toned pills ai &amp; llm platforms anthropic anthropic serif anthropic sans anthropic sans anthropic serif anthropic sans anthropic sans anthropic sans anthropic sans anthropic sans anthropic serif anthropic serif anthropic sans anthropic sans anthropic sans anthropic sans anthropic sans anthropic mono anthropic mono jetbrains mono primary primary on primary on-primary charcoal charcoal control dark control-dark canvas canvas surface card surface-card surface strong surface-strong surface dark surface-dark hairline hairline hairline strong hairline-strong hairline dark hairline-dark ink ink ink muted ink-muted ink subtle ink-subtle ink faint ink-faint">
+    <div class="card-visual" style="--s-canvas:#faf9f5;--s-ink:#141413;--s-primary:#141413;--s-on-primary:#faf9f5;--s-surface:#f5f4ed;--s-line:#dedcd1;--s-muted:#050504;--s-aa:#141413;--s-accent:#141413;--s-radius:10px;--s-font-display:Georgia, &quot;Times New Roman&quot;, serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-word">
+        <span class="cv-number">001</span>
+        <span class="cv-corner" style="background:#141413"></span>
+        <span class="cv-wordmark" style="font-family:Georgia, &quot;Times New Roman&quot;, serif">Anthropic</span>
+        <span class="cv-wordmark-line"></span>
+        <span class="cv-foot"><span>AI &amp; LLM Platforms</span><span>Light</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Anthropic</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">AI safety lab. Warm ivory paper, sans lead-ins running into serif sentences, oat-toned pills</p>
+      <div class="card-meta">
+        <span>AI &amp; LLM Platforms</span>
+        <span class="meta-dot"></span>
+        <span>15 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/cerebras/" data-category="ai-and-llm-platforms" data-mode="light" data-search="cerebras ai chips. white technical pages, wafer-scale diagrams, orange accent, mono specs. ai &amp; llm platforms cerebras inter inter inter inter inter inter inter inter inter inter inter inter primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#0a0a0a;--s-primary:#ff5a1f;--s-on-primary:#262626;--s-surface:#f7f7f7;--s-line:#e5e5e5;--s-muted:#050505;--s-aa:#e6511c;--s-accent:#ffe1d7;--s-radius:6px;--s-font-display:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-glyph">
+        <span class="cv-number">002</span>
+        <span class="cv-mode">Light</span>
+        <span class="cv-aa" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span>
+        <span class="cv-glyph-foot"><span>Inter</span><span>56px</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Cerebras</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">AI chips. White technical pages, wafer-scale diagrams, orange accent, mono specs.</p>
+      <div class="card-meta">
+        <span>AI &amp; LLM Platforms</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/character/" data-category="ai-and-llm-platforms" data-mode="light" data-search="character.ai ai companion chat. quiet zinc-grey shell, single near-black pill cta, floating sign-up card ai &amp; llm platforms character athauss athauss athauss athauss athauss athauss athauss athauss athauss athauss athauss athauss athauss athauss athauss athauss athauss primary primary on primary on-primary primary deep primary-deep canvas canvas canvas soft canvas-soft surface raised surface-raised white white black black ink ink ink deep ink-deep ink muted ink-muted hairline hairline hairline strong hairline-strong outline gray outline-gray chip chip aurora cyan aurora-cyan aurora lilac aurora-lilac aurora cream aurora-cream">
+    <div class="card-visual" style="--s-canvas:#f4f4f5;--s-ink:#26272b;--s-primary:#202024;--s-on-primary:#fafafa;--s-surface:#ececed;--s-line:#d9d9df;--s-muted:#040405;--s-aa:#202024;--s-accent:#f2d0ff;--s-radius:20px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-ui">
+        <span class="cv-number">003</span>
+        <span class="cv-mode">Light</span>
+        <div class="cv-window">
+          <div class="cv-bar"><i></i><i></i><i></i><span></span></div>
+          <div class="cv-nav"><b>Character.AI</b><span></span><span></span><em></em></div>
+          <div class="cv-hero">
+            <div class="cv-lines"><i class="l1"></i><i class="l2"></i><i class="l3"></i><span class="cv-btn"></span></div>
+            <div class="cv-tile"><span class="cv-tile-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Character.AI</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">AI companion chat. Quiet zinc-grey shell, single near-black pill CTA, floating sign-up card</p>
+      <div class="card-meta">
+        <span>AI &amp; LLM Platforms</span>
+        <span class="meta-dot"></span>
+        <span>18 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/chatgpt/" data-category="ai-and-llm-platforms" data-mode="light" data-search="chatgpt ai assistant. warm off-white chat shell, near-black ink, centered prompt, quiet composer. ai &amp; llm platforms chatgpt söhne söhne söhne söhne söhne söhne söhne söhne söhne söhne söhne söhne primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#0d0d0d;--s-primary:#10a37f;--s-on-primary:#262626;--s-surface:#f7f7f8;--s-line:#e5e5e5;--s-muted:#050506;--s-aa:#0f9b79;--s-accent:#b45309;--s-radius:12px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-pal">
+        <span class="cv-number">004</span>
+        <span class="cv-mode">Light</span>
+        <div class="cv-strips">
+          <span style="background:#10a37f"></span><span style="background:#0d8668"></span><span style="background:#d4eee8"></span><span style="background:#ffffff"></span><span style="background:#0d0d0d"></span>
+        </div>
+        <div class="cv-pal-meta">
+          <span class="cv-pal-name" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">ChatGPT</span>
+          <span class="cv-pal-hex">#10a37f</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>ChatGPT</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">AI assistant. Warm off-white chat shell, near-black ink, centered prompt, quiet composer.</p>
+      <div class="card-meta">
+        <span>AI &amp; LLM Platforms</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/claude/" data-category="ai-and-llm-platforms" data-mode="light" data-search="claude anthropic&#39;s ai assistant. warm terracotta accent, clean editorial layout ai &amp; llm platforms claude copernicus copernicus copernicus copernicus styreneb styreneb styreneb styreneb styreneb styreneb styreneb jetbrains mono styreneb styreneb primary primary primary active primary-active primary disabled primary-disabled ink ink body body body strong body-strong muted muted muted soft muted-soft hairline hairline hairline soft hairline-soft canvas canvas surface soft surface-soft surface card surface-card surface cream strong surface-cream-strong surface dark surface-dark surface dark elevated surface-dark-elevated surface dark soft surface-dark-soft on primary on-primary on dark on-dark on dark soft on-dark-soft accent teal accent-teal accent amber accent-amber success success warning warning error error">
+    <div class="card-visual" style="--s-canvas:#faf9f5;--s-ink:#141413;--s-primary:#cc785c;--s-on-primary:#262626;--s-surface:#efe9de;--s-line:#e6dfd8;--s-muted:#050505;--s-aa:#c27257;--s-accent:#d4a017;--s-radius:8px;--s-font-display:Georgia, &quot;Times New Roman&quot;, serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-word">
+        <span class="cv-number">005</span>
+        <span class="cv-corner" style="background:#cc785c"></span>
+        <span class="cv-wordmark" style="font-family:Georgia, &quot;Times New Roman&quot;, serif">Claude</span>
+        <span class="cv-wordmark-line"></span>
+        <span class="cv-foot"><span>AI &amp; LLM Platforms</span><span>Light</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Claude</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Anthropic&#39;s AI assistant. Warm terracotta accent, clean editorial layout</p>
+      <div class="card-meta">
+        <span>AI &amp; LLM Platforms</span>
+        <span class="meta-dot"></span>
+        <span>25 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/deepseek/" data-category="ai-and-llm-platforms" data-mode="light" data-search="deepseek open-weight llm lab. glass prompt box in a pale blue sky, thin montserrat headlines ai &amp; llm platforms deepseek montserrat montserrat montserrat dm sans dm sans montserrat dm sans dm sans dm sans dm sans dm sans dm sans dm sans dm sans dm sans dm sans dm sans dm sans dm sans dm sans sf mono sf pro text sf pro text primary primary on primary on-primary primary tint primary-tint headline navy headline-navy sky haze sky-haze canvas canvas surface surface glass glass pill fill pill-fill ink ink ink strong ink-strong ink muted ink-muted ink soft ink-soft hairline hairline pill border pill-border chip border chip-border button dark button-dark harness canvas harness-canvas harness card harness-card code surface code-surface harness glow harness-glow harness pill harness-pill on dark muted on-dark-muted">
+    <div class="card-visual" style="--s-canvas:#f9f8f8;--s-ink:#1e232c;--s-primary:#4176e6;--s-on-primary:#0d0d0d;--s-surface:#ffffff;--s-line:#eae9e9;--s-muted:#040404;--s-aa:#4176e6;--s-accent:#c0d0ee;--s-radius:12px;--s-font-display:&quot;Montserrat&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;DM Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-glyph">
+        <span class="cv-number">007</span>
+        <span class="cv-mode">Light</span>
+        <span class="cv-aa" style="font-family:&quot;Montserrat&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span>
+        <span class="cv-glyph-foot"><span>Montserrat</span><span>50px</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>DeepSeek</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Open-weight LLM lab. Glass prompt box in a pale blue sky, thin Montserrat headlines</p>
+      <div class="card-meta">
+        <span>AI &amp; LLM Platforms</span>
+        <span class="meta-dot"></span>
+        <span>23 colors</span>
+      </div>
+    </div>
+  </a>
+      </div>
+    </section>
+  </div></main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-lead">
+        <div class="footer-brand">
+          <span class="brand-mark brand-mark-lg"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+          <p class="footer-wordmark">design-md<span>.</span>online<br><em>index</em></p>
+          <p class="footer-blurb">A field guide to design systems, written for humans and their agents.</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <p class="footer-heading">Library</p>
+            <a href="/#collection">All systems</a>
+            <a href="/#categories">Categories</a>
+            <a href="/#how">How it works</a>
+            <a href="/about/">About the index</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">Categories</p>
+            <a href="/category/ai-and-llm-platforms/">AI &amp; LLM Platforms</a><a href="/category/developer-tools-and-ides/">Developer Tools &amp; IDEs</a><a href="/category/backend-database-and-devops/">Backend, Database &amp; DevOps</a><a href="/category/productivity-and-saas/">Productivity &amp; SaaS</a><a href="/category/design-and-creative-tools/">Design &amp; Creative Tools</a><a href="/category/fintech-and-crypto/">Fintech &amp; Crypto</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">For agents</p>
+            <a href="/llms.txt">llms.txt</a>
+            <a href="/data/systems.json">systems.json</a>
+            <a href="/sitemap.xml">sitemap.xml</a>
+            <a href="/design/stripe/DESIGN.md" download>Example DESIGN.md</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>An independent, open-source index of the awesome-design-md collection.</p>
+        <p>Brand names and design languages belong to their owners. Built for study, not imitation.</p>
+      </div>
+    </div>
+  </footer><div class="toast" role="status" aria-live="polite" data-toast></div><script src="/assets/app.js" defer></script></body></html>

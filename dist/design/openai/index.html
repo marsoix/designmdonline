@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="en" data-theme="light" class="is-detail">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenAI Design System &amp; DESIGN.md — design-md.online</title>
+  <meta name="description" content="AI research and products. Editorial near-monochrome stage, black ink on paper white, full-bleed imagery.">
+  <link rel="canonical" href="https://design-md.online/design/openai/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#f4efe4">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="design-md.online">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="OpenAI Design System &amp; DESIGN.md — design-md.online">
+  <meta property="og:description" content="AI research and products. Editorial near-monochrome stage, black ink on paper white, full-bleed imagery.">
+  <meta property="og:url" content="https://design-md.online/design/openai/">
+  <meta property="og:image" content="https://design-md.online/assets/og.png">
+  <meta property="og:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OpenAI Design System &amp; DESIGN.md — design-md.online">
+  <meta name="twitter:description" content="AI research and products. Editorial near-monochrome stage, black ink on paper white, full-bleed imagery.">
+  <meta name="twitter:image" content="https://design-md.online/assets/og.png">
+  <meta name="twitter:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://design-md.online/design/openai/#design-md","name":"OpenAI DESIGN.md","description":"AI research and products. Editorial near-monochrome stage, black ink on paper white, full-bleed imagery","url":"https://design-md.online/design/openai/","codeSampleType":"text/markdown","programmingLanguage":"Markdown","about":{"@type":"Thing","name":"AI & LLM Platforms"},"isPartOf":{"@id":"https://design-md.online/#website"},"publisher":{"@type":"Organization","name":"design-md.online","url":"https://design-md.online/"},"encoding":{"@type":"MediaObject","contentUrl":"https://design-md.online/design/openai/DESIGN.md","encodingFormat":"text/markdown"},"keywords":"OpenAI, design system, DESIGN.md, AI & LLM Platforms, OpenAI Sans, OpenAI Sans"},{"@type":"BreadcrumbList","@id":"https://design-md.online/design/openai/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Index","item":"https://design-md.online/"},{"@type":"ListItem","position":2,"name":"AI & LLM Platforms","item":"https://design-md.online/category/ai-and-llm-platforms/"},{"@type":"ListItem","position":3,"name":"OpenAI","item":"https://design-md.online/design/openai/"}]}]}</script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("adm-theme");
+        var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.dataset.theme = theme;
+      } catch (error) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+        <span class="brand-type">design-md<span class="brand-dot">.</span>online</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/#collection">Library</a><a href="/#how">How it works</a><a href="/about/">About</a>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-sun"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg></span>
+          <span class="theme-moon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg></span>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="menu-open"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+          <span class="menu-close"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </header><main id="main">
+  <div class="detail container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Index</a><span>/</span>
+      <a href="/category/ai-and-llm-platforms/">AI &amp; LLM Platforms</a><span>/</span>
+      <span aria-current="page">OpenAI</span>
+    </nav>
+
+    <header class="detail-head">
+      <div class="detail-kicker">
+        <a class="kicker-category" href="/category/ai-and-llm-platforms/">AI &amp; LLM Platforms</a>
+        <span class="kicker-dot"></span>
+        <span>Light theme</span>
+        <span class="kicker-dot"></span>
+        <span>No. 029 / 334</span>
+      </div>
+      <div class="detail-head-grid">
+        <div class="detail-title">
+          <h1>OpenAI</h1>
+          <p class="detail-tagline">AI research and products. Editorial near-monochrome stage, black ink on paper white, full-bleed imagery</p>
+          <div class="detail-badges">
+            <span class="badge"><i class="badge-swatch" style="background:#ffffff;border-color:#e5e7eb"></i>#ffffff</span>
+            <span class="badge"><i class="badge-swatch" style="background:#000000;border-color:transparent"></i>#000000</span>
+            <span class="badge">17 colors</span>
+            <span class="badge">9 type styles</span>
+            <span class="badge">12px radius</span>
+          </div>
+        </div>
+        <aside class="use-card">
+          <p class="aside-label">Use this system</p>
+          <div class="action-list">
+            <button class="action-btn action-btn-primary" type="button" data-copy-url="/design/openai/DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy DESIGN.md</button>
+            <a class="action-btn" href="/design/openai/DESIGN.md" download="openai-DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></svg> Download file</a>
+            <a class="action-btn" href="#document"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Zm0 0v5h5"/></svg> Read the document</a>
+          </div>
+          <p class="action-note">Drop it in your project root, then tell your agent to read it before writing UI.</p>
+        </aside>
+      </div>
+    </header>
+
+    <nav class="identity-nav" aria-label="Jump to tokens">
+      <a href="#palette"><span>Palette</span><b>17 colors</b></a>
+      <a href="#typography"><span>Typography</span><b>9 styles</b></a>
+      <a href="#shape"><span>Shape &amp; space</span><b>12px radius</b></a>
+      <a href="#document"><span>DESIGN.md</span><b>Copy · Download</b></a>
+    </nav>
+
+    <section class="specimen-section" aria-label="Live specimen">
+      
+  <div class="specimen-stage">
+    <div class="specimen-browser">
+      <div class="demo-chrome">
+        <span class="demo-traffic"><i></i><i></i><i></i></span>
+        <span class="demo-url"><span class="demo-lock"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Zm0 0v5h5"/></svg></span>openai<b>/design</b></span>
+        <span class="demo-live"><i></i>Light theme</span>
+      </div>
+      <div class="specimen-body">
+        
+  <div class="mini mini-large" style="--s-canvas:#ffffff;--s-ink:#000000;--s-primary:#000000;--s-on-primary:#ffffff;--s-surface:#f5f5f5;--s-line:#e5e7eb;--s-muted:#060606;--s-aa:#000000;--s-accent:#ffea8f;--s-radius:12px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+    <div class="mini-nav">
+      <span class="mini-brand"><span class="mini-logo">O</span><span class="mini-wordmark">OpenAI</span></span>
+      <span class="mini-links"><span>Product</span><span>Company</span><span>Pricing</span></span>
+      <span class="mini-pill">Get started</span>
+    </div>
+    <div class="mini-hero">
+      <div class="mini-copy">
+        <span class="mini-eyebrow">AI &amp; LLM Platforms</span>
+        <div class="mini-title" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:48px;font-weight:500;line-height:1.16;letter-spacing:-1.44px">Intelligence, with a point of view.</div>
+        <p class="mini-text">AI research and products. Editorial near-monochrome stage, black ink on paper white, full-bleed imagery</p>
+        <div class="mini-actions">
+          <span class="mini-btn mini-btn-solid">Start building</span>
+          <span class="mini-btn mini-btn-ghost">Documentation</span>
+        </div>
+      </div>
+      <div class="mini-specimen">
+        <div class="mini-specimen-top"><span>Type specimen</span><span>Display</span></div>
+        <div class="mini-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</div>
+        <div class="mini-specimen-meta"><span>OpenAI Sans</span><span>48px</span></div>
+        <div class="mini-swatch-row"><i style="background:#000000" title="Primary #000000"></i><i style="background:#ffffff" title="On Primary #ffffff"></i><i style="background:#000000" title="Ink #000000"></i><i style="background:#333333" title="Charcoal #333333"></i><i style="background:#47484f" title="Graphite #47484f"></i></div>
+      </div>
+    </div>
+    <div class="mini-foot">
+      <span class="mini-foot-item"><i style="background:#000000"></i>#000000</span>
+      <span class="mini-foot-item">17 color tokens</span>
+      <span class="mini-foot-item">9 type styles</span>
+      <span class="mini-foot-item">12px radius</span>
+    </div>
+  </div>
+      </div>
+    </div>
+    <aside class="specimen-aside" style="--s-canvas:#ffffff;--s-ink:#000000;--s-primary:#000000;--s-on-primary:#ffffff;--s-surface:#f5f5f5;--s-line:#e5e7eb;--s-muted:#060606;--s-aa:#000000;--s-accent:#ffea8f;--s-radius:12px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      <div class="aside-block">
+        <span class="aside-label">Core palette</span>
+        <div class="aside-palette">
+          
+            <span class="aside-swatch">
+              <i style="background:#000000"></i>
+              <span><b>Primary</b><code>#000000</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#ffffff"></i>
+              <span><b>On Primary</b><code>#ffffff</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#000000"></i>
+              <span><b>Ink</b><code>#000000</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#333333"></i>
+              <span><b>Charcoal</b><code>#333333</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#47484f"></i>
+              <span><b>Graphite</b><code>#47484f</code></span>
+            </span>
+        </div>
+      </div>
+      <div class="aside-block">
+        <span class="aside-label">Display face</span>
+        <p class="aside-face" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">OpenAI Sans</p>
+        <p class="aside-note">48px · 500 weight</p>
+      </div>
+      <div class="aside-block">
+        <span class="aside-label">Shape</span>
+        <div class="aside-shape-row">
+          <span class="aside-shape" style="border-radius:12px"></span>
+          <span class="aside-note">12px base radius</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+    </section>
+
+    <section class="token-section" id="palette">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">01</span>
+      <p class="eyebrow">Color</p>
+    </div>
+    <h2>Palette <em>&amp; roles.</em></h2>
+    <p class="section-lead">17 tokens extracted from the file. Ratios shown against the light canvas.</p>
+  </div>
+      
+  <div class="swatch-grid">
+    
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#000000;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">21.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Primary</span>
+            <code>#000000</code>
+            <span class="swatch-role">Brand · primary</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffffff;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">On Primary</span>
+            <code>#ffffff</code>
+            <span class="swatch-role">Text · on-primary</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#000000;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">21.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Ink</span>
+            <code>#000000</code>
+            <span class="swatch-role">Text · ink</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#333333;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">12.6:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Charcoal</span>
+            <code>#333333</code>
+            <span class="swatch-role">Token · charcoal</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#47484f;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">9.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Graphite</span>
+            <code>#47484f</code>
+            <span class="swatch-role">Token · graphite</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#707070;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">5.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Ash</span>
+            <code>#707070</code>
+            <span class="swatch-role">Token · ash</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#767881;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">4.4:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Steel</span>
+            <code>#767881</code>
+            <span class="swatch-role">Token · steel</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#e5e7eb;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.2:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Hairline</span>
+            <code>#e5e7eb</code>
+            <span class="swatch-role">Border · hairline</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#f1f1f1;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Soft Cloud</span>
+            <code>#f1f1f1</code>
+            <span class="swatch-role">Token · soft-cloud</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffffff;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Canvas</span>
+            <code>#ffffff</code>
+            <span class="swatch-role">Surface · canvas</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#7e7e7e;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">4.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Mute</span>
+            <code>#7e7e7e</code>
+            <span class="swatch-role">Token · mute</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#3b82f6;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">3.7:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Focus Ring</span>
+            <code>#3b82f6</code>
+            <span class="swatch-role">Token · focus-ring</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffea8f;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.2:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Accent Marigold</span>
+            <code>#ffea8f</code>
+            <span class="swatch-role">Brand · accent-marigold</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffe15b;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.3:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Accent Honey</span>
+            <code>#ffe15b</code>
+            <span class="swatch-role">Brand · accent-honey</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ff9365;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">2.2:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Accent Coral</span>
+            <code>#ff9365</code>
+            <span class="swatch-role">Brand · accent-coral</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#c93b00;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">5.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Accent Ember</span>
+            <code>#c93b00</code>
+            <span class="swatch-role">Brand · accent-ember</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#8a3a6f;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">7.2:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Accent Plum</span>
+            <code>#8a3a6f</code>
+            <span class="swatch-role">Brand · accent-plum</span>
+          </div>
+        </div>
+  </div>
+    </section>
+
+    <section class="token-section" id="typography">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">02</span>
+      <p class="eyebrow">Typography</p>
+    </div>
+    <h2>The type <em>ramp.</em></h2>
+    <p class="section-lead">Families, sizes, weights and tracking exactly as specified. Local faces fall back to the closest system stack.</p>
+  </div>
+      
+  <div class="type-families">
+    <span class="type-family">OpenAI Sans<em class="is-local">Local</em></span>
+  </div>
+  <div class="type-list">
+    
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Display</span>
+            <span class="type-specs">OpenAI Sans · 48px · 500 / 1.16 · -1.44px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:48px;font-weight:500;line-height:1.16;letter-spacing:-1.44px">Build something worth remembering.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Body Lg</span>
+            <span class="type-specs">OpenAI Sans · 17px · 400 / 1.65 · -0.17px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:17px;font-weight:400;line-height:1.65;letter-spacing:-0.17px">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Label</span>
+            <span class="type-specs">OpenAI Sans · 14px · 500 / 1.0 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:14px;font-weight:500;line-height:1.0;letter-spacing:0">A small detail, considered.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Heading L</span>
+            <span class="type-specs">OpenAI Sans · 28px · 600 / 1.21 · 0.3px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:28px;font-weight:600;line-height:1.21;letter-spacing:0.3px">Clarity at every scale.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Heading M</span>
+            <span class="type-specs">OpenAI Sans · 22px · 500 / 1.26 · -0.22px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:22px;font-weight:500;line-height:1.26;letter-spacing:-0.22px">Clarity at every scale.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Heading S</span>
+            <span class="type-specs">OpenAI Sans · 18px · 500 / 1.32 · -0.18px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:18px;font-weight:500;line-height:1.32;letter-spacing:-0.18px">Clarity at every scale.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Body Md</span>
+            <span class="type-specs">OpenAI Sans · 16px · 400 / 1.50 · -0.16px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:16px;font-weight:400;line-height:1.50;letter-spacing:-0.16px">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Eyebrow</span>
+            <span class="type-specs">OpenAI Sans · 14px · 500 / 1.0 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:14px;font-weight:500;line-height:1.0;letter-spacing:0">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Caption</span>
+            <span class="type-specs">OpenAI Sans · 13px · 500 / 1.0 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:13px;font-weight:500;line-height:1.0;letter-spacing:0">A small detail, considered.</p>
+        </div>
+  </div>
+    </section>
+
+    <section class="token-section" id="shape">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">03</span>
+      <p class="eyebrow">Shape &amp; space</p>
+    </div>
+    <h2>Radii <em>&amp; rhythm.</em></h2>
+    <p class="section-lead">The geometry and spacing scale that give the system its physical feel.</p>
+  </div>
+      <div class="shape-grid">
+        <div class="shape-block">
+          <h3 class="mini-heading">Corner radii</h3>
+          
+  <div class="radius-grid">
+    
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:4px"></span>
+        <span class="radius-meta"><b>Xs</b><code>4px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:6px"></span>
+        <span class="radius-meta"><b>Sm</b><code>6px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:12px"></span>
+        <span class="radius-meta"><b>Md</b><code>12px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:24px"></span>
+        <span class="radius-meta"><b>Lg</b><code>24px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:40px"></span>
+        <span class="radius-meta"><b>Xl</b><code>40px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:9999px"></span>
+        <span class="radius-meta"><b>Full</b><code>9999px</code></span>
+      </div>
+  </div>
+        </div>
+        <div class="shape-block">
+          <h3 class="mini-heading">Spacing scale</h3>
+          
+  <div class="spacing-list">
+    
+      <div class="spacing-row">
+        <code class="spacing-value">8px</code>
+        <span class="spacing-bar"><i style="width:6.666666666666667%"></i></span>
+        <span class="spacing-name">Xxs</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">10px</code>
+        <span class="spacing-bar"><i style="width:8.333333333333332%"></i></span>
+        <span class="spacing-name">Xs</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">12px</code>
+        <span class="spacing-bar"><i style="width:10%"></i></span>
+        <span class="spacing-name">Sm</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">16px</code>
+        <span class="spacing-bar"><i style="width:13.333333333333334%"></i></span>
+        <span class="spacing-name">Md</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">20px</code>
+        <span class="spacing-bar"><i style="width:16.666666666666664%"></i></span>
+        <span class="spacing-name">Lg</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">24px</code>
+        <span class="spacing-bar"><i style="width:20%"></i></span>
+        <span class="spacing-name">Xl</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">32px</code>
+        <span class="spacing-bar"><i style="width:26.666666666666668%"></i></span>
+        <span class="spacing-name">Xxl</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">48px</code>
+        <span class="spacing-bar"><i style="width:40%"></i></span>
+        <span class="spacing-name">Section Sm</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">80px</code>
+        <span class="spacing-bar"><i style="width:66.66666666666666%"></i></span>
+        <span class="spacing-name">Section</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">112px</code>
+        <span class="spacing-bar"><i style="width:93.33333333333333%"></i></span>
+        <span class="spacing-name">Section Lg</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">120px</code>
+        <span class="spacing-bar"><i style="width:100%"></i></span>
+        <span class="spacing-name">Section Xl</span>
+      </div>
+  </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="doc-block" id="document">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">04</span>
+      <p class="eyebrow">The source</p>
+    </div>
+    <h2>Read the <em>file.</em></h2>
+    <p class="section-lead">The complete DESIGN.md behind OpenAI, rendered for reading — or copy the raw Markdown for your agent.</p>
+  </div>
+      <div class="doc-toolbar">
+        <div class="doc-tabs" role="tablist" aria-label="Document view">
+          <button type="button" class="doc-tab is-active" role="tab" aria-selected="true" data-doc-tab="preview">Rendered</button>
+          <button type="button" class="doc-tab" role="tab" aria-selected="false" data-doc-tab="raw">Raw Markdown</button>
+          <button type="button" class="doc-tab" role="tab" aria-selected="false" data-doc-tab="prompt">Agent prompt</button>
+        </div>
+        <div class="doc-toolbar-actions">
+          <button class="copy-btn" type="button" data-copy-url="/design/openai/DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Copy file</span></button>
+          <a class="copy-btn" href="/design/openai/DESIGN.md" download="openai-DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></svg><span>Download</span></a>
+        </div>
+      </div>
+      <div class="doc-layout">
+        
+  <aside class="doc-toc">
+    <div class="toc-sticky">
+      <span class="aside-label">On this page</span>
+      <nav aria-label="Document contents">
+        <a href="#overview" data-toc-link class="toc-depth-2">Overview</a><a href="#colors" data-toc-link class="toc-depth-2">Colors</a><a href="#brand-accent" data-toc-link class="toc-depth-3">Brand &amp; Accent</a><a href="#surface" data-toc-link class="toc-depth-3">Surface</a><a href="#text" data-toc-link class="toc-depth-3">Text</a><a href="#semantic" data-toc-link class="toc-depth-3">Semantic</a><a href="#imagery-accent-extracted-from-in-content-gradient-art-not-used-for-chrome" data-toc-link class="toc-depth-3">Imagery Accent (extracted from in-content gradient art, not used for chrome)</a><a href="#typography" data-toc-link class="toc-depth-2">Typography</a><a href="#font-family" data-toc-link class="toc-depth-3">Font Family</a><a href="#hierarchy" data-toc-link class="toc-depth-3">Hierarchy</a><a href="#principles" data-toc-link class="toc-depth-3">Principles</a><a href="#layout" data-toc-link class="toc-depth-2">Layout</a><a href="#spacing-system" data-toc-link class="toc-depth-3">Spacing System</a><a href="#grid-container" data-toc-link class="toc-depth-3">Grid &amp; Container</a><a href="#whitespace-philosophy" data-toc-link class="toc-depth-3">Whitespace Philosophy</a><a href="#elevation-depth" data-toc-link class="toc-depth-2">Elevation &amp; Depth</a><a href="#decorative-depth" data-toc-link class="toc-depth-3">Decorative Depth</a><a href="#shapes" data-toc-link class="toc-depth-2">Shapes</a><a href="#border-radius-scale" data-toc-link class="toc-depth-3">Border Radius Scale</a><a href="#photography-geometry" data-toc-link class="toc-depth-3">Photography Geometry</a><a href="#components" data-toc-link class="toc-depth-2">Components</a><a href="#buttons" data-toc-link class="toc-depth-3">Buttons</a><a href="#inputs-forms" data-toc-link class="toc-depth-3">Inputs &amp; Forms</a><a href="#cards-containers" data-toc-link class="toc-depth-3">Cards &amp; Containers</a><a href="#navigation" data-toc-link class="toc-depth-3">Navigation</a><a href="#composition-components" data-toc-link class="toc-depth-3">Composition Components</a><a href="#do-s-and-don-ts" data-toc-link class="toc-depth-2">Do&#39;s and Don&#39;ts</a><a href="#do" data-toc-link class="toc-depth-3">Do</a><a href="#don-t" data-toc-link class="toc-depth-3">Don&#39;t</a><a href="#responsive-behavior" data-toc-link class="toc-depth-2">Responsive Behavior</a><a href="#breakpoints" data-toc-link class="toc-depth-3">Breakpoints</a><a href="#touch-targets" data-toc-link class="toc-depth-3">Touch Targets</a><a href="#collapsing-strategy" data-toc-link class="toc-depth-3">Collapsing Strategy</a><a href="#image-behavior" data-toc-link class="toc-depth-3">Image Behavior</a><a href="#iteration-guide" data-toc-link class="toc-depth-2">Iteration Guide</a><a href="#known-gaps" data-toc-link class="toc-depth-2">Known Gaps</a>
+      </nav>
+    </div>
+  </aside>
+        <div class="doc-main">
+          <div class="doc-pane is-active" data-doc-pane="preview">
+            <article class="prose"><h2 id="overview">Overview<a class="heading-anchor" href="#overview" aria-label="Link to Overview">#</a></h2>
+<p>OpenAI&#39;s marketing surface reads like a contemporary research library: white paper on every spread, OpenAI Sans set tight at large sizes, and a discipline that reserves color almost entirely for imagery. The chrome — nav, buttons, cards, dividers — is rendered in black, white, and a single soft-cloud gray (<span class="tok-inline"><span class="tok-inline-dot" style="background:#f1f1f1"></span><code>{colors.soft-cloud}</code></span>). Everything chromatic — gradient meshes, abstract artwork, photography — lives inside content blocks: square story cards, story tiles, hero feature panels. The contrast between the muted shell and the saturated content is the system&#39;s signature.</p>
+<p>Density is generous but not airy. Section breathing room sits at 80–120px (<code>{spacing.section}</code> to <code>{spacing.section-xl}</code>); inside a section, content packs tightly into 12-column grids with 24px (<code>{spacing.xl}</code>) gutters. Cards lean small-radius (6px, <code>{rounded.sm}</code>) for a paper-card feel rather than the rubber-pillow rounding common in consumer SaaS — except for buttons and chips, which are full pills (<code>{rounded.full}</code>) and become the system&#39;s most recognizable shape signature. Borders are barely-there 1px hairlines (<span class="tok-inline"><span class="tok-inline-dot" style="background:#e5e7eb"></span><code>{colors.hairline}</code></span>); shadows are nearly invisible (a 4px/0.02-alpha lift at most).</p>
+<p>The result is a visual voice that wants to feel timeless and editorial rather than trendy. Pages don&#39;t beg for attention — they expect you to read them.</p>
+<p><strong>Key Characteristics:</strong></p>
+<ul><li>Near-monochrome chrome (<span class="tok-inline"><span class="tok-inline-dot" style="background:#000000"></span><code>{colors.ink}</code></span>, <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span>, <span class="tok-inline"><span class="tok-inline-dot" style="background:#f1f1f1"></span><code>{colors.soft-cloud}</code></span>) with all chromatic energy delegated to imagery and gradient meshes.</li><li>OpenAI Sans across every role, set tightly with negative tracking at display and body sizes (<code>{typography.display}</code> at -1.44px, <code>{typography.body-lg}</code> at -0.17px).</li><li>Pill-shaped controls (<code>{rounded.full}</code>) for buttons, search inputs, chips, and social-auth — paired with subtly-rounded 6px (<code>{rounded.sm}</code>) content cards.</li><li>A single utility surface (<span class="tok-inline"><span class="tok-inline-dot" style="background:#f1f1f1"></span><code>{colors.soft-cloud}</code></span>) used for secondary buttons, research cards, and the bottom CTA band — so the entire system runs on canvas + one off-white.</li><li>Content-first card grids that feel closer to magazine layouts (story tiles, recent-news rows, research panels) than to a SaaS dashboard.</li><li>Pricing pages collapse to a black-and-white feature comparison table with full-width section padding — even the most &quot;salesy&quot; surface refuses to introduce accent color.</li><li>Spacing scale built on an 8px base (<code>{spacing.xxs}</code> through <code>{spacing.section-xl}</code>) with three distinct large-section rhythms (80 / 112 / 120).</li></ul>
+<h2 id="colors">Colors<a class="heading-anchor" href="#colors" aria-label="Link to Colors">#</a></h2>
+<h3 id="brand-accent">Brand &amp; Accent<a class="heading-anchor" href="#brand-accent" aria-label="Link to Brand &amp; Accent">#</a></h3>
+<ul><li><strong>Ink</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#000000"></span><code>{colors.primary}</code></span> — <code>#000000</code>): Primary action background, headlines, and brand wordmark. The single dominant color in the system.</li><li><strong>Paper</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span> — <code>#ffffff</code>): Default page and card surface. Carries every layout.</li><li><strong>Soft Cloud</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#f1f1f1"></span><code>{colors.soft-cloud}</code></span> — <code>#f1f1f1</code>): The system&#39;s only utility surface — secondary button background, search-pill chrome, research-card fill, bottom CTA band.</li></ul>
+<h3 id="surface">Surface<a class="heading-anchor" href="#surface" aria-label="Link to Surface">#</a></h3>
+<ul><li><strong>Canvas</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span>): Default background for nav, body, cards, footer.</li><li><strong>Soft Cloud</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#f1f1f1"></span><code>{colors.soft-cloud}</code></span>): Secondary surface for utility buttons, chip backgrounds, and the bottom-of-page CTA band.</li><li><strong>Hairline</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#e5e7eb"></span><code>{colors.hairline}</code></span> — <code>#e5e7eb</code>): 1px borders on inputs, outlined buttons, footer dividers, and pricing-table row separators.</li></ul>
+<h3 id="text">Text<a class="heading-anchor" href="#text" aria-label="Link to Text">#</a></h3>
+<ul><li><strong>Ink</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#000000"></span><code>{colors.ink}</code></span> — <code>#000000</code>): Headlines and primary body copy on light surfaces.</li><li><strong>Charcoal</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#333333"></span><code>{colors.charcoal}</code></span> — <code>#333333</code>): Secondary body copy and dense table text.</li><li><strong>Graphite</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#47484f"></span><code>{colors.graphite}</code></span> — <code>#47484f</code>): Tertiary copy, footer link text, footnote-weight content.</li><li><strong>Steel</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#767881"></span><code>{colors.steel}</code></span> — <code>#767881</code>): Muted captions and metadata.</li><li><strong>Ash</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#707070"></span><code>{colors.ash}</code></span> — <code>#707070</code>): Disabled-button text and inactive state copy.</li><li><strong>Mute</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#7e7e7e"></span><code>{colors.mute}</code></span> — <code>#7e7e7e</code>): Placeholder text inside <code>{component.text-input}</code>.</li></ul>
+<h3 id="semantic">Semantic<a class="heading-anchor" href="#semantic" aria-label="Link to Semantic">#</a></h3>
+<ul><li><strong>Focus Ring</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#3b82f6"></span><code>{colors.focus-ring}</code></span> — <code>#3b82f6</code>): Browser-default focus outline on inputs and pill buttons. Reserved exclusively for the keyboard-focus signal — never used for interactive icons or copy emphasis.</li></ul>
+<h3 id="imagery-accent-extracted-from-in-content-gradient-art-not-used-for-chrome">Imagery Accent (extracted from in-content gradient art, not used for chrome)<a class="heading-anchor" href="#imagery-accent-extracted-from-in-content-gradient-art-not-used-for-chrome" aria-label="Link to Imagery Accent (extracted from in-content gradient art, not used for chrome)">#</a></h3>
+<ul><li><strong>Marigold</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#ffea8f"></span><code>{colors.accent-marigold}</code></span> — <code>#ffea8f</code>), <strong>Honey</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#ffe15b"></span><code>{colors.accent-honey}</code></span> — <code>#ffe15b</code>), <strong>Coral</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#ff9365"></span><code>{colors.accent-coral}</code></span> — <code>#ff9365</code>), <strong>Ember</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#c93b00"></span><code>{colors.accent-ember}</code></span> — <code>#c93b00</code>), <strong>Plum</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#8a3a6f"></span><code>{colors.accent-plum}</code></span> — <code>#8a3a6f</code>): Recurring stops inside hero artwork, story-card thumbnails, and the GPT-5.5 launch mesh. These never paint a button, divider, or text — they live exclusively inside imagery.</li></ul>
+<h2 id="typography">Typography<a class="heading-anchor" href="#typography" aria-label="Link to Typography">#</a></h2>
+<h3 id="font-family">Font Family<a class="heading-anchor" href="#font-family" aria-label="Link to Font Family">#</a></h3>
+<p>The entire system is set in <strong>OpenAI Sans</strong>, the proprietary geometric humanist sans designed for the brand. It has lightly-rounded terminals, a modestly-low x-height, and a single-story <code>g</code>. OpenType features <code>calt</code> and <code>liga</code> are enabled across every text role so contextual alternates and standard ligatures render automatically.</p>
+<p>Because OpenAI Sans is proprietary, public implementations should fall back to a similar sans stack. Recommended substitutes (in order): <strong>Söhne</strong>, <strong>Inter</strong> with <code>font-feature-settings: &quot;ss01&quot; 1</code>, <strong>General Sans</strong>. After substitution, line-height usually needs a 1–2% increase to compensate for OpenAI Sans&#39;s slightly tighter metrics; tracking should remain negative on all sizes ≥ 16px.</p>
+<h3 id="hierarchy">Hierarchy<a class="heading-anchor" href="#hierarchy" aria-label="Link to Hierarchy">#</a></h3>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Token</th><th style="text-align:left">Size</th><th style="text-align:left">Weight</th><th style="text-align:left">Line Height</th><th style="text-align:left">Letter Spacing</th><th style="text-align:left">Use</th></tr></thead><tbody><tr><td style="text-align:left"><code>{typography.display}</code></td><td style="text-align:left">48px</td><td style="text-align:left">500</td><td style="text-align:left">1.16</td><td style="text-align:left">-1.44px</td><td style="text-align:left">Hero headlines and full-width section opens</td></tr><tr><td style="text-align:left"><code>{typography.heading-l}</code></td><td style="text-align:left">28px</td><td style="text-align:left">600</td><td style="text-align:left">1.21</td><td style="text-align:left">0.3px</td><td style="text-align:left">Major section headings (&quot;Stories&quot;, &quot;Recent news&quot;)</td></tr><tr><td style="text-align:left"><code>{typography.heading-m}</code></td><td style="text-align:left">22px</td><td style="text-align:left">500</td><td style="text-align:left">1.26</td><td style="text-align:left">-0.22px</td><td style="text-align:left">Card-title role inside hero feature cards and pricing tiers</td></tr><tr><td style="text-align:left"><code>{typography.heading-s}</code></td><td style="text-align:left">18px</td><td style="text-align:left">500</td><td style="text-align:left">1.32</td><td style="text-align:left">-0.18px</td><td style="text-align:left">Story-card titles and inline-card headings</td></tr><tr><td style="text-align:left"><code>{typography.body-lg}</code></td><td style="text-align:left">17px</td><td style="text-align:left">400</td><td style="text-align:left">1.65</td><td style="text-align:left">-0.17px</td><td style="text-align:left">Default body, search input copy, pricing description</td></tr><tr><td style="text-align:left"><code>{typography.body-md}</code></td><td style="text-align:left">16px</td><td style="text-align:left">400</td><td style="text-align:left">1.50</td><td style="text-align:left">-0.16px</td><td style="text-align:left">Footer links, dense table cells, secondary copy</td></tr><tr><td style="text-align:left"><code>{typography.label}</code></td><td style="text-align:left">14px</td><td style="text-align:left">500</td><td style="text-align:left">1.0</td><td style="text-align:left">0</td><td style="text-align:left">Button text, chip text, nav links</td></tr><tr><td style="text-align:left"><code>{typography.eyebrow}</code></td><td style="text-align:left">14px</td><td style="text-align:left">500</td><td style="text-align:left">1.0</td><td style="text-align:left">0</td><td style="text-align:left">All-caps category eyebrows above story titles (<code>text-transform: capitalize</code> is also used)</td></tr><tr><td style="text-align:left"><code>{typography.caption}</code></td><td style="text-align:left">13px</td><td style="text-align:left">500</td><td style="text-align:left">1.0</td><td style="text-align:left">0</td><td style="text-align:left">Footer micro-copy, footnote-style links</td></tr></tbody></table></div>
+<h3 id="principles">Principles<a class="heading-anchor" href="#principles" aria-label="Link to Principles">#</a></h3>
+<ul><li><strong>Tight tracking is the brand voice.</strong> Every body and heading role at 16px or larger applies negative letter-spacing — it makes long headlines and dense lede paragraphs feel sculpted rather than mechanical.</li><li><strong>One family, eight roles.</strong> The system never reaches for a serif, mono, or accent face. Distinction comes from size, weight, and tracking, not from family contrast.</li><li><strong>Heading-to-body weight gap stays modest.</strong> Most headings sit at weight 500; only <code>{typography.heading-l}</code> rises to 600. The display role stays at 500 — emphasis comes from scale, not weight.</li><li><strong>Caption and label sizes intentionally land at line-height 1.0</strong> — they are designed for chip and button containers where vertical centering needs to be exact.</li></ul>
+<h2 id="layout">Layout<a class="heading-anchor" href="#layout" aria-label="Link to Layout">#</a></h2>
+<h3 id="spacing-system">Spacing System<a class="heading-anchor" href="#spacing-system" aria-label="Link to Spacing System">#</a></h3>
+<ul><li><strong>Base unit:</strong> 8px (<code>{spacing.xxs}</code>).</li><li><strong>Tokens:</strong> <code>{spacing.xxs}</code> 8 · <code>{spacing.xs}</code> 10 · <code>{spacing.sm}</code> 12 · <code>{spacing.md}</code> 16 · <code>{spacing.lg}</code> 20 · <code>{spacing.xl}</code> 24 · <code>{spacing.xxl}</code> 32 · <code>{spacing.section-sm}</code> 48 · <code>{spacing.section}</code> 80 · <code>{spacing.section-lg}</code> 112 · <code>{spacing.section-xl}</code> 120.</li><li><strong>Section padding:</strong> <code>{spacing.section}</code> (80px) is the default vertical breathing room between content bands. Hero sections open at <code>{spacing.section-lg}</code> (112px). Footer top-padding sits at <code>{spacing.section-xl}</code> (120px).</li><li><strong>Card internal padding:</strong> <code>{spacing.xl}</code> (24px) for hero feature and research cards; <code>{spacing.xxl}</code> (32px) for pricing tier cards.</li><li><strong>Grid gutters:</strong> <code>{spacing.xl}</code> (24px) on desktop story / news / research grids.</li></ul>
+<h3 id="grid-container">Grid &amp; Container<a class="heading-anchor" href="#grid-container" aria-label="Link to Grid &amp; Container">#</a></h3>
+<p>The marketing pages center on a roughly 1280px max-width container with generous outer gutters. Content grids inside resolve to:</p>
+<ul><li><strong>Story grid:</strong> 3 columns on desktop, 2 on tablet, 1 on mobile.</li><li><strong>Recent news grid:</strong> 4 columns on desktop, 2 on tablet, 1 on mobile.</li><li><strong>Pricing tier grid:</strong> 3 equal-width columns on desktop, stacking to a single column on mobile.</li><li><strong>Hero composition (homepage):</strong> an asymmetric arrangement — large 2/3-width feature card paired with a 1/3-width vertical stack of two smaller cards.</li></ul>
+<h3 id="whitespace-philosophy">Whitespace Philosophy<a class="heading-anchor" href="#whitespace-philosophy" aria-label="Link to Whitespace Philosophy">#</a></h3>
+<p>Whitespace works as a paragraph break between dense content modules. Inside a module, OpenAI packs material tightly — story-card titles butt up directly under their image, pricing-table rows are separated only by 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#e5e7eb"></span><code>{colors.hairline}</code></span>. Between modules, generous 80–120px gaps create the magazine-spread cadence.</p>
+<h2 id="elevation-depth">Elevation &amp; Depth<a class="heading-anchor" href="#elevation-depth" aria-label="Link to Elevation &amp; Depth">#</a></h2>
+<p>OpenAI&#39;s surface system is essentially flat. The only shadow extracted from rendered chrome is a barely-perceptible dual-layer lift used on lifted cards and floating UI:</p>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Level</th><th style="text-align:left">Treatment</th><th style="text-align:left">Use</th></tr></thead><tbody><tr><td style="text-align:left">Flat</td><td style="text-align:left">None — just a 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#e5e7eb"></span><code>{colors.hairline}</code></span> border or no border at all</td><td style="text-align:left">Default cards, nav bar, footer, pricing rows</td></tr><tr><td style="text-align:left">Subtle Lift</td><td style="text-align:left"><code>0 4px 6px rgba(0,0,0,0.02), 0 0px 2px rgba(0,0,0,0.05)</code></td><td style="text-align:left">Search-pill float on the homepage hero, sticky elements</td></tr></tbody></table></div>
+<p>Depth in OpenAI&#39;s pages does not come from shadows — it comes from <strong>photography acting as a window</strong>. Story cards and the hero feature card use full-bleed imagery that visually recedes against the surrounding canvas, creating a foreground/background relationship without any shadow at all.</p>
+<h3 id="decorative-depth">Decorative Depth<a class="heading-anchor" href="#decorative-depth" aria-label="Link to Decorative Depth">#</a></h3>
+<ul><li><strong>Gradient mesh artwork</strong> (the GPT-5.5 launch panel, hero blocks across <code>chatgpt.com/overview</code>) functions as the system&#39;s primary atmospheric register — soft pastel-to-saturated meshes that tile inside cards.</li><li><strong>Documentary photography</strong> (people in fields, in workshops) appears in the Stories grid; images are always full-bleed inside their card with no inner padding, sitting directly above a tight title block on canvas.</li><li><strong>Iconographic illustration</strong> (CyberAgent, Choco brand cards) uses bold flat color blocks with logo lockups — these never bleed into the chrome but stay contained inside their card boundary.</li></ul>
+<h2 id="shapes">Shapes<a class="heading-anchor" href="#shapes" aria-label="Link to Shapes">#</a></h2>
+<h3 id="border-radius-scale">Border Radius Scale<a class="heading-anchor" href="#border-radius-scale" aria-label="Link to Border Radius Scale">#</a></h3>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Token</th><th style="text-align:left">Value</th><th style="text-align:left">Use</th></tr></thead><tbody><tr><td style="text-align:left"><code>{rounded.xs}</code></td><td style="text-align:left">4px</td><td style="text-align:left">Inline link surfaces, tight tag chips inside pricing rows</td></tr><tr><td style="text-align:left"><code>{rounded.sm}</code></td><td style="text-align:left">6px</td><td style="text-align:left">Default content cards: story cards, news cards, hero feature cards, research cards, pricing tier cards</td></tr><tr><td style="text-align:left"><code>{rounded.md}</code></td><td style="text-align:left">12px</td><td style="text-align:left">(Reserved — used in nested elements where present)</td></tr><tr><td style="text-align:left"><code>{rounded.lg}</code></td><td style="text-align:left">24px</td><td style="text-align:left">(Reserved larger card variant)</td></tr><tr><td style="text-align:left"><code>{rounded.xl}</code></td><td style="text-align:left">40px</td><td style="text-align:left">Medium pill button (40px tall)</td></tr><tr><td style="text-align:left"><code>{rounded.full}</code></td><td style="text-align:left">9999px</td><td style="text-align:left">Tall pill buttons (52–56px), search input, chips, icon-circle buttons, social-auth buttons</td></tr></tbody></table></div>
+<h3 id="photography-geometry">Photography Geometry<a class="heading-anchor" href="#photography-geometry" aria-label="Link to Photography Geometry">#</a></h3>
+<ul><li><strong>Hero feature card image:</strong> roughly 4:3 ratio, full-bleed inside a 6px (<code>{rounded.sm}</code>) card.</li><li><strong>Story card image:</strong> 3:2 portrait-friendly ratio, image fills the top 70% of the card, title and metadata underneath on canvas.</li><li><strong>Recent news image:</strong> square (1:1), title underneath.</li><li><strong>Research card art:</strong> square (1:1) on a 6px-rounded soft-cloud background — these cards differ from story cards by sitting on <span class="tok-inline"><span class="tok-inline-dot" style="background:#f1f1f1"></span><code>{colors.soft-cloud}</code></span> instead of canvas, creating a subtle group within the page.</li><li><strong>Brand icon cards (Choco, CyberAgent):</strong> square with the logo centered on a saturated single-color background — usually reaching to the edge of the 6px-rounded container.</li></ul>
+<h2 id="components">Components<a class="heading-anchor" href="#components" aria-label="Link to Components">#</a></h2>
+<blockquote><strong>No hover states documented.</strong> Per system-wide policy, every component below documents only Default and Pressed/Disabled where genuinely extracted.</blockquote>
+<h3 id="buttons">Buttons<a class="heading-anchor" href="#buttons" aria-label="Link to Buttons">#</a></h3>
+<p><strong><code>button-primary</code></strong> — primary CTA (e.g., &quot;Continue&quot; on the login form, in-card primary actions).</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#000000"></span><code>{colors.primary}</code></span>, text <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.on-primary}</code></span>, type <code>{typography.label}</code>, padding <code>{spacing.md}</code> (16px) horizontal × 14px vertical, height 48px, rounded <code>{rounded.full}</code>.</li></ul>
+<p><strong><code>button-primary-disabled</code></strong></p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#707070"></span><code>{colors.ash}</code></span>, text <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.on-primary}</code></span>, otherwise identical to default.</li></ul>
+<p><strong><code>button-secondary</code></strong> — utility action (filter chip-as-button, &quot;Get started&quot; pill in nav-adjacent contexts).</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#f1f1f1"></span><code>{colors.soft-cloud}</code></span>, text <span class="tok-inline"><span class="tok-inline-dot" style="background:#000000"></span><code>{colors.ink}</code></span>, type <code>{typography.label}</code>, padding <code>{spacing.lg}</code> 20px horizontal × 12px vertical, height 40px, rounded <code>{rounded.full}</code>.</li></ul>
+<p><strong><code>button-outline</code></strong> — social-auth buttons on the login page, &quot;Explore stories&quot; style links.</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span>, text <span class="tok-inline"><span class="tok-inline-dot" style="background:#000000"></span><code>{colors.ink}</code></span>, type <code>{typography.label}</code>, 1px border <span class="tok-inline"><span class="tok-inline-dot" style="background:#e5e7eb"></span><code>{colors.hairline}</code></span>, height 52px, rounded <code>{rounded.full}</code>.</li></ul>
+<p><strong><code>button-icon-circle</code></strong> — circular icon button (search dismiss, modal close, mobile-nav toggle).</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#f1f1f1"></span><code>{colors.soft-cloud}</code></span>, icon <span class="tok-inline"><span class="tok-inline-dot" style="background:#000000"></span><code>{colors.ink}</code></span>, size 40×40px, rounded <code>{rounded.full}</code>.</li></ul>
+<p><strong><code>category-chip</code></strong> — quick-prompt suggestions (&quot;Help me make a meal plan&quot;, &quot;Help me get a job&quot;) under the homepage search input.</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#f1f1f1"></span><code>{colors.soft-cloud}</code></span>, text <span class="tok-inline"><span class="tok-inline-dot" style="background:#000000"></span><code>{colors.ink}</code></span>, type <code>{typography.label}</code>, padding 10×16px, height 36px, rounded <code>{rounded.full}</code>.</li></ul>
+<h3 id="inputs-forms">Inputs &amp; Forms<a class="heading-anchor" href="#inputs-forms" aria-label="Link to Inputs &amp; Forms">#</a></h3>
+<p><strong><code>search-pill</code></strong> — the homepage prompt input (&quot;What can I help with?&quot;).</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span>, 1px border <span class="tok-inline"><span class="tok-inline-dot" style="background:#e5e7eb"></span><code>{colors.hairline}</code></span>, text <span class="tok-inline"><span class="tok-inline-dot" style="background:#000000"></span><code>{colors.ink}</code></span>, placeholder <span class="tok-inline"><span class="tok-inline-dot" style="background:#7e7e7e"></span><code>{colors.mute}</code></span>, type <code>{typography.body-lg}</code>, padding <code>{spacing.md}</code> 16px, height 56px, rounded <code>{rounded.full}</code>. Often paired with a trailing right-aligned <code>button-icon-circle</code> for submit and an interior left-aligned icon for the prompt mode.</li></ul>
+<p><strong><code>text-input</code></strong> + <strong><code>text-input-focused</code></strong> — login email field, support and signup forms.</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span>, 1px border <span class="tok-inline"><span class="tok-inline-dot" style="background:#e5e7eb"></span><code>{colors.hairline}</code></span>, padding <code>{spacing.md}</code> 16px × <code>{spacing.md}</code>, height 56px, rounded <code>{rounded.full}</code>. Focused variant adds a 2px outline of <span class="tok-inline"><span class="tok-inline-dot" style="background:#3b82f6"></span><code>{colors.focus-ring}</code></span>.</li></ul>
+<p><strong><code>social-auth-button</code></strong> — &quot;Continue with Google / Apple / Microsoft / phone&quot; stack on <code>/login</code>.</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span>, 1px border <span class="tok-inline"><span class="tok-inline-dot" style="background:#e5e7eb"></span><code>{colors.hairline}</code></span>, brand icon flush-left, label <code>{typography.label}</code> centered, height 52px, rounded <code>{rounded.full}</code>.</li></ul>
+<h3 id="cards-containers">Cards &amp; Containers<a class="heading-anchor" href="#cards-containers" aria-label="Link to Cards &amp; Containers">#</a></h3>
+<p><strong><code>hero-feature-card</code></strong> — homepage hero spotlight (the &quot;Introducing GPT-5.5&quot; panel).</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span>, full-bleed gradient mesh imagery occupies the top portion, title <code>{typography.heading-m}</code> and supporting copy below on canvas, padding <code>{spacing.xl}</code> 24px around copy zone, rounded <code>{rounded.sm}</code> 6px.</li></ul>
+<p><strong><code>story-card</code></strong> — the Stories grid (documentary photo + headline cards).</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span>, image flush to card edges and rounded along the top corners only (matching the card&#39;s 6px corner), title <code>{typography.heading-s}</code> + eyebrow <code>{typography.eyebrow}</code> underneath with <code>{spacing.sm}</code> 12px gap, rounded <code>{rounded.sm}</code>.</li></ul>
+<p><strong><code>recent-news-card</code></strong> — homepage &quot;Recent news&quot; 4-up grid.</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span>, square (1:1) thumbnail at top, headline <code>{typography.body-md}</code> directly underneath, no card border. Effectively borderless cards arranged on a shared canvas.</li></ul>
+<p><strong><code>research-card</code></strong> — &quot;Latest research&quot; cards on the homepage.</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#f1f1f1"></span><code>{colors.soft-cloud}</code></span>, abstract square illustration, title <code>{typography.heading-s}</code>, padding <code>{spacing.xl}</code> 24px, rounded <code>{rounded.sm}</code> 6px. The soft-cloud surface differentiates these cards from the canvas-on-canvas story / news cards above.</li></ul>
+<p><strong><code>benefit-icon-card</code></strong> — &quot;/business&quot; feature cards (Enable your workforce / Build AI-native products / Educate guide grade…).</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span>, leading icon at 32px, title <code>{typography.heading-s}</code>, body <code>{typography.body-md}</code>, rounded <code>{rounded.sm}</code>, padding <code>{spacing.xl}</code> 24px.</li></ul>
+<p><strong><code>pricing-tier-card</code></strong> — &quot;/business/chatgpt-pricing&quot; tier columns (Business / Business Enterprise / Enterprise).</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span>, 1px border <span class="tok-inline"><span class="tok-inline-dot" style="background:#e5e7eb"></span><code>{colors.hairline}</code></span>, header eyebrow + tier name set in <code>{typography.heading-m}</code>, price set in <code>{typography.display}</code> size when displayed, feature checklist below using <code>{typography.body-md}</code> rows separated by <code>{spacing.md}</code> 16px, rounded <code>{rounded.sm}</code>, padding <code>{spacing.xxl}</code> 32px.</li></ul>
+<p><strong><code>pricing-feature-row</code></strong> — feature comparison table rows.</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span> alternating with no fill, label column uses <code>{typography.body-md}</code> <span class="tok-inline"><span class="tok-inline-dot" style="background:#333333"></span><code>{colors.charcoal}</code></span>, value columns center-align checkmarks or per-tier text. 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#e5e7eb"></span><code>{colors.hairline}</code></span> divider between rows.</li></ul>
+<h3 id="navigation">Navigation<a class="heading-anchor" href="#navigation" aria-label="Link to Navigation">#</a></h3>
+<p><strong><code>top-nav</code></strong> (Desktop)</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span>, height 64px, padding <code>{spacing.md}</code>. Left: OpenAI wordmark. Center: top-level link list (Research, Stories, Business, ChatGPT, Sora, API Platform) in <code>{typography.label}</code>. Right: &quot;Log in&quot; + &quot;Sign up&quot; pair, the latter rendered as a <code>button-secondary</code>. No accent color, no active-tab indicator beyond text weight.</li></ul>
+<p><strong>Top Nav (Mobile)</strong></p>
+<ul><li>Collapses to: wordmark left, hamburger right (rendered as <code>button-icon-circle</code>). The full link list replaces the page on tap — no flyout drawer, just a full-page modal.</li></ul>
+<h3 id="composition-components">Composition Components<a class="heading-anchor" href="#composition-components" aria-label="Link to Composition Components">#</a></h3>
+<p><strong><code>bottom-cta-band</code></strong> — homepage closing &quot;Get started with ChatGPT&quot; panel.</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#f1f1f1"></span><code>{colors.soft-cloud}</code></span>, full-width within container, title centered in <code>{typography.heading-l}</code>, single primary CTA below, padding <code>{spacing.section-sm}</code> 64px vertical. The only large color block in the chrome — and it stays soft-cloud, never pivots to brand color.</li></ul>
+<p><strong><code>footer</code></strong> — site-wide footer.</p>
+<ul><li>Background <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span>, multi-column link list (5–6 columns of category headings), each category title in <code>{typography.label}</code> <span class="tok-inline"><span class="tok-inline-dot" style="background:#000000"></span><code>{colors.ink}</code></span>, link rows in <code>{typography.body-md}</code> <span class="tok-inline"><span class="tok-inline-dot" style="background:#333333"></span><code>{colors.charcoal}</code></span>. Wordmark anchors the bottom row alongside legal copy in <code>{typography.caption}</code> <span class="tok-inline"><span class="tok-inline-dot" style="background:#767881"></span><code>{colors.steel}</code></span>. 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#e5e7eb"></span><code>{colors.hairline}</code></span> separator above the footer band.</li></ul>
+<h2 id="do-s-and-don-ts">Do&#39;s and Don&#39;ts<a class="heading-anchor" href="#do-s-and-don-ts" aria-label="Link to Do&#39;s and Don&#39;ts">#</a></h2>
+<h3 id="do">Do<a class="heading-anchor" href="#do" aria-label="Link to Do">#</a></h3>
+<ul><li>Reserve <span class="tok-inline"><span class="tok-inline-dot" style="background:#000000"></span><code>{colors.primary}</code></span> for primary CTAs, headlines, and the wordmark — let everything else read in canvas + soft-cloud.</li><li>Keep all interactive controls (buttons, inputs, chips, social-auth) on <code>{rounded.full}</code>. The pill is the system&#39;s recognition shape.</li><li>Use <code>{rounded.sm}</code> (6px) for content cards. The contrast between pill controls and softly-cornered cards is the structural signature.</li><li>Set every text role in <code>{typography.display}</code>–<code>{typography.body-md}</code> with negative tracking — tightness is the brand voice.</li><li>Let imagery carry color. Story-card photos, hero gradient meshes, and brand-icon illustrations supply every chromatic note.</li><li>Keep section breathing room generous (<code>{spacing.section}</code> 80px or larger). Density inside a section is fine — density between sections is not.</li><li>Anchor pricing pages on canvas + hairline rows. Comparison tables should never gain accent color.</li></ul>
+<h3 id="don-t">Don&#39;t<a class="heading-anchor" href="#don-t" aria-label="Link to Don&#39;t">#</a></h3>
+<ul><li>Don&#39;t introduce an accent CTA color. Black is the system&#39;s primary; no blue / green / brand-color buttons.</li><li>Don&#39;t use shadows for elevation — borders or canvas-on-soft-cloud surface shifts handle hierarchy.</li><li>Don&#39;t apply <code>{rounded.full}</code> to content cards — only to controls. Mixing the two destroys the editorial tone.</li><li>Don&#39;t tighten section padding below 48px (<code>{spacing.section-sm}</code>) — the magazine cadence depends on the breathing room.</li><li>Don&#39;t introduce a serif or monospace face. The system is OpenAI Sans across every role.</li><li>Don&#39;t paint chrome with the imagery accent palette (Marigold, Honey, Coral, Ember, Plum). Those colors live inside content art only.</li></ul>
+<h2 id="responsive-behavior">Responsive Behavior<a class="heading-anchor" href="#responsive-behavior" aria-label="Link to Responsive Behavior">#</a></h2>
+<h3 id="breakpoints">Breakpoints<a class="heading-anchor" href="#breakpoints" aria-label="Link to Breakpoints">#</a></h3>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Name</th><th style="text-align:left">Width</th><th style="text-align:left">Key Changes</th></tr></thead><tbody><tr><td style="text-align:left">2XL</td><td style="text-align:left">1536px</td><td style="text-align:left">Max content width caps; outer gutters expand</td></tr><tr><td style="text-align:left">XL</td><td style="text-align:left">1280px</td><td style="text-align:left">Default desktop layout</td></tr><tr><td style="text-align:left">LG</td><td style="text-align:left">1024px</td><td style="text-align:left">Story / news grids drop a column; nav stays horizontal</td></tr><tr><td style="text-align:left">MD</td><td style="text-align:left">768px</td><td style="text-align:left">Top nav collapses to hamburger; pricing tiers stack</td></tr><tr><td style="text-align:left">SM</td><td style="text-align:left">640px</td><td style="text-align:left">Mobile single-column layout, full-width cards</td></tr></tbody></table></div>
+<h3 id="touch-targets">Touch Targets<a class="heading-anchor" href="#touch-targets" aria-label="Link to Touch Targets">#</a></h3>
+<p>All <code>{component.button-primary}</code>, <code>{component.button-secondary}</code>, <code>{component.button-outline}</code>, and <code>{component.button-icon-circle}</code> clear the WCAG AAA 44×44 target. Buttons are 40–56px tall; icon-circle controls are 40×40. Search pills and text inputs clear comfortably at 56px.</p>
+<h3 id="collapsing-strategy">Collapsing Strategy<a class="heading-anchor" href="#collapsing-strategy" aria-label="Link to Collapsing Strategy">#</a></h3>
+<ul><li><strong>Top nav</strong> collapses at MD: link list disappears, wordmark + <code>{component.button-icon-circle}</code> remain. Tap opens a full-page mobile menu.</li><li><strong>Hero composition</strong> stacks at MD: the asymmetric 2/3 + 1/3 layout becomes a single column, with the feature card on top.</li><li><strong>Story grid</strong> moves from 3 → 2 → 1 columns at LG / MD / SM.</li><li><strong>Recent news grid</strong> moves from 4 → 2 → 1 columns at LG / MD / SM.</li><li><strong>Pricing tiers</strong> stack at MD with full-width cards; the comparison table converts to a vertical per-tier accordion on SM.</li><li><strong>Footer</strong> moves from 5–6 columns to 2 columns at MD, then collapses to a stacked accordion on SM.</li></ul>
+<h3 id="image-behavior">Image Behavior<a class="heading-anchor" href="#image-behavior" aria-label="Link to Image Behavior">#</a></h3>
+<p>Images are always full-bleed inside their card and respect the parent card&#39;s 6px corner-rounding only on the top edge for top-aligned imagery. Hero gradient-mesh art scales proportionally; documentary photos crop center on smaller breakpoints to preserve subject framing. No art-direction swap is used — the same image asset is responsively scaled.</p>
+<h2 id="iteration-guide">Iteration Guide<a class="heading-anchor" href="#iteration-guide" aria-label="Link to Iteration Guide">#</a></h2>
+<ol><li>Default to OpenAI Sans across every text role; reach for <code>{typography.label}</code> for any chip or button text.</li><li>Start every new chrome surface from <span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span> or <span class="tok-inline"><span class="tok-inline-dot" style="background:#f1f1f1"></span><code>{colors.soft-cloud}</code></span>. If you find yourself wanting an accent color, that energy belongs inside imagery instead.</li><li>Pick <code>{rounded.full}</code> for controls and <code>{rounded.sm}</code> for content cards — never mix.</li><li>When laying out a new section, set vertical padding from <code>{spacing.section}</code>, <code>{spacing.section-lg}</code>, or <code>{spacing.section-xl}</code>. Anything tighter belongs to nested groupings inside a section.</li><li>Keep primary CTAs scarce. If two <code>{component.button-primary}</code> instances appear in one viewport, downgrade one to <code>{component.button-secondary}</code>.</li><li>New variants (<code>-pressed</code>, <code>-focused</code>, <code>-disabled</code>) should be added as separate front-matter component entries — never inlined into prose.</li></ol>
+<h2 id="known-gaps">Known Gaps<a class="heading-anchor" href="#known-gaps" aria-label="Link to Known Gaps">#</a></h2>
+<ul><li>Active / pressed state colors for <code>{component.button-primary}</code> are not separately documented; they were not visible as a distinct extracted state.</li><li>Form validation (error messaging color, tone) is not visible on the captured surfaces — the login form uses email-only single-step validation with no inline error rendering until submission.</li><li>The OpenAI dashboard / Platform application surface (post-login <code>platform.openai.com</code> UI) is outside this extraction; this document covers the marketing surface and the public login chrome only.</li></ul></article>
+          </div>
+          <div class="doc-pane" data-doc-pane="raw" hidden>
+            <pre class="doc-raw" data-doc-raw data-raw-url="/design/openai/DESIGN.md">Loading DESIGN.md…</pre>
+          </div>
+          <div class="doc-pane" data-doc-pane="prompt" hidden>
+            <div class="prompt-pane">
+              <p class="prompt-pane-lead">Paste this into your coding agent after dropping the file into your project.</p>
+              <pre data-prompt-text>Read DESIGN.md at the project root before writing any UI.
+
+Design system: OpenAI (AI &amp; LLM Platforms, light theme).
+Treat the file as the source of truth for:
+- colors and their roles
+- typography: families, sizes, weights, line heights and tracking
+- spacing, radii and elevation
+- component states, motion and voice
+
+Do not invent tokens, fonts or spacing values outside the file. If a rule is ambiguous, choose the most restrained interpretation and note the decision.
+
+Now build the screen I describe below.</pre>
+              <button class="button button-primary button-sm" type="button" data-copy-target="[data-prompt-text]"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy prompt</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="prevnext" aria-label="Browse systems">
+      <a class="prevnext-link prevnext-prev" href="/design/ollama/"><span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg> Previous</span><b>Ollama</b><em>AI &amp; LLM Platforms</em></a>
+      <a class="prevnext-link prevnext-next" href="/design/opencode.ai/"><span>Next <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span><b>OpenCode AI</b><em>AI &amp; LLM Platforms</em></a>
+    </nav>
+
+    
+    <section class="related">
+      <div class="section-heading related-head">
+        <div class="section-heading-top">
+          <p class="eyebrow">More in AI &amp; LLM Platforms</p>
+          <a class="text-link" href="/category/ai-and-llm-platforms/">All 43 systems <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+        <h2>Keep <em>looking.</em></h2>
+      </div>
+      <div class="card-grid card-grid-related">
+        
+  <a class="system-card" href="/design/anthropic/" data-category="ai-and-llm-platforms" data-mode="light" data-search="anthropic ai safety lab. warm ivory paper, sans lead-ins running into serif sentences, oat-toned pills ai &amp; llm platforms anthropic anthropic serif anthropic sans anthropic sans anthropic serif anthropic sans anthropic sans anthropic sans anthropic sans anthropic sans anthropic serif anthropic serif anthropic sans anthropic sans anthropic sans anthropic sans anthropic sans anthropic mono anthropic mono jetbrains mono primary primary on primary on-primary charcoal charcoal control dark control-dark canvas canvas surface card surface-card surface strong surface-strong surface dark surface-dark hairline hairline hairline strong hairline-strong hairline dark hairline-dark ink ink ink muted ink-muted ink subtle ink-subtle ink faint ink-faint">
+    <div class="card-visual" style="--s-canvas:#faf9f5;--s-ink:#141413;--s-primary:#141413;--s-on-primary:#faf9f5;--s-surface:#f5f4ed;--s-line:#dedcd1;--s-muted:#050504;--s-aa:#141413;--s-accent:#141413;--s-radius:10px;--s-font-display:Georgia, &quot;Times New Roman&quot;, serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-word">
+        <span class="cv-number">001</span>
+        <span class="cv-corner" style="background:#141413"></span>
+        <span class="cv-wordmark" style="font-family:Georgia, &quot;Times New Roman&quot;, serif">Anthropic</span>
+        <span class="cv-wordmark-line"></span>
+        <span class="cv-foot"><span>AI &amp; LLM Platforms</span><span>Light</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Anthropic</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">AI safety lab. Warm ivory paper, sans lead-ins running into serif sentences, oat-toned pills</p>
+      <div class="card-meta">
+        <span>AI &amp; LLM Platforms</span>
+        <span class="meta-dot"></span>
+        <span>15 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/cerebras/" data-category="ai-and-llm-platforms" data-mode="light" data-search="cerebras ai chips. white technical pages, wafer-scale diagrams, orange accent, mono specs. ai &amp; llm platforms cerebras inter inter inter inter inter inter inter inter inter inter inter inter primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#0a0a0a;--s-primary:#ff5a1f;--s-on-primary:#262626;--s-surface:#f7f7f7;--s-line:#e5e5e5;--s-muted:#050505;--s-aa:#e6511c;--s-accent:#ffe1d7;--s-radius:6px;--s-font-display:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-glyph">
+        <span class="cv-number">002</span>
+        <span class="cv-mode">Light</span>
+        <span class="cv-aa" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span>
+        <span class="cv-glyph-foot"><span>Inter</span><span>56px</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Cerebras</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">AI chips. White technical pages, wafer-scale diagrams, orange accent, mono specs.</p>
+      <div class="card-meta">
+        <span>AI &amp; LLM Platforms</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/character/" data-category="ai-and-llm-platforms" data-mode="light" data-search="character.ai ai companion chat. quiet zinc-grey shell, single near-black pill cta, floating sign-up card ai &amp; llm platforms character athauss athauss athauss athauss athauss athauss athauss athauss athauss athauss athauss athauss athauss athauss athauss athauss athauss primary primary on primary on-primary primary deep primary-deep canvas canvas canvas soft canvas-soft surface raised surface-raised white white black black ink ink ink deep ink-deep ink muted ink-muted hairline hairline hairline strong hairline-strong outline gray outline-gray chip chip aurora cyan aurora-cyan aurora lilac aurora-lilac aurora cream aurora-cream">
+    <div class="card-visual" style="--s-canvas:#f4f4f5;--s-ink:#26272b;--s-primary:#202024;--s-on-primary:#fafafa;--s-surface:#ececed;--s-line:#d9d9df;--s-muted:#040405;--s-aa:#202024;--s-accent:#f2d0ff;--s-radius:20px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-ui">
+        <span class="cv-number">003</span>
+        <span class="cv-mode">Light</span>
+        <div class="cv-window">
+          <div class="cv-bar"><i></i><i></i><i></i><span></span></div>
+          <div class="cv-nav"><b>Character.AI</b><span></span><span></span><em></em></div>
+          <div class="cv-hero">
+            <div class="cv-lines"><i class="l1"></i><i class="l2"></i><i class="l3"></i><span class="cv-btn"></span></div>
+            <div class="cv-tile"><span class="cv-tile-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Character.AI</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">AI companion chat. Quiet zinc-grey shell, single near-black pill CTA, floating sign-up card</p>
+      <div class="card-meta">
+        <span>AI &amp; LLM Platforms</span>
+        <span class="meta-dot"></span>
+        <span>18 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/chatgpt/" data-category="ai-and-llm-platforms" data-mode="light" data-search="chatgpt ai assistant. warm off-white chat shell, near-black ink, centered prompt, quiet composer. ai &amp; llm platforms chatgpt söhne söhne söhne söhne söhne söhne söhne söhne söhne söhne söhne söhne primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#0d0d0d;--s-primary:#10a37f;--s-on-primary:#262626;--s-surface:#f7f7f8;--s-line:#e5e5e5;--s-muted:#050506;--s-aa:#0f9b79;--s-accent:#b45309;--s-radius:12px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-pal">
+        <span class="cv-number">004</span>
+        <span class="cv-mode">Light</span>
+        <div class="cv-strips">
+          <span style="background:#10a37f"></span><span style="background:#0d8668"></span><span style="background:#d4eee8"></span><span style="background:#ffffff"></span><span style="background:#0d0d0d"></span>
+        </div>
+        <div class="cv-pal-meta">
+          <span class="cv-pal-name" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">ChatGPT</span>
+          <span class="cv-pal-hex">#10a37f</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>ChatGPT</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">AI assistant. Warm off-white chat shell, near-black ink, centered prompt, quiet composer.</p>
+      <div class="card-meta">
+        <span>AI &amp; LLM Platforms</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/claude/" data-category="ai-and-llm-platforms" data-mode="light" data-search="claude anthropic&#39;s ai assistant. warm terracotta accent, clean editorial layout ai &amp; llm platforms claude copernicus copernicus copernicus copernicus styreneb styreneb styreneb styreneb styreneb styreneb styreneb jetbrains mono styreneb styreneb primary primary primary active primary-active primary disabled primary-disabled ink ink body body body strong body-strong muted muted muted soft muted-soft hairline hairline hairline soft hairline-soft canvas canvas surface soft surface-soft surface card surface-card surface cream strong surface-cream-strong surface dark surface-dark surface dark elevated surface-dark-elevated surface dark soft surface-dark-soft on primary on-primary on dark on-dark on dark soft on-dark-soft accent teal accent-teal accent amber accent-amber success success warning warning error error">
+    <div class="card-visual" style="--s-canvas:#faf9f5;--s-ink:#141413;--s-primary:#cc785c;--s-on-primary:#262626;--s-surface:#efe9de;--s-line:#e6dfd8;--s-muted:#050505;--s-aa:#c27257;--s-accent:#d4a017;--s-radius:8px;--s-font-display:Georgia, &quot;Times New Roman&quot;, serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-word">
+        <span class="cv-number">005</span>
+        <span class="cv-corner" style="background:#cc785c"></span>
+        <span class="cv-wordmark" style="font-family:Georgia, &quot;Times New Roman&quot;, serif">Claude</span>
+        <span class="cv-wordmark-line"></span>
+        <span class="cv-foot"><span>AI &amp; LLM Platforms</span><span>Light</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Claude</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Anthropic&#39;s AI assistant. Warm terracotta accent, clean editorial layout</p>
+      <div class="card-meta">
+        <span>AI &amp; LLM Platforms</span>
+        <span class="meta-dot"></span>
+        <span>25 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/cohere/" data-category="ai-and-llm-platforms" data-mode="light" data-search="cohere enterprise ai platform. vibrant gradients, data-rich dashboard aesthetic ai &amp; llm platforms cohere coheretext coheretext unica77 cohere web unica77 cohere web unica77 cohere web unica77 cohere web unica77 cohere web unica77 cohere web unica77 cohere web unica77 cohere web coheremono unica77 cohere web primary primary cohere black cohere-black ink ink deep green deep-green dark navy dark-navy canvas canvas soft stone soft-stone pale green pale-green pale blue pale-blue hairline hairline border light border-light card border card-border muted muted slate slate body muted body-muted action blue action-blue focus blue focus-blue coral coral coral soft coral-soft form focus form-focus on primary on-primary on dark on-dark error error">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#212121;--s-primary:#17171c;--s-on-primary:#ffffff;--s-surface:#f6f6f6;--s-line:#d9d9dd;--s-muted:#070708;--s-aa:#17171c;--s-accent:#003c33;--s-radius:16px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-glyph">
+        <span class="cv-number">006</span>
+        <span class="cv-mode">Light</span>
+        <span class="cv-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span>
+        <span class="cv-glyph-foot"><span>CohereText</span><span>96px</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Cohere</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Enterprise AI platform. Vibrant gradients, data-rich dashboard aesthetic</p>
+      <div class="card-meta">
+        <span>AI &amp; LLM Platforms</span>
+        <span class="meta-dot"></span>
+        <span>23 colors</span>
+      </div>
+    </div>
+  </a>
+      </div>
+    </section>
+  </div></main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-lead">
+        <div class="footer-brand">
+          <span class="brand-mark brand-mark-lg"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+          <p class="footer-wordmark">design-md<span>.</span>online<br><em>index</em></p>
+          <p class="footer-blurb">A field guide to design systems, written for humans and their agents.</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <p class="footer-heading">Library</p>
+            <a href="/#collection">All systems</a>
+            <a href="/#categories">Categories</a>
+            <a href="/#how">How it works</a>
+            <a href="/about/">About the index</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">Categories</p>
+            <a href="/category/ai-and-llm-platforms/">AI &amp; LLM Platforms</a><a href="/category/developer-tools-and-ides/">Developer Tools &amp; IDEs</a><a href="/category/backend-database-and-devops/">Backend, Database &amp; DevOps</a><a href="/category/productivity-and-saas/">Productivity &amp; SaaS</a><a href="/category/design-and-creative-tools/">Design &amp; Creative Tools</a><a href="/category/fintech-and-crypto/">Fintech &amp; Crypto</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">For agents</p>
+            <a href="/llms.txt">llms.txt</a>
+            <a href="/data/systems.json">systems.json</a>
+            <a href="/sitemap.xml">sitemap.xml</a>
+            <a href="/design/stripe/DESIGN.md" download>Example DESIGN.md</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>An independent, open-source index of the awesome-design-md collection.</p>
+        <p>Brand names and design languages belong to their owners. Built for study, not imitation.</p>
+      </div>
+    </div>
+  </footer><div class="toast" role="status" aria-live="polite" data-toast></div><script src="/assets/app.js" defer></script></body></html>

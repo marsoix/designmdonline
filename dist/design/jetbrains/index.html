@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="en" data-theme="light" class="is-detail">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JetBrains Design System &amp; DESIGN.md — design-md.online</title>
+  <meta name="description" content="Developer tools. Dark IDE chrome, gradient mark, mono code, dense docs. 16 colors, the type ramp and components. Copy or download the DESIGN.md.">
+  <link rel="canonical" href="https://design-md.online/design/jetbrains/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#f4efe4">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="design-md.online">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="JetBrains Design System &amp; DESIGN.md — design-md.online">
+  <meta property="og:description" content="Developer tools. Dark IDE chrome, gradient mark, mono code, dense docs. 16 colors, the type ramp and components. Copy or download the DESIGN.md.">
+  <meta property="og:url" content="https://design-md.online/design/jetbrains/">
+  <meta property="og:image" content="https://design-md.online/assets/og.png">
+  <meta property="og:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JetBrains Design System &amp; DESIGN.md — design-md.online">
+  <meta name="twitter:description" content="Developer tools. Dark IDE chrome, gradient mark, mono code, dense docs. 16 colors, the type ramp and components. Copy or download the DESIGN.md.">
+  <meta name="twitter:image" content="https://design-md.online/assets/og.png">
+  <meta name="twitter:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://design-md.online/design/jetbrains/#design-md","name":"JetBrains DESIGN.md","description":"Developer tools. Dark IDE chrome, gradient mark, mono code, dense docs.","url":"https://design-md.online/design/jetbrains/","codeSampleType":"text/markdown","programmingLanguage":"Markdown","about":{"@type":"Thing","name":"Developer Tools & IDEs"},"isPartOf":{"@id":"https://design-md.online/#website"},"publisher":{"@type":"Organization","name":"design-md.online","url":"https://design-md.online/"},"encoding":{"@type":"MediaObject","contentUrl":"https://design-md.online/design/jetbrains/DESIGN.md","encodingFormat":"text/markdown"},"keywords":"JetBrains, design system, DESIGN.md, Developer Tools & IDEs, Inter, Inter"},{"@type":"BreadcrumbList","@id":"https://design-md.online/design/jetbrains/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Index","item":"https://design-md.online/"},{"@type":"ListItem","position":2,"name":"Developer Tools & IDEs","item":"https://design-md.online/category/developer-tools-and-ides/"},{"@type":"ListItem","position":3,"name":"JetBrains","item":"https://design-md.online/design/jetbrains/"}]}]}</script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("adm-theme");
+        var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.dataset.theme = theme;
+      } catch (error) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+        <span class="brand-type">design-md<span class="brand-dot">.</span>online</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/#collection">Library</a><a href="/#how">How it works</a><a href="/about/">About</a>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-sun"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg></span>
+          <span class="theme-moon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg></span>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="menu-open"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+          <span class="menu-close"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </header><main id="main">
+  <div class="detail container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Index</a><span>/</span>
+      <a href="/category/developer-tools-and-ides/">Developer Tools &amp; IDEs</a><span>/</span>
+      <span aria-current="page">JetBrains</span>
+    </nav>
+
+    <header class="detail-head">
+      <div class="detail-kicker">
+        <a class="kicker-category" href="/category/developer-tools-and-ides/">Developer Tools &amp; IDEs</a>
+        <span class="kicker-dot"></span>
+        <span>Dark theme</span>
+        <span class="kicker-dot"></span>
+        <span>No. 059 / 334</span>
+      </div>
+      <div class="detail-head-grid">
+        <div class="detail-title">
+          <h1>JetBrains</h1>
+          <p class="detail-tagline">Developer tools. Dark IDE chrome, gradient mark, mono code, dense docs.</p>
+          <div class="detail-badges">
+            <span class="badge"><i class="badge-swatch" style="background:#19191c;border-color:#333338"></i>#19191c</span>
+            <span class="badge"><i class="badge-swatch" style="background:#fe2857;border-color:transparent"></i>#fe2857</span>
+            <span class="badge">16 colors</span>
+            <span class="badge">12 type styles</span>
+            <span class="badge">6px radius</span>
+          </div>
+        </div>
+        <aside class="use-card">
+          <p class="aside-label">Use this system</p>
+          <div class="action-list">
+            <button class="action-btn action-btn-primary" type="button" data-copy-url="/design/jetbrains/DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy DESIGN.md</button>
+            <a class="action-btn" href="/design/jetbrains/DESIGN.md" download="jetbrains-DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></svg> Download file</a>
+            <a class="action-btn" href="#document"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Zm0 0v5h5"/></svg> Read the document</a>
+          </div>
+          <p class="action-note">Drop it in your project root, then tell your agent to read it before writing UI.</p>
+        </aside>
+      </div>
+    </header>
+
+    <nav class="identity-nav" aria-label="Jump to tokens">
+      <a href="#palette"><span>Palette</span><b>16 colors</b></a>
+      <a href="#typography"><span>Typography</span><b>12 styles</b></a>
+      <a href="#shape"><span>Shape &amp; space</span><b>6px radius</b></a>
+      <a href="#document"><span>DESIGN.md</span><b>Copy · Download</b></a>
+    </nav>
+
+    <section class="specimen-section" aria-label="Live specimen">
+      
+  <div class="specimen-stage">
+    <div class="specimen-browser">
+      <div class="demo-chrome">
+        <span class="demo-traffic"><i></i><i></i><i></i></span>
+        <span class="demo-url"><span class="demo-lock"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Zm0 0v5h5"/></svg></span>jetbrains<b>/design</b></span>
+        <span class="demo-live"><i></i>Dark theme</span>
+      </div>
+      <div class="specimen-body">
+        
+  <div class="mini mini-large" style="--s-canvas:#19191c;--s-ink:#f4f4f5;--s-primary:#fe2857;--s-on-primary:#191919;--s-surface:#212124;--s-line:#333338;--s-muted:#fafafb;--s-aa:#fe2857;--s-accent:#fe4f75;--s-radius:6px;--s-font-display:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+    <div class="mini-nav">
+      <span class="mini-brand"><span class="mini-logo">J</span><span class="mini-wordmark">JetBrains</span></span>
+      <span class="mini-links"><span>Product</span><span>Company</span><span>Pricing</span></span>
+      <span class="mini-pill">Get started</span>
+    </div>
+    <div class="mini-hero">
+      <div class="mini-copy">
+        <span class="mini-eyebrow">Developer Tools &amp; IDEs</span>
+        <div class="mini-title" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:56px;font-weight:700;line-height:1.03;letter-spacing:-1.4px">Tools that disappear into the work.</div>
+        <p class="mini-text">Developer tools. Dark IDE chrome, gradient mark, mono code, dense docs.</p>
+        <div class="mini-actions">
+          <span class="mini-btn mini-btn-solid">Start building</span>
+          <span class="mini-btn mini-btn-ghost">Documentation</span>
+        </div>
+      </div>
+      <div class="mini-specimen">
+        <div class="mini-specimen-top"><span>Type specimen</span><span>Display Xxl</span></div>
+        <div class="mini-aa" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</div>
+        <div class="mini-specimen-meta"><span>Inter</span><span>56px</span></div>
+        <div class="mini-swatch-row"><i style="background:#fe2857" title="Primary #fe2857"></i><i style="background:#fe4f75" title="Primary Deep #fe4f75"></i><i style="background:#802037" title="Primary Soft #802037"></i><i style="background:#ffffff" title="On Primary #ffffff"></i><i style="background:#f4f4f5" title="Ink #f4f4f5"></i></div>
+      </div>
+    </div>
+    <div class="mini-foot">
+      <span class="mini-foot-item"><i style="background:#fe2857"></i>#fe2857</span>
+      <span class="mini-foot-item">16 color tokens</span>
+      <span class="mini-foot-item">12 type styles</span>
+      <span class="mini-foot-item">6px radius</span>
+    </div>
+  </div>
+      </div>
+    </div>
+    <aside class="specimen-aside" style="--s-canvas:#19191c;--s-ink:#f4f4f5;--s-primary:#fe2857;--s-on-primary:#191919;--s-surface:#212124;--s-line:#333338;--s-muted:#fafafb;--s-aa:#fe2857;--s-accent:#fe4f75;--s-radius:6px;--s-font-display:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      <div class="aside-block">
+        <span class="aside-label">Core palette</span>
+        <div class="aside-palette">
+          
+            <span class="aside-swatch">
+              <i style="background:#fe2857"></i>
+              <span><b>Primary</b><code>#fe2857</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#fe4f75"></i>
+              <span><b>Primary Deep</b><code>#fe4f75</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#802037"></i>
+              <span><b>Primary Soft</b><code>#802037</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#ffffff"></i>
+              <span><b>On Primary</b><code>#ffffff</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#f4f4f5"></i>
+              <span><b>Ink</b><code>#f4f4f5</code></span>
+            </span>
+        </div>
+      </div>
+      <div class="aside-block">
+        <span class="aside-label">Display face</span>
+        <p class="aside-face" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Inter</p>
+        <p class="aside-note">56px · 700 weight</p>
+      </div>
+      <div class="aside-block">
+        <span class="aside-label">Shape</span>
+        <div class="aside-shape-row">
+          <span class="aside-shape" style="border-radius:6px"></span>
+          <span class="aside-note">6px base radius</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+    </section>
+
+    <section class="token-section" id="palette">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">01</span>
+      <p class="eyebrow">Color</p>
+    </div>
+    <h2>Palette <em>&amp; roles.</em></h2>
+    <p class="section-lead">16 tokens extracted from the file. Ratios shown against the dark canvas.</p>
+  </div>
+      
+  <div class="swatch-grid">
+    
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#fe2857;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">4.7:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Primary</span>
+            <code>#fe2857</code>
+            <span class="swatch-role">Brand · primary</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#fe4f75;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">5.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Primary Deep</span>
+            <code>#fe4f75</code>
+            <span class="swatch-role">Brand · primary-deep</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#802037;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.8:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Primary Soft</span>
+            <code>#802037</code>
+            <span class="swatch-role">Brand · primary-soft</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffffff;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">17.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">On Primary</span>
+            <code>#ffffff</code>
+            <span class="swatch-role">Text · on-primary</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#f4f4f5;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">16.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Ink</span>
+            <code>#f4f4f5</code>
+            <span class="swatch-role">Text · ink</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#cfcfd3;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">11.3:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Ink Secondary</span>
+            <code>#cfcfd3</code>
+            <span class="swatch-role">Text · ink-secondary</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#a1a1aa;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">6.8:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Muted</span>
+            <code>#a1a1aa</code>
+            <span class="swatch-role">Text · muted</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#19191c;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Canvas</span>
+            <code>#19191c</code>
+            <span class="swatch-role">Surface · canvas</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#212124;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Surface</span>
+            <code>#212124</code>
+            <span class="swatch-role">Surface · surface</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#2a2a2e;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.2:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Surface Strong</span>
+            <code>#2a2a2e</code>
+            <span class="swatch-role">Surface · surface-strong</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#333338;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.4:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Hairline</span>
+            <code>#333338</code>
+            <span class="swatch-role">Border · hairline</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#5d5d62;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">2.7:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Hairline Strong</span>
+            <code>#5d5d62</code>
+            <span class="swatch-role">Border · hairline-strong</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#fb6f8e;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">6.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Accent</span>
+            <code>#fb6f8e</code>
+            <span class="swatch-role">Brand · accent</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#4ade80;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">10.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Success</span>
+            <code>#4ade80</code>
+            <span class="swatch-role">Semantic · success</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#fbbf24;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">10.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Warning</span>
+            <code>#fbbf24</code>
+            <span class="swatch-role">Semantic · warning</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#f87171;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">6.3:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Danger</span>
+            <code>#f87171</code>
+            <span class="swatch-role">Semantic · danger</span>
+          </div>
+        </div>
+  </div>
+    </section>
+
+    <section class="token-section" id="typography">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">02</span>
+      <p class="eyebrow">Typography</p>
+    </div>
+    <h2>The type <em>ramp.</em></h2>
+    <p class="section-lead">Families, sizes, weights and tracking exactly as specified. Local faces fall back to the closest system stack.</p>
+  </div>
+      
+  <div class="type-families">
+    <span class="type-family">Inter<em>Google</em></span>
+  </div>
+  <div class="type-list">
+    
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Display Xxl</span>
+            <span class="type-specs">Inter · 56px · 700 / 1.03 · -1.4px</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:56px;font-weight:700;line-height:1.03;letter-spacing:-1.4px">Build something worth remembering.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Heading Lg</span>
+            <span class="type-specs">Inter · 22px · 600 / 1.2 · -0.2px</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:22px;font-weight:600;line-height:1.2;letter-spacing:-0.2px">Clarity at every scale.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Body Lg</span>
+            <span class="type-specs">Inter · 16px · 400 / 1.5 · 0px</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:16px;font-weight:400;line-height:1.5;letter-spacing:0px">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Caption</span>
+            <span class="type-specs">Inter · 13px · 400 / 1.45 · 0px</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:13px;font-weight:400;line-height:1.45;letter-spacing:0px">A small detail, considered.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Display Xl</span>
+            <span class="type-specs">Inter · 48px · 700 / 1.08 · -1.1px</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:48px;font-weight:700;line-height:1.08;letter-spacing:-1.1px">Build something worth remembering.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Display Lg</span>
+            <span class="type-specs">Inter · 32px · 700 / 1.12 · -0.6px</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:32px;font-weight:700;line-height:1.12;letter-spacing:-0.6px">Build something worth remembering.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Display Md</span>
+            <span class="type-specs">Inter · 26px · 600 / 1.15 · -0.3px</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:26px;font-weight:600;line-height:1.15;letter-spacing:-0.3px">Build something worth remembering.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Heading Md</span>
+            <span class="type-specs">Inter · 20px · 600 / 1.3 · -0.1px</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:20px;font-weight:600;line-height:1.3;letter-spacing:-0.1px">Clarity at every scale.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Heading Sm</span>
+            <span class="type-specs">Inter · 18px · 600 / 1.35 · 0px</span>
+          </div>
+          <p class="type-sample" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:18px;font-weight:600;line-height:1.35;letter-spacing:0px">Clarity at every scale.</p>
+        </div>
+  </div>
+    </section>
+
+    <section class="token-section" id="shape">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">03</span>
+      <p class="eyebrow">Shape &amp; space</p>
+    </div>
+    <h2>Radii <em>&amp; rhythm.</em></h2>
+    <p class="section-lead">The geometry and spacing scale that give the system its physical feel.</p>
+  </div>
+      <div class="shape-grid">
+        <div class="shape-block">
+          <h3 class="mini-heading">Corner radii</h3>
+          
+  <div class="radius-grid">
+    
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:2px"></span>
+        <span class="radius-meta"><b>Xs</b><code>2px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:4px"></span>
+        <span class="radius-meta"><b>Sm</b><code>4px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:6px"></span>
+        <span class="radius-meta"><b>Md</b><code>6px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:10px"></span>
+        <span class="radius-meta"><b>Lg</b><code>10px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:14px"></span>
+        <span class="radius-meta"><b>Xl</b><code>14px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:9999px"></span>
+        <span class="radius-meta"><b>Pill</b><code>9999px</code></span>
+      </div>
+  </div>
+        </div>
+        <div class="shape-block">
+          <h3 class="mini-heading">Spacing scale</h3>
+          
+  <div class="spacing-list">
+    
+      <div class="spacing-row">
+        <code class="spacing-value">2px</code>
+        <span class="spacing-bar"><i style="width:3.125%"></i></span>
+        <span class="spacing-name">Xxs</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">4px</code>
+        <span class="spacing-bar"><i style="width:6.25%"></i></span>
+        <span class="spacing-name">Xs</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">8px</code>
+        <span class="spacing-bar"><i style="width:12.5%"></i></span>
+        <span class="spacing-name">Sm</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">12px</code>
+        <span class="spacing-bar"><i style="width:18.75%"></i></span>
+        <span class="spacing-name">Md</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">16px</code>
+        <span class="spacing-bar"><i style="width:25%"></i></span>
+        <span class="spacing-name">Lg</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">24px</code>
+        <span class="spacing-bar"><i style="width:37.5%"></i></span>
+        <span class="spacing-name">Xl</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">32px</code>
+        <span class="spacing-bar"><i style="width:50%"></i></span>
+        <span class="spacing-name">Xxl</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">64px</code>
+        <span class="spacing-bar"><i style="width:100%"></i></span>
+        <span class="spacing-name">Huge</span>
+      </div>
+  </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="doc-block" id="document">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">04</span>
+      <p class="eyebrow">The source</p>
+    </div>
+    <h2>Read the <em>file.</em></h2>
+    <p class="section-lead">The complete DESIGN.md behind JetBrains, rendered for reading — or copy the raw Markdown for your agent.</p>
+  </div>
+      <div class="doc-toolbar">
+        <div class="doc-tabs" role="tablist" aria-label="Document view">
+          <button type="button" class="doc-tab is-active" role="tab" aria-selected="true" data-doc-tab="preview">Rendered</button>
+          <button type="button" class="doc-tab" role="tab" aria-selected="false" data-doc-tab="raw">Raw Markdown</button>
+          <button type="button" class="doc-tab" role="tab" aria-selected="false" data-doc-tab="prompt">Agent prompt</button>
+        </div>
+        <div class="doc-toolbar-actions">
+          <button class="copy-btn" type="button" data-copy-url="/design/jetbrains/DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Copy file</span></button>
+          <a class="copy-btn" href="/design/jetbrains/DESIGN.md" download="jetbrains-DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></svg><span>Download</span></a>
+        </div>
+      </div>
+      <div class="doc-layout">
+        
+  <aside class="doc-toc">
+    <div class="toc-sticky">
+      <span class="aside-label">On this page</span>
+      <nav aria-label="Document contents">
+        <a href="#overview" data-toc-link class="toc-depth-2">Overview</a><a href="#colors" data-toc-link class="toc-depth-2">Colors</a><a href="#typography" data-toc-link class="toc-depth-2">Typography</a><a href="#layout" data-toc-link class="toc-depth-2">Layout</a><a href="#elevation-depth" data-toc-link class="toc-depth-2">Elevation &amp; Depth</a><a href="#shapes" data-toc-link class="toc-depth-2">Shapes</a><a href="#components" data-toc-link class="toc-depth-2">Components</a><a href="#do-s-and-don-ts" data-toc-link class="toc-depth-2">Do&#39;s and Don&#39;ts</a><a href="#responsive-behavior" data-toc-link class="toc-depth-2">Responsive Behavior</a><a href="#iteration-guide" data-toc-link class="toc-depth-2">Iteration Guide</a>
+      </nav>
+    </div>
+  </aside>
+        <div class="doc-main">
+          <div class="doc-pane is-active" data-doc-pane="preview">
+            <article class="prose"><h2 id="overview">Overview<a class="heading-anchor" href="#overview" aria-label="Link to Overview">#</a></h2>
+<p>JetBrains is a developer-tool brand: dark IDE surfaces, a vivid gradient mark and documentation that prioritizes code over decoration. Up close, the system reads as a near-black-first interface: <code>#19191c</code> carries the page, <code>#f4f4f5</code> carries the words, and <code>#fe2857</code> is the single saturated voice. Docs with a left nav and code-heavy prose; product pages pair a dark hero with IDE screenshots.</p>
+<p>Typographically, Inter handles display sizes while Inter keeps body copy readable. Display sizes sit at weight 700 with negative tracking; body sizes relax to 400. Corners land at 6px, which keeps the interface softly rounded without becoming playful.</p>
+<p><strong>Key Characteristics:</strong></p>
+<ul><li>Dark chrome</li><li>The gradient only in the mark</li><li>Mono for code</li><li>6px radii</li><li>Compact 13px UI type</li><li>Single-accent hierarchy: <code>#fe2857</code> is reserved for actions and active states, never decoration.</li><li>Hairline-first structure: <code>#333338</code> does the work that shadows would do elsewhere.</li></ul>
+<h2 id="colors">Colors<a class="heading-anchor" href="#colors" aria-label="Link to Colors">#</a></h2>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Token</th><th style="text-align:left">Hex</th><th style="text-align:left">Role</th></tr></thead><tbody><tr><td style="text-align:left"><code>primary</code></td><td style="text-align:left"><code>#fe2857</code></td><td style="text-align:left">Brand</td></tr><tr><td style="text-align:left"><code>primary-deep</code></td><td style="text-align:left"><code>#fe4f75</code></td><td style="text-align:left">Brand</td></tr><tr><td style="text-align:left"><code>primary-soft</code></td><td style="text-align:left"><code>#802037</code></td><td style="text-align:left">Brand</td></tr><tr><td style="text-align:left"><code>on-primary</code></td><td style="text-align:left"><code>#ffffff</code></td><td style="text-align:left">Text</td></tr><tr><td style="text-align:left"><code>ink</code></td><td style="text-align:left"><code>#f4f4f5</code></td><td style="text-align:left">Text</td></tr><tr><td style="text-align:left"><code>ink-secondary</code></td><td style="text-align:left"><code>#cfcfd3</code></td><td style="text-align:left">Text</td></tr><tr><td style="text-align:left"><code>muted</code></td><td style="text-align:left"><code>#a1a1aa</code></td><td style="text-align:left">Text</td></tr><tr><td style="text-align:left"><code>canvas</code></td><td style="text-align:left"><code>#19191c</code></td><td style="text-align:left">Surface</td></tr><tr><td style="text-align:left"><code>surface</code></td><td style="text-align:left"><code>#212124</code></td><td style="text-align:left">Surface</td></tr><tr><td style="text-align:left"><code>surface-strong</code></td><td style="text-align:left"><code>#2a2a2e</code></td><td style="text-align:left">Surface</td></tr></tbody></table></div>
+<p><code>#19191c</code> is the canvas and <code>#212124</code> is the first surface above it. <code>#f4f4f5</code> is the default text color, with <code>#a1a1aa</code> for secondary copy and <code>#333338</code> for every divider. <code>#fe2857</code> is the action color; its soft tint (<code>primary-soft</code>) is for selected rows and quiet badges, not for buttons.</p>
+<p>Semantic colors (success, warning, danger) exist for states only and should never compete with the brand color.</p>
+<h2 id="typography">Typography<a class="heading-anchor" href="#typography" aria-label="Link to Typography">#</a></h2>
+<ul><li><strong>Display</strong> - Inter, 700 at 56/48/32px with tracking from -1.4px to -0.6px.</li><li><strong>Headings</strong> - 600 at 26/22/20/18px, used to separate sections rather than to shout.</li><li><strong>Body</strong> - Inter, -apple-system, &quot;Segoe UI&quot;, sans-serif, 400 at 16/15px with a 1.5 line height for reading.</li><li><strong>Utility</strong> - 14px tabular figures for data, 13px captions, 11px micro labels in uppercase with wide tracking.</li></ul>
+<p>Keep one display size per screen. The ramp is deliberately shallow so that hierarchy comes from size and spacing, not from many weights.</p>
+<h2 id="layout">Layout<a class="heading-anchor" href="#layout" aria-label="Link to Layout">#</a></h2>
+<p>Docs with a left nav and code-heavy prose; product pages pair a dark hero with IDE screenshots.</p>
+<ul><li>Spacing follows a 2/4/8/12/16/24/32/64 scale; most component padding lands on 12 or 16.</li><li>Content sits in a centered container with generous side margins and a single-column reading measure for prose.</li><li>Grids stay simple: two or three columns on desktop, one on mobile, with consistent gutters.</li></ul>
+<h2 id="elevation-depth">Elevation &amp; Depth<a class="heading-anchor" href="#elevation-depth" aria-label="Link to Elevation &amp; Depth">#</a></h2>
+<p>Depth is communicated with borders first: a 1px <code>#333338</code> divider separates most regions, and <code>#212124</code> lifts a panel without a shadow. Real elevation is reserved for overlays (menus, dialogs, command palettes): a soft, large-radius shadow at low opacity, never a hard drop shadow.</p>
+<h2 id="shapes">Shapes<a class="heading-anchor" href="#shapes" aria-label="Link to Shapes">#</a></h2>
+<p>Radius runs from 2px (inputs and small controls) through 6px (default) to 14px (modals), with a pill for buttons and tags. The consistent radius is part of the identity: avoid mixing in sharp or fully circular corners outside the pill.</p>
+<h2 id="components">Components<a class="heading-anchor" href="#components" aria-label="Link to Components">#</a></h2>
+<ul><li><strong>Code block</strong> - canvas fill with a hairline boundary and typography from the body ramp.</li><li><strong>IDE panel</strong> - canvas fill, hairline border, and padding from the xl step of the spacing scale.</li><li><strong>Run button</strong> - filled with the primary color, pill-shaped, and used once per viewport.</li><li><strong>Nav item</strong> - sits on canvas with a single hairline divider; no elevation and no blur.</li><li><strong>Product card</strong> - canvas fill, hairline border, and padding from the xl step of the spacing scale.</li></ul>
+<h2 id="do-s-and-don-ts">Do&#39;s and Don&#39;ts<a class="heading-anchor" href="#do-s-and-don-ts" aria-label="Link to Do&#39;s and Don&#39;ts">#</a></h2>
+<p><strong>Do</strong></p>
+<ul><li>Keep #fe2857 for primary actions, active states and one accent moment per view.</li><li>Build hierarchy with the Inter ramp before reaching for color.</li><li>Use the hairline (<code>#333338</code>) for structure; reserve real shadows for overlays only.</li><li>Let near-black surfaces stay quiet so the content carries the page.</li></ul>
+<p><strong>Don&#39;t</strong></p>
+<ul><li>Don&#39;t introduce a second saturated accent to compensate for a weak layout.</li><li>Don&#39;t fill large areas with the primary color; it loses its meaning as an action signal.</li><li>Don&#39;t mix radii outside the scale (xs through xl, plus pill).</li><li>Don&#39;t set body copy below 13px or in a weight heavier than 500.</li></ul>
+<h2 id="responsive-behavior">Responsive Behavior<a class="heading-anchor" href="#responsive-behavior" aria-label="Link to Responsive Behavior">#</a></h2>
+<ul><li><strong>Desktop (&gt;= 1200px)</strong> - full navigation, multi-column grids, and the largest display size once per page.</li><li><strong>Tablet (768-1199px)</strong> - navigation collapses to a menu button; grids drop to two columns; display sizes step down one level.</li><li><strong>Mobile (&lt; 768px)</strong> - single column, 16px side margins, body copy never below 15px, and primary actions become full-width.</li></ul>
+<h2 id="iteration-guide">Iteration Guide<a class="heading-anchor" href="#iteration-guide" aria-label="Link to Iteration Guide">#</a></h2>
+<ol><li>Read this file before writing UI and treat the tokens as the source of truth.</li><li>Start with layout and typography; add color last.</li><li>Use exactly one primary action per screen.</li><li>Check every new color against the palette - if it is not here, it is not part of the system.</li><li>Preserve the radius scale; do not invent intermediate values.</li></ol></article>
+          </div>
+          <div class="doc-pane" data-doc-pane="raw" hidden>
+            <pre class="doc-raw" data-doc-raw data-raw-url="/design/jetbrains/DESIGN.md">Loading DESIGN.md…</pre>
+          </div>
+          <div class="doc-pane" data-doc-pane="prompt" hidden>
+            <div class="prompt-pane">
+              <p class="prompt-pane-lead">Paste this into your coding agent after dropping the file into your project.</p>
+              <pre data-prompt-text>Read DESIGN.md at the project root before writing any UI.
+
+Design system: JetBrains (Developer Tools &amp; IDEs, dark theme).
+Treat the file as the source of truth for:
+- colors and their roles
+- typography: families, sizes, weights, line heights and tracking
+- spacing, radii and elevation
+- component states, motion and voice
+
+Do not invent tokens, fonts or spacing values outside the file. If a rule is ambiguous, choose the most restrained interpretation and note the decision.
+
+Now build the screen I describe below.</pre>
+              <button class="button button-primary button-sm" type="button" data-copy-target="[data-prompt-text]"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy prompt</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="prevnext" aria-label="Browse systems">
+      <a class="prevnext-link prevnext-prev" href="/design/jenkins/"><span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg> Previous</span><b>Jenkins</b><em>Developer Tools &amp; IDEs</em></a>
+      <a class="prevnext-link prevnext-next" href="/design/lovable/"><span>Next <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span><b>Lovable</b><em>Developer Tools &amp; IDEs</em></a>
+    </nav>
+
+    
+    <section class="related">
+      <div class="section-heading related-head">
+        <div class="section-heading-top">
+          <p class="eyebrow">More in Developer Tools &amp; IDEs</p>
+          <a class="text-link" href="/category/developer-tools-and-ides/">All 41 systems <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+        <h2>Keep <em>looking.</em></h2>
+      </div>
+      <div class="card-grid card-grid-related">
+        
+  <a class="system-card" href="/design/angular/" data-category="developer-tools-and-ides" data-mode="light" data-search="angular web framework. signal red, structured docs, shield mark, dense api references. developer tools &amp; ides angular inter inter inter inter inter inter inter inter inter inter inter inter primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#1f2937;--s-primary:#dd0031;--s-on-primary:#ffffff;--s-surface:#f9fafb;--s-line:#e5e7eb;--s-muted:#050606;--s-aa:#dd0031;--s-accent:#b50028;--s-radius:4px;--s-font-display:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-word">
+        <span class="cv-number">044</span>
+        <span class="cv-corner" style="background:#dd0031"></span>
+        <span class="cv-wordmark" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Angular</span>
+        <span class="cv-wordmark-line"></span>
+        <span class="cv-foot"><span>Developer Tools &amp; IDEs</span><span>Light</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Angular</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Web framework. Signal red, structured docs, shield mark, dense API references.</p>
+      <div class="card-meta">
+        <span>Developer Tools &amp; IDEs</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/astro/" data-category="developer-tools-and-ides" data-mode="dark" data-search="astro content framework. dark space canvas, orange comet accent, docs-first, island diagrams. developer tools &amp; ides astro inter inter inter inter inter inter inter inter inter inter inter inter primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#0f0e17;--s-ink:#f5f5f5;--s-primary:#ff5d01;--s-on-primary:#262626;--s-surface:#171625;--s-line:#2a2738;--s-muted:#fafafb;--s-aa:#ff5d01;--s-accent:#ff7a2f;--s-radius:8px;--s-font-display:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-glyph">
+        <span class="cv-number">045</span>
+        <span class="cv-mode">Dark</span>
+        <span class="cv-aa" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span>
+        <span class="cv-glyph-foot"><span>Inter</span><span>56px</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Astro</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Content framework. Dark space canvas, orange comet accent, docs-first, island diagrams.</p>
+      <div class="card-meta">
+        <span>Developer Tools &amp; IDEs</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/bitbucket/" data-category="developer-tools-and-ides" data-mode="light" data-search="bitbucket git code hosting. one saturated atlassian blue, charlie display headlines, pill ctas, angled color bands developer tools &amp; ides bitbucket charlie display charlie display charlie display charlie display charlie display charlie display charlie display charlie display charlie display charlie display charlie display charlie text charlie text charlie text charlie text charlie text charlie text charlie text charlie text charlie text charlie text charlie text primary primary on primary on-primary primary deep primary-deep icon blue icon-blue canvas canvas surface wash surface-wash surface soft surface-soft surface lime surface-lime surface chip surface-chip surface field surface-field surface field soft surface-field-soft ink ink ink body ink-body ink muted ink-muted ink slate ink-slate ink midnight ink-midnight ink field ink-field hairline hairline hairline soft hairline-soft hairline field hairline-field success success">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#101214;--s-primary:#1868db;--s-on-primary:#ffffff;--s-surface:#f5f6f6;--s-line:#b7b9be;--s-muted:#040404;--s-aa:#1868db;--s-accent:#0052cc;--s-radius:8px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-ui">
+        <span class="cv-number">046</span>
+        <span class="cv-mode">Light</span>
+        <div class="cv-window">
+          <div class="cv-bar"><i></i><i></i><i></i><span></span></div>
+          <div class="cv-nav"><b>Bitbucket</b><span></span><span></span><em></em></div>
+          <div class="cv-hero">
+            <div class="cv-lines"><i class="l1"></i><i class="l2"></i><i class="l3"></i><span class="cv-btn"></span></div>
+            <div class="cv-tile"><span class="cv-tile-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Bitbucket</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Git code hosting. One saturated Atlassian blue, Charlie Display headlines, pill CTAs, angled color bands</p>
+      <div class="card-meta">
+        <span>Developer Tools &amp; IDEs</span>
+        <span class="meta-dot"></span>
+        <span>21 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/bun/" data-category="developer-tools-and-ides" data-mode="light" data-search="bun fast js runtime. warm dough canvas, pink bun mark, mono benchmarks, docs-first layout. developer tools &amp; ides bun inter inter inter inter inter inter inter inter inter inter inter inter primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#fbf0df;--s-ink:#14151a;--s-primary:#f472b6;--s-on-primary:#333333;--s-surface:#f6e7d0;--s-line:#e5d5bd;--s-muted:#050504;--s-aa:#c35b92;--s-accent:#b45309;--s-radius:8px;--s-font-display:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-pal">
+        <span class="cv-number">047</span>
+        <span class="cv-mode">Light</span>
+        <div class="cv-strips">
+          <span style="background:#f472b6"></span><span style="background:#c85d95"></span><span style="background:#fad9d8"></span><span style="background:#ffffff"></span><span style="background:#14151a"></span>
+        </div>
+        <div class="cv-pal-meta">
+          <span class="cv-pal-name" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Bun</span>
+          <span class="cv-pal-hex">#f472b6</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Bun</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Fast JS runtime. Warm dough canvas, pink bun mark, mono benchmarks, docs-first layout.</p>
+      <div class="card-meta">
+        <span>Developer Tools &amp; IDEs</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/chrome/" data-category="developer-tools-and-ides" data-mode="light" data-search="google chrome web browser. four-color mark, white chrome, tab-first ui, blue links. developer tools &amp; ides chrome roboto roboto roboto roboto roboto roboto roboto roboto roboto roboto roboto roboto primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#202124;--s-primary:#1a73e8;--s-on-primary:#ffffff;--s-surface:#f8f9fa;--s-line:#dadce0;--s-muted:#050505;--s-aa:#1a73e8;--s-accent:#b45309;--s-radius:8px;--s-font-display:&quot;Roboto&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Roboto&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-word">
+        <span class="cv-number">057</span>
+        <span class="cv-corner" style="background:#1a73e8"></span>
+        <span class="cv-wordmark" style="font-family:&quot;Roboto&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Google Chrome</span>
+        <span class="cv-wordmark-line"></span>
+        <span class="cv-foot"><span>Developer Tools &amp; IDEs</span><span>Light</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Google Chrome</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Web browser. Four-color mark, white chrome, tab-first UI, blue links.</p>
+      <div class="card-meta">
+        <span>Developer Tools &amp; IDEs</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/cursor/" data-category="developer-tools-and-ides" data-mode="light" data-search="cursor ai-first code editor. sleek dark interface, gradient accents developer tools &amp; ides cursor cursorgothic cursorgothic cursorgothic cursorgothic cursorgothic cursorgothic cursorgothic cursorgothic cursorgothic cursorgothic cursorgothic jetbrains mono cursorgothic cursorgothic primary primary primary active primary-active ink ink body body body strong body-strong muted muted muted soft muted-soft hairline hairline hairline soft hairline-soft hairline strong hairline-strong canvas canvas canvas soft canvas-soft surface card surface-card surface strong surface-strong on primary on-primary timeline thinking timeline-thinking timeline grep timeline-grep timeline read timeline-read timeline edit timeline-edit timeline done timeline-done semantic error semantic-error semantic success semantic-success">
+    <div class="card-visual" style="--s-canvas:#f7f7f4;--s-ink:#26251e;--s-primary:#f54e00;--s-on-primary:#191919;--s-surface:#ffffff;--s-line:#e6e5e0;--s-muted:#060606;--s-aa:#e94a00;--s-accent:#d04200;--s-radius:8px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-glyph">
+        <span class="cv-number">048</span>
+        <span class="cv-mode">Light</span>
+        <span class="cv-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span>
+        <span class="cv-glyph-foot"><span>CursorGothic</span><span>72px</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Cursor</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">AI-first code editor. Sleek dark interface, gradient accents</p>
+      <div class="card-meta">
+        <span>Developer Tools &amp; IDEs</span>
+        <span class="meta-dot"></span>
+        <span>22 colors</span>
+      </div>
+    </div>
+  </a>
+      </div>
+    </section>
+  </div></main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-lead">
+        <div class="footer-brand">
+          <span class="brand-mark brand-mark-lg"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+          <p class="footer-wordmark">design-md<span>.</span>online<br><em>index</em></p>
+          <p class="footer-blurb">A field guide to design systems, written for humans and their agents.</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <p class="footer-heading">Library</p>
+            <a href="/#collection">All systems</a>
+            <a href="/#categories">Categories</a>
+            <a href="/#how">How it works</a>
+            <a href="/about/">About the index</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">Categories</p>
+            <a href="/category/ai-and-llm-platforms/">AI &amp; LLM Platforms</a><a href="/category/developer-tools-and-ides/">Developer Tools &amp; IDEs</a><a href="/category/backend-database-and-devops/">Backend, Database &amp; DevOps</a><a href="/category/productivity-and-saas/">Productivity &amp; SaaS</a><a href="/category/design-and-creative-tools/">Design &amp; Creative Tools</a><a href="/category/fintech-and-crypto/">Fintech &amp; Crypto</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">For agents</p>
+            <a href="/llms.txt">llms.txt</a>
+            <a href="/data/systems.json">systems.json</a>
+            <a href="/sitemap.xml">sitemap.xml</a>
+            <a href="/design/stripe/DESIGN.md" download>Example DESIGN.md</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>An independent, open-source index of the awesome-design-md collection.</p>
+        <p>Brand names and design languages belong to their owners. Built for study, not imitation.</p>
+      </div>
+    </div>
+  </footer><div class="toast" role="status" aria-live="polite" data-toast></div><script src="/assets/app.js" defer></script></body></html>

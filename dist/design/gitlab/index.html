@@ -1,0 +1,1037 @@
+<!doctype html>
+<html lang="en" data-theme="light" class="is-detail">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitLab Design System &amp; DESIGN.md — design-md.online</title>
+  <meta name="description" content="DevSecOps platform. Square-cornered graphite and paper-white bands, GitLab Sans, gradient accents.">
+  <link rel="canonical" href="https://design-md.online/design/gitlab/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#f4efe4">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="design-md.online">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="GitLab Design System &amp; DESIGN.md — design-md.online">
+  <meta property="og:description" content="DevSecOps platform. Square-cornered graphite and paper-white bands, GitLab Sans, gradient accents.">
+  <meta property="og:url" content="https://design-md.online/design/gitlab/">
+  <meta property="og:image" content="https://design-md.online/assets/og.png">
+  <meta property="og:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GitLab Design System &amp; DESIGN.md — design-md.online">
+  <meta name="twitter:description" content="DevSecOps platform. Square-cornered graphite and paper-white bands, GitLab Sans, gradient accents.">
+  <meta name="twitter:image" content="https://design-md.online/assets/og.png">
+  <meta name="twitter:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://design-md.online/design/gitlab/#design-md","name":"GitLab DESIGN.md","description":"DevSecOps platform. Square-cornered graphite and paper-white bands, GitLab Sans, gradient accents","url":"https://design-md.online/design/gitlab/","codeSampleType":"text/markdown","programmingLanguage":"Markdown","about":{"@type":"Thing","name":"Developer Tools & IDEs"},"isPartOf":{"@id":"https://design-md.online/#website"},"publisher":{"@type":"Organization","name":"design-md.online","url":"https://design-md.online/"},"encoding":{"@type":"MediaObject","contentUrl":"https://design-md.online/design/gitlab/DESIGN.md","encodingFormat":"text/markdown"},"keywords":"GitLab, design system, DESIGN.md, Developer Tools & IDEs, GitLab Sans, GitLab Sans"},{"@type":"BreadcrumbList","@id":"https://design-md.online/design/gitlab/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Index","item":"https://design-md.online/"},{"@type":"ListItem","position":2,"name":"Developer Tools & IDEs","item":"https://design-md.online/category/developer-tools-and-ides/"},{"@type":"ListItem","position":3,"name":"GitLab","item":"https://design-md.online/design/gitlab/"}]}]}</script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("adm-theme");
+        var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.dataset.theme = theme;
+      } catch (error) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+        <span class="brand-type">design-md<span class="brand-dot">.</span>online</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/#collection">Library</a><a href="/#how">How it works</a><a href="/about/">About</a>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-sun"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg></span>
+          <span class="theme-moon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg></span>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="menu-open"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+          <span class="menu-close"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </header><main id="main">
+  <div class="detail container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Index</a><span>/</span>
+      <a href="/category/developer-tools-and-ides/">Developer Tools &amp; IDEs</a><span>/</span>
+      <span aria-current="page">GitLab</span>
+    </nav>
+
+    <header class="detail-head">
+      <div class="detail-kicker">
+        <a class="kicker-category" href="/category/developer-tools-and-ides/">Developer Tools &amp; IDEs</a>
+        <span class="kicker-dot"></span>
+        <span>Light theme</span>
+        <span class="kicker-dot"></span>
+        <span>No. 055 / 334</span>
+      </div>
+      <div class="detail-head-grid">
+        <div class="detail-title">
+          <h1>GitLab</h1>
+          <p class="detail-tagline">DevSecOps platform. Square-cornered graphite and paper-white bands, GitLab Sans, gradient accents</p>
+          <div class="detail-badges">
+            <span class="badge"><i class="badge-swatch" style="background:#fcfbfc;border-color:#d1d0d3"></i>#fcfbfc</span>
+            <span class="badge"><i class="badge-swatch" style="background:#18171d;border-color:transparent"></i>#18171d</span>
+            <span class="badge">21 colors</span>
+            <span class="badge">20 type styles</span>
+            <span class="badge">16px radius</span>
+          </div>
+        </div>
+        <aside class="use-card">
+          <p class="aside-label">Use this system</p>
+          <div class="action-list">
+            <button class="action-btn action-btn-primary" type="button" data-copy-url="/design/gitlab/DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy DESIGN.md</button>
+            <a class="action-btn" href="/design/gitlab/DESIGN.md" download="gitlab-DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></svg> Download file</a>
+            <a class="action-btn" href="#document"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Zm0 0v5h5"/></svg> Read the document</a>
+          </div>
+          <p class="action-note">Drop it in your project root, then tell your agent to read it before writing UI.</p>
+        </aside>
+      </div>
+    </header>
+
+    <nav class="identity-nav" aria-label="Jump to tokens">
+      <a href="#palette"><span>Palette</span><b>21 colors</b></a>
+      <a href="#typography"><span>Typography</span><b>20 styles</b></a>
+      <a href="#shape"><span>Shape &amp; space</span><b>16px radius</b></a>
+      <a href="#document"><span>DESIGN.md</span><b>Copy · Download</b></a>
+    </nav>
+
+    <section class="specimen-section" aria-label="Live specimen">
+      
+  <div class="specimen-stage">
+    <div class="specimen-browser">
+      <div class="demo-chrome">
+        <span class="demo-traffic"><i></i><i></i><i></i></span>
+        <span class="demo-url"><span class="demo-lock"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Zm0 0v5h5"/></svg></span>gitlab<b>/design</b></span>
+        <span class="demo-live"><i></i>Light theme</span>
+      </div>
+      <div class="specimen-body">
+        
+  <div class="mini mini-large" style="--s-canvas:#fcfbfc;--s-ink:#18171d;--s-primary:#18171d;--s-on-primary:#fcfbfc;--s-surface:#f3f2f3;--s-line:#d1d0d3;--s-muted:#060606;--s-aa:#18171d;--s-accent:#fc6d26;--s-radius:16px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+    <div class="mini-nav">
+      <span class="mini-brand"><span class="mini-logo">G</span><span class="mini-wordmark">GitLab</span></span>
+      <span class="mini-links"><span>Product</span><span>Company</span><span>Pricing</span></span>
+      <span class="mini-pill">Get started</span>
+    </div>
+    <div class="mini-hero">
+      <div class="mini-copy">
+        <span class="mini-eyebrow">Developer Tools &amp; IDEs</span>
+        <div class="mini-title" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:64px;font-weight:660;line-height:99.84px;letter-spacing:-2.88px">Tools that disappear into the work.</div>
+        <p class="mini-text">DevSecOps platform. Square-cornered graphite and paper-white bands, GitLab Sans, gradient accents</p>
+        <div class="mini-actions">
+          <span class="mini-btn mini-btn-solid">Start building</span>
+          <span class="mini-btn mini-btn-ghost">Documentation</span>
+        </div>
+      </div>
+      <div class="mini-specimen">
+        <div class="mini-specimen-top"><span>Type specimen</span><span>Display</span></div>
+        <div class="mini-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</div>
+        <div class="mini-specimen-meta"><span>GitLab Sans</span><span>96px</span></div>
+        <div class="mini-swatch-row"><i style="background:#18171d" title="Primary #18171d"></i><i style="background:#fcfbfc" title="On Primary #fcfbfc"></i><i style="background:#7759c2" title="Accent Link #7759c2"></i><i style="background:#fc6d26" title="Brand Orange #fc6d26"></i><i style="background:#e53c97" title="Brand Pink #e53c97"></i></div>
+      </div>
+    </div>
+    <div class="mini-foot">
+      <span class="mini-foot-item"><i style="background:#18171d"></i>#18171d</span>
+      <span class="mini-foot-item">21 color tokens</span>
+      <span class="mini-foot-item">20 type styles</span>
+      <span class="mini-foot-item">16px radius</span>
+    </div>
+  </div>
+      </div>
+    </div>
+    <aside class="specimen-aside" style="--s-canvas:#fcfbfc;--s-ink:#18171d;--s-primary:#18171d;--s-on-primary:#fcfbfc;--s-surface:#f3f2f3;--s-line:#d1d0d3;--s-muted:#060606;--s-aa:#18171d;--s-accent:#fc6d26;--s-radius:16px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      <div class="aside-block">
+        <span class="aside-label">Core palette</span>
+        <div class="aside-palette">
+          
+            <span class="aside-swatch">
+              <i style="background:#18171d"></i>
+              <span><b>Primary</b><code>#18171d</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#fcfbfc"></i>
+              <span><b>On Primary</b><code>#fcfbfc</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#7759c2"></i>
+              <span><b>Accent Link</b><code>#7759c2</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#fc6d26"></i>
+              <span><b>Brand Orange</b><code>#fc6d26</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#e53c97"></i>
+              <span><b>Brand Pink</b><code>#e53c97</code></span>
+            </span>
+        </div>
+      </div>
+      <div class="aside-block">
+        <span class="aside-label">Display face</span>
+        <p class="aside-face" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">GitLab Sans</p>
+        <p class="aside-note">96px · 660 weight</p>
+      </div>
+      <div class="aside-block">
+        <span class="aside-label">Shape</span>
+        <div class="aside-shape-row">
+          <span class="aside-shape" style="border-radius:16px"></span>
+          <span class="aside-note">16px base radius</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+    </section>
+
+    <section class="token-section" id="palette">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">01</span>
+      <p class="eyebrow">Color</p>
+    </div>
+    <h2>Palette <em>&amp; roles.</em></h2>
+    <p class="section-lead">21 tokens extracted from the file. Ratios shown against the light canvas.</p>
+  </div>
+      
+  <div class="swatch-grid">
+    
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#18171d;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">17.3:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Primary</span>
+            <code>#18171d</code>
+            <span class="swatch-role">Brand · primary</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#fcfbfc;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">On Primary</span>
+            <code>#fcfbfc</code>
+            <span class="swatch-role">Text · on-primary</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#7759c2;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">5.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Accent Link</span>
+            <code>#7759c2</code>
+            <span class="swatch-role">Text · accent-link</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#fc6d26;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">2.8:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Brand Orange</span>
+            <code>#fc6d26</code>
+            <span class="swatch-role">Brand · brand-orange</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#e53c97;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">3.8:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Brand Pink</span>
+            <code>#e53c97</code>
+            <span class="swatch-role">Text · brand-pink</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#7225ba;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">7.6:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Tab Violet</span>
+            <code>#7225ba</code>
+            <span class="swatch-role">Brand · tab-violet</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#fcdfd2;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.2:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Promo Peach</span>
+            <code>#fcdfd2</code>
+            <span class="swatch-role">Token · promo-peach</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#fcfbfc;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Canvas</span>
+            <code>#fcfbfc</code>
+            <span class="swatch-role">Surface · canvas</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#f2f1f5;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Surface Soft</span>
+            <code>#f2f1f5</code>
+            <span class="swatch-role">Surface · surface-soft</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#e8e7eb;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.2:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Surface Strong</span>
+            <code>#e8e7eb</code>
+            <span class="swatch-role">Surface · surface-strong</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffffff;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Surface White</span>
+            <code>#ffffff</code>
+            <span class="swatch-role">Surface · surface-white</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#35333b;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">12.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Surface Announcement</span>
+            <code>#35333b</code>
+            <span class="swatch-role">Semantic · surface-announcement</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#36353a;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">11.8:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Surface Dark Tile</span>
+            <code>#36353a</code>
+            <span class="swatch-role">Surface · surface-dark-tile</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#3a3a3f;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">11.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Surface Dark Raised</span>
+            <code>#3a3a3f</code>
+            <span class="swatch-role">Surface · surface-dark-raised</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#d1d0d3;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Hairline</span>
+            <code>#d1d0d3</code>
+            <span class="swatch-role">Border · hairline</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#45424d;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">9.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Hairline Dark</span>
+            <code>#45424d</code>
+            <span class="swatch-role">Border · hairline-dark</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#18171d;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">17.3:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Ink</span>
+            <code>#18171d</code>
+            <span class="swatch-role">Text · ink</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#74717a;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">4.6:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Ink Muted</span>
+            <code>#74717a</code>
+            <span class="swatch-role">Text · ink-muted</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#a2a1a6;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">2.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Ink Subtle</span>
+            <code>#a2a1a6</code>
+            <span class="swatch-role">Text · ink-subtle</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#f7f7f5;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Ink Inverse Soft</span>
+            <code>#f7f7f5</code>
+            <span class="swatch-role">Text · ink-inverse-soft</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#666666;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">5.6:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Ink Placeholder</span>
+            <code>#666666</code>
+            <span class="swatch-role">Text · ink-placeholder</span>
+          </div>
+        </div>
+  </div>
+    </section>
+
+    <section class="token-section" id="typography">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">02</span>
+      <p class="eyebrow">Typography</p>
+    </div>
+    <h2>The type <em>ramp.</em></h2>
+    <p class="section-lead">Families, sizes, weights and tracking exactly as specified. Local faces fall back to the closest system stack.</p>
+  </div>
+      
+  <div class="type-families">
+    <span class="type-family">GitLab Sans<em class="is-local">Local</em></span><span class="type-family">GitLab Mono<em class="is-local">Local</em></span>
+  </div>
+  <div class="type-list">
+    
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Display</span>
+            <span class="type-specs">GitLab Sans · 96px · 660 / 99.84px · -2.88px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:60px;font-weight:660;line-height:99.84px;letter-spacing:-2.88px">Build something worth remembering.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Body</span>
+            <span class="type-specs">GitLab Sans · 16px · 400 / 24px · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:16px;font-weight:400;line-height:24px;letter-spacing:0">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Body Lg</span>
+            <span class="type-specs">GitLab Sans · 18px · 400 / 26px · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:18px;font-weight:400;line-height:26px;letter-spacing:0">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Card Label</span>
+            <span class="type-specs">GitLab Sans · 18px · 660 / 28px · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:18px;font-weight:660;line-height:28px;letter-spacing:0">A small detail, considered.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Eyebrow Mono</span>
+            <span class="type-specs">GitLab Mono · 14px · 400 / 24px · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:ui-monospace, &quot;SFMono-Regular&quot;, Menlo, Consolas, monospace;font-size:14px;font-weight:400;line-height:24px;letter-spacing:0">const system = &quot;design&quot;;</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Heading 1</span>
+            <span class="type-specs">GitLab Sans · 64px · 660 / 68px · -1.92px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:60px;font-weight:660;line-height:68px;letter-spacing:-1.92px">Clarity at every scale.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Heading 2</span>
+            <span class="type-specs">GitLab Sans · 40px · 660 / 42px · -0.8px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:40px;font-weight:660;line-height:42px;letter-spacing:-0.8px">Clarity at every scale.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Heading 3</span>
+            <span class="type-specs">GitLab Sans · 32px · 580 / 36px · -0.64px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:32px;font-weight:580;line-height:36px;letter-spacing:-0.64px">Clarity at every scale.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Heading 4</span>
+            <span class="type-specs">GitLab Sans · 24px · 580 / 28px · -0.48px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:24px;font-weight:580;line-height:28px;letter-spacing:-0.48px">Clarity at every scale.</p>
+        </div>
+  </div>
+    </section>
+
+    <section class="token-section" id="shape">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">03</span>
+      <p class="eyebrow">Shape &amp; space</p>
+    </div>
+    <h2>Radii <em>&amp; rhythm.</em></h2>
+    <p class="section-lead">The geometry and spacing scale that give the system its physical feel.</p>
+  </div>
+      <div class="shape-grid">
+        <div class="shape-block">
+          <h3 class="mini-heading">Corner radii</h3>
+          
+  <div class="radius-grid">
+    
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:0px"></span>
+        <span class="radius-meta"><b>None</b><code>0px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:4px"></span>
+        <span class="radius-meta"><b>Xs</b><code>4px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:8px"></span>
+        <span class="radius-meta"><b>Sm</b><code>8px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:16px"></span>
+        <span class="radius-meta"><b>Md</b><code>16px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:9999px"></span>
+        <span class="radius-meta"><b>Full</b><code>9999px</code></span>
+      </div>
+  </div>
+        </div>
+        <div class="shape-block">
+          <h3 class="mini-heading">Spacing scale</h3>
+          
+  <div class="spacing-list">
+    
+      <div class="spacing-row">
+        <code class="spacing-value">4px</code>
+        <span class="spacing-bar"><i style="width:4.166666666666666%"></i></span>
+        <span class="spacing-name">Xxs</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">8px</code>
+        <span class="spacing-bar"><i style="width:8.333333333333332%"></i></span>
+        <span class="spacing-name">Xs</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">12px</code>
+        <span class="spacing-bar"><i style="width:12.5%"></i></span>
+        <span class="spacing-name">Sm</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">16px</code>
+        <span class="spacing-bar"><i style="width:16.666666666666664%"></i></span>
+        <span class="spacing-name">Md</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">24px</code>
+        <span class="spacing-bar"><i style="width:25%"></i></span>
+        <span class="spacing-name">Lg</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">32px</code>
+        <span class="spacing-bar"><i style="width:33.33333333333333%"></i></span>
+        <span class="spacing-name">Xl</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">48px</code>
+        <span class="spacing-bar"><i style="width:50%"></i></span>
+        <span class="spacing-name">Xxl</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">96px</code>
+        <span class="spacing-bar"><i style="width:100%"></i></span>
+        <span class="spacing-name">Section</span>
+      </div>
+  </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="doc-block" id="document">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">04</span>
+      <p class="eyebrow">The source</p>
+    </div>
+    <h2>Read the <em>file.</em></h2>
+    <p class="section-lead">The complete DESIGN.md behind GitLab, rendered for reading — or copy the raw Markdown for your agent.</p>
+  </div>
+      <div class="doc-toolbar">
+        <div class="doc-tabs" role="tablist" aria-label="Document view">
+          <button type="button" class="doc-tab is-active" role="tab" aria-selected="true" data-doc-tab="preview">Rendered</button>
+          <button type="button" class="doc-tab" role="tab" aria-selected="false" data-doc-tab="raw">Raw Markdown</button>
+          <button type="button" class="doc-tab" role="tab" aria-selected="false" data-doc-tab="prompt">Agent prompt</button>
+        </div>
+        <div class="doc-toolbar-actions">
+          <button class="copy-btn" type="button" data-copy-url="/design/gitlab/DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Copy file</span></button>
+          <a class="copy-btn" href="/design/gitlab/DESIGN.md" download="gitlab-DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></svg><span>Download</span></a>
+        </div>
+      </div>
+      <div class="doc-layout">
+        
+  <aside class="doc-toc">
+    <div class="toc-sticky">
+      <span class="aside-label">On this page</span>
+      <nav aria-label="Document contents">
+        <a href="#overview" data-toc-link class="toc-depth-2">Overview</a><a href="#colors" data-toc-link class="toc-depth-2">Colors</a><a href="#brand-accent" data-toc-link class="toc-depth-3">Brand &amp; Accent</a><a href="#surface" data-toc-link class="toc-depth-3">Surface</a><a href="#text" data-toc-link class="toc-depth-3">Text</a><a href="#brand-gradient" data-toc-link class="toc-depth-3">Brand Gradient</a><a href="#typography" data-toc-link class="toc-depth-2">Typography</a><a href="#font-family" data-toc-link class="toc-depth-3">Font Family</a><a href="#hierarchy" data-toc-link class="toc-depth-3">Hierarchy</a><a href="#principles" data-toc-link class="toc-depth-3">Principles</a><a href="#note-on-font-substitutes" data-toc-link class="toc-depth-3">Note on Font Substitutes</a><a href="#layout" data-toc-link class="toc-depth-2">Layout</a><a href="#spacing-system" data-toc-link class="toc-depth-3">Spacing System</a><a href="#grid-container" data-toc-link class="toc-depth-3">Grid &amp; Container</a><a href="#whitespace-philosophy" data-toc-link class="toc-depth-3">Whitespace Philosophy</a><a href="#responsive-strategy" data-toc-link class="toc-depth-3">Responsive Strategy</a><a href="#elevation-depth" data-toc-link class="toc-depth-2">Elevation &amp; Depth</a><a href="#decorative-depth" data-toc-link class="toc-depth-3">Decorative Depth</a><a href="#shapes" data-toc-link class="toc-depth-2">Shapes</a><a href="#border-radius-scale" data-toc-link class="toc-depth-3">Border Radius Scale</a><a href="#photography-geometry" data-toc-link class="toc-depth-3">Photography Geometry</a><a href="#components" data-toc-link class="toc-depth-2">Components</a><a href="#buttons" data-toc-link class="toc-depth-3">Buttons</a><a href="#cards-containers" data-toc-link class="toc-depth-3">Cards &amp; Containers</a><a href="#inputs-forms" data-toc-link class="toc-depth-3">Inputs &amp; Forms</a><a href="#navigation" data-toc-link class="toc-depth-3">Navigation</a><a href="#signature-components" data-toc-link class="toc-depth-3">Signature Components</a><a href="#do-s-and-don-ts" data-toc-link class="toc-depth-2">Do&#39;s and Don&#39;ts</a><a href="#do" data-toc-link class="toc-depth-3">Do</a><a href="#don-t" data-toc-link class="toc-depth-3">Don&#39;t</a>
+      </nav>
+    </div>
+  </aside>
+        <div class="doc-main">
+          <div class="doc-pane is-active" data-doc-pane="preview">
+            <article class="prose"><h2 id="overview">Overview<a class="heading-anchor" href="#overview" aria-label="Link to Overview">#</a></h2>
+<p>GitLab&#39;s marketing site reads like an engineering console that has learned to sell. The palette is almost colorless: a graphite near-black (<span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> #18171d) and a faintly cool paper white (<span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.canvas}</code></span> #fcfbfc), with two lavender-tinted greys for panels. Bands alternate between the two, so a home page scroll runs dark hero, white feature grid, dark &quot;One control plane&quot; block, dark industry stats, white closing CTA, dark footer. Pricing, sales and platform pages open on white and drop into graphite further down.</p>
+<p>Color arrives only as GitLab&#39;s purple, pink and orange gradient, and never as a flat button. It is rendered as pixel dither: halftone squares fading from <span class="tok-inline"><span class="tok-inline-dot" style="background:#7759c2"></span><code>{colors.accent-link}</code></span> through <span class="tok-inline"><span class="tok-inline-dot" style="background:#e53c97"></span><code>{colors.brand-pink}</code></span> to <span class="tok-inline"><span class="tok-inline-dot" style="background:#fc6d26"></span><code>{colors.brand-orange}</code></span> behind product screenshots, the sales form and the closing CTA. Grey pixel-staircase mosaics climb the edges of white and dark sections, a deliberate 8-bit texture.</p>
+<p>Geometry is strict. Cards, tiles, banners and the oversized hero CTA are square, separated by 1px hairlines; only buttons and form fields take a 4px corner, and only pills go fully round. Type is GitLab Sans at an unusual 660 weight for headlines with tight negative tracking, paired with GitLab Mono for bracketed eyebrows such as &quot;[ AI ORCHESTRATION ]&quot; and large stat numerals.</p>
+<p><strong>Key Characteristics:</strong></p>
+<ul><li>Graphite and paper-white bands alternate; no colored section fills.</li><li>Brand gradient appears only as pixel dither, gradient text or translucent fills.</li><li>Square cards with 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#d1d0d3"></span><code>{colors.hairline}</code></span> or <span class="tok-inline"><span class="tok-inline-dot" style="background:#45424d"></span><code>{colors.hairline-dark}</code></span> borders.</li><li>Buttons are 47px, 4px-cornered, ink or paper filled, never colored.</li><li>GitLab Mono carries eyebrows, version tags and stat numerals.</li><li>Headlines at weight 660 with tracking near -3% of size.</li><li>Purple <span class="tok-inline"><span class="tok-inline-dot" style="background:#7759c2"></span><code>{colors.accent-link}</code></span> is reserved for text links and &quot;Show all&quot; controls.</li></ul>
+<h2 id="colors">Colors<a class="heading-anchor" href="#colors" aria-label="Link to Colors">#</a></h2>
+<h3 id="brand-accent">Brand &amp; Accent<a class="heading-anchor" href="#brand-accent" aria-label="Link to Brand &amp; Accent">#</a></h3>
+<ul><li><strong>Primary Ink</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.primary}</code></span> — #18171d): fill of &quot;Get free trial&quot;, &quot;Buy Premium&quot;, &quot;Get pricing&quot; and the active pricing tab.</li><li><strong>On Primary</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.on-primary}</code></span> — #fcfbfc): labels on ink buttons, headlines on dark bands.</li><li><strong>Link Purple</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#7759c2"></span><code>{colors.accent-link}</code></span> — #7759c2): &quot;Learn more about Premium&quot;, &quot;Contact support&quot;, &quot;Show all&quot;; first stop of the brand gradient.</li><li><strong>Brand Orange</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#fc6d26"></span><code>{colors.brand-orange}</code></span> — #fc6d26): platform and sales line icons, last stop of the gradient, start of the featured tier border.</li><li><strong>Brand Pink</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#e53c97"></span><code>{colors.brand-pink}</code></span> — #e53c97): middle stop of the gradient on the hero CTA, &quot;19.6&quot; tag and dither bands.</li><li><strong>Accent Violet</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#7225ba"></span><code>{colors.tab-violet}</code></span> — #7225ba): 3px underline of the active FAQ category tab.</li><li><strong>Promo Peach</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#fcdfd2"></span><code>{colors.promo-peach}</code></span> — #fcdfd2): warm end of the credits notes and &quot;New&quot; / &quot;Coming soon&quot; pills.</li></ul>
+<h3 id="surface">Surface<a class="heading-anchor" href="#surface" aria-label="Link to Surface">#</a></h3>
+<ul><li><strong>Canvas</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.canvas}</code></span> — #fcfbfc): page background, light header, tier and feature cards.</li><li><strong>Surface Soft</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#f2f1f5"></span><code>{colors.surface-soft}</code></span> — #f2f1f5): pills, credits panel, &quot;Compare all features&quot; bar, marketplace band.</li><li><strong>Surface Strong</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#e8e7eb"></span><code>{colors.surface-strong}</code></span> — #e8e7eb): inactive pricing tab, FAQ section band, sales accordion dividers.</li><li><strong>Surface White</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface-white}</code></span> — #ffffff): sales form inputs and select.</li><li><strong>Announcement Graphite</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#35333b"></span><code>{colors.surface-announcement}</code></span> — #35333b): base of the top announcement bar under its gradient image.</li><li><strong>Dark Tile</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#36353a"></span><code>{colors.surface-dark-tile}</code></span> — #36353a): translucent hero tiles &quot;What&#39;s new in GitLab&quot; and &quot;BLOG&quot;.</li><li><strong>Dark Raised</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#3a3a3f"></span><code>{colors.surface-dark-raised}</code></span> — #3a3a3f): industry stat cards and deployment cards.</li><li><strong>Hairline</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#d1d0d3"></span><code>{colors.hairline}</code></span> — #d1d0d3): borders of tier, feature, capability and integration cards; disabled button fill.</li><li><strong>Hairline Dark</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#45424d"></span><code>{colors.hairline-dark}</code></span> — #45424d): borders of numbered cards, carousel buttons, resource dividers.</li></ul>
+<h3 id="text">Text<a class="heading-anchor" href="#text" aria-label="Link to Text">#</a></h3>
+<ul><li><strong>Ink</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> — #18171d): headlines and body on light bands.</li><li><strong>Ink Muted</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#74717a"></span><code>{colors.ink-muted}</code></span> — #74717a): descriptions, &quot;Sign in&quot;, &quot;Step 1/2&quot;, disabled labels.</li><li><strong>Ink Subtle</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#a2a1a6"></span><code>{colors.ink-subtle}</code></span> — #a2a1a6): body copy and mono eyebrows on dark bands.</li><li><strong>Ink Inverse Soft</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#f7f7f5"></span><code>{colors.ink-inverse-soft}</code></span> — #f7f7f5): card titles, quote names and FAQ questions on graphite.</li><li><strong>Placeholder</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#666666"></span><code>{colors.ink-placeholder}</code></span> — #666666): text inside sales form fields.</li></ul>
+<h3 id="brand-gradient">Brand Gradient<a class="heading-anchor" href="#brand-gradient" aria-label="Link to Brand Gradient">#</a></h3>
+<p>The gradient runs <span class="tok-inline"><span class="tok-inline-dot" style="background:#7759c2"></span><code>{colors.accent-link}</code></span> → <span class="tok-inline"><span class="tok-inline-dot" style="background:#e53c97"></span><code>{colors.brand-pink}</code></span> → <span class="tok-inline"><span class="tok-inline-dot" style="background:#fc6d26"></span><code>{colors.brand-orange}</code></span> at -90deg. On the hero &quot;Try for free&quot; tile it is laid at 30% opacity over graphite; on &quot;19.6&quot; it clips to text; in bands it becomes halftone pixel dither.</p>
+<h2 id="typography">Typography<a class="heading-anchor" href="#typography" aria-label="Link to Typography">#</a></h2>
+<h3 id="font-family">Font Family<a class="heading-anchor" href="#font-family" aria-label="Link to Font Family">#</a></h3>
+<p>GitLab Sans is the single sans family for headlines, body, buttons and nav, used at weights 400, 580, 600, 660 and 700. GitLab Mono covers eyebrows, version tags, the &quot;BUILD WITH GITLAB&quot; stamp and stat numerals at 400 and 500.</p>
+<h3 id="hierarchy">Hierarchy<a class="heading-anchor" href="#hierarchy" aria-label="Link to Hierarchy">#</a></h3>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Token</th><th style="text-align:left">Size</th><th style="text-align:left">Weight</th><th style="text-align:left">Line Height</th><th style="text-align:left">Letter Spacing</th><th style="text-align:left">Use</th></tr></thead><tbody><tr><td style="text-align:left"><code>{typography.display}</code></td><td style="text-align:left">96px</td><td style="text-align:left">660</td><td style="text-align:left">99.84px</td><td style="text-align:left">-2.88px</td><td style="text-align:left">Hero H1, &quot;Own what&#39;s next&quot;</td></tr><tr><td style="text-align:left"><code>{typography.heading-1}</code></td><td style="text-align:left">64px</td><td style="text-align:left">660</td><td style="text-align:left">68px</td><td style="text-align:left">-1.92px</td><td style="text-align:left">Section titles, page H1, tier prices</td></tr><tr><td style="text-align:left"><code>{typography.heading-2}</code></td><td style="text-align:left">40px</td><td style="text-align:left">660</td><td style="text-align:left">42px</td><td style="text-align:left">-0.8px</td><td style="text-align:left">Marketplace headline</td></tr><tr><td style="text-align:left"><code>{typography.heading-3}</code></td><td style="text-align:left">32px</td><td style="text-align:left">580</td><td style="text-align:left">36px</td><td style="text-align:left">-0.64px</td><td style="text-align:left">Feature card and panel titles</td></tr><tr><td style="text-align:left"><code>{typography.heading-4}</code></td><td style="text-align:left">24px</td><td style="text-align:left">580</td><td style="text-align:left">28px</td><td style="text-align:left">-0.48px</td><td style="text-align:left">Numbered, resource, deploy card titles</td></tr><tr><td style="text-align:left"><code>{typography.lead}</code></td><td style="text-align:left">24px</td><td style="text-align:left">400</td><td style="text-align:left">31.92px</td><td style="text-align:left">-0.48px</td><td style="text-align:left">Hero subtitle, section intros</td></tr><tr><td style="text-align:left"><code>{typography.accordion-question}</code></td><td style="text-align:left">24px</td><td style="text-align:left">400</td><td style="text-align:left">28px</td><td style="text-align:left">-0.48px</td><td style="text-align:left">Pricing FAQ questions</td></tr><tr><td style="text-align:left"><code>{typography.card-label}</code></td><td style="text-align:left">18px</td><td style="text-align:left">660</td><td style="text-align:left">28px</td><td style="text-align:left">0</td><td style="text-align:left">Capability rows, footer headings, quote names</td></tr><tr><td style="text-align:left"><code>{typography.body-lg}</code></td><td style="text-align:left">18px</td><td style="text-align:left">400</td><td style="text-align:left">26px</td><td style="text-align:left">0</td><td style="text-align:left">Icon card descriptions</td></tr><tr><td style="text-align:left"><code>{typography.body}</code></td><td style="text-align:left">16px</td><td style="text-align:left">400</td><td style="text-align:left">24px</td><td style="text-align:left">0</td><td style="text-align:left">Body, nav links, tabs</td></tr><tr><td style="text-align:left"><code>{typography.body-strong}</code></td><td style="text-align:left">16px</td><td style="text-align:left">660</td><td style="text-align:left">20px</td><td style="text-align:left">0</td><td style="text-align:left">Announcement bar</td></tr><tr><td style="text-align:left"><code>{typography.body-sm}</code></td><td style="text-align:left">14px</td><td style="text-align:left">400</td><td style="text-align:left">22px</td><td style="text-align:left">0</td><td style="text-align:left">Card descriptions, notes</td></tr><tr><td style="text-align:left"><code>{typography.label-bold}</code></td><td style="text-align:left">14px</td><td style="text-align:left">660</td><td style="text-align:left">22px</td><td style="text-align:left">0</td><td style="text-align:left">Pills, &quot;Features include:&quot;</td></tr><tr><td style="text-align:left"><code>{typography.button}</code></td><td style="text-align:left">18px</td><td style="text-align:left">660</td><td style="text-align:left">22.5px</td><td style="text-align:left">0</td><td style="text-align:left">All filled and outline buttons</td></tr><tr><td style="text-align:left"><code>{typography.button-link}</code></td><td style="text-align:left">18px</td><td style="text-align:left">580</td><td style="text-align:left">20px</td><td style="text-align:left">0</td><td style="text-align:left">Hero CTA, banner buttons</td></tr><tr><td style="text-align:left"><code>{typography.form-label}</code></td><td style="text-align:left">16px</td><td style="text-align:left">600</td><td style="text-align:left">19.2px</td><td style="text-align:left">0</td><td style="text-align:left">Sales form labels</td></tr><tr><td style="text-align:left"><code>{typography.input}</code></td><td style="text-align:left">14px</td><td style="text-align:left">400</td><td style="text-align:left">16.8px</td><td style="text-align:left">0</td><td style="text-align:left">Input and select values</td></tr><tr><td style="text-align:left"><code>{typography.eyebrow-mono}</code></td><td style="text-align:left">14px</td><td style="text-align:left">400</td><td style="text-align:left">24px</td><td style="text-align:left">0</td><td style="text-align:left">Uppercase eyebrows</td></tr><tr><td style="text-align:left"><code>{typography.eyebrow-mono-sm}</code></td><td style="text-align:left">12px</td><td style="text-align:left">400</td><td style="text-align:left">18px</td><td style="text-align:left">0</td><td style="text-align:left">Hero tile eyebrows</td></tr><tr><td style="text-align:left"><code>{typography.stat-mono}</code></td><td style="text-align:left">64px</td><td style="text-align:left">500</td><td style="text-align:left">84px</td><td style="text-align:left">-1.92px</td><td style="text-align:left">Industry stat numerals</td></tr></tbody></table></div>
+<h3 id="principles">Principles<a class="heading-anchor" href="#principles" aria-label="Link to Principles">#</a></h3>
+<p>Headlines use weight 660, between semibold and bold, with tracking at exactly -3% of size, so large type looks dense and engineered. Card titles drop to 580 at -2%. Buttons stay at 660 and 18px, larger than body copy, so a CTA always outweighs text near it. Mono is used only for metadata and numbers, always uppercase in eyebrows, often wrapped in brackets or prefixed with &quot;//&quot;.</p>
+<h3 id="note-on-font-substitutes">Note on Font Substitutes<a class="heading-anchor" href="#note-on-font-substitutes" aria-label="Link to Note on Font Substitutes">#</a></h3>
+<p>GitLab Sans derives from Inter; substitute Inter at 600–700. GitLab Mono derives from JetBrains Mono, the closest substitute.</p>
+<h2 id="layout">Layout<a class="heading-anchor" href="#layout" aria-label="Link to Layout">#</a></h2>
+<h3 id="spacing-system">Spacing System<a class="heading-anchor" href="#spacing-system" aria-label="Link to Spacing System">#</a></h3>
+<p>An 8px base: <code>{spacing.xxs}</code> 4px, <code>{spacing.xs}</code> 8px, <code>{spacing.sm}</code> 12px, <code>{spacing.md}</code> 16px, <code>{spacing.lg}</code> 24px, <code>{spacing.xl}</code> 32px, <code>{spacing.xxl}</code> 48px. Sections pad <code>{spacing.section}</code> 96px to 120px vertically and 48px at the sides.</p>
+<h3 id="grid-container">Grid &amp; Container<a class="heading-anchor" href="#grid-container" aria-label="Link to Grid &amp; Container">#</a></h3>
+<p>Content sits in a 1170px container with a 1110px inner column. Feature cards run two-up, numbered and add-on cards three-up, icon cards four-up, and pricing tiers three-up at 373px each. Sales and capability layouts split 50/50.</p>
+<h3 id="whitespace-philosophy">Whitespace Philosophy<a class="heading-anchor" href="#whitespace-philosophy" aria-label="Link to Whitespace Philosophy">#</a></h3>
+<p>Space is generous between sections and tight inside them. Hairlines, not gaps, divide card groups, so grids read as tables rather than floating tiles.</p>
+<h3 id="responsive-strategy">Responsive Strategy<a class="heading-anchor" href="#responsive-strategy" aria-label="Link to Responsive Strategy">#</a></h3>
+<h4 id="breakpoints">Breakpoints<a class="heading-anchor" href="#breakpoints" aria-label="Link to Breakpoints">#</a></h4>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Name</th><th style="text-align:left">Width</th><th style="text-align:left">Key changes</th></tr></thead><tbody><tr><td style="text-align:left">Desktop wide</td><td style="text-align:left">1440px</td><td style="text-align:left">Full 1170px container</td></tr><tr><td style="text-align:left">Desktop</td><td style="text-align:left">1280px</td><td style="text-align:left">Side padding tightens</td></tr><tr><td style="text-align:left">Tablet landscape</td><td style="text-align:left">1024px</td><td style="text-align:left">Nav collapses to menu trigger</td></tr><tr><td style="text-align:left">Tablet</td><td style="text-align:left">768px</td><td style="text-align:left">Grids drop to one or two columns</td></tr><tr><td style="text-align:left">Mobile</td><td style="text-align:left">576px</td><td style="text-align:left">Single column, stacked CTAs</td></tr><tr><td style="text-align:left">Small mobile</td><td style="text-align:left">375px</td><td style="text-align:left">Display type scales down</td></tr></tbody></table></div>
+<h4 id="touch-targets">Touch Targets<a class="heading-anchor" href="#touch-targets" aria-label="Link to Touch Targets">#</a></h4>
+<p>Buttons are 45–47px tall, inputs 48px, carousel controls 40px, pricing tabs 52px.</p>
+<h4 id="collapsing-strategy">Collapsing Strategy<a class="heading-anchor" href="#collapsing-strategy" aria-label="Link to Collapsing Strategy">#</a></h4>
+<p>The desktop nav collapses to a menu trigger below 1024px. Tier cards, numbered cards and the sales split stack; the FAQ category strip scrolls horizontally with arrow buttons.</p>
+<h4 id="image-behavior">Image Behavior<a class="heading-anchor" href="#image-behavior" aria-label="Link to Image Behavior">#</a></h4>
+<p>Product screenshots sit inside dark media panels at fixed aspect; dither bands crop to width; logo marquees scroll continuously.</p>
+<h2 id="elevation-depth">Elevation &amp; Depth<a class="heading-anchor" href="#elevation-depth" aria-label="Link to Elevation &amp; Depth">#</a></h2>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Level</th><th style="text-align:left">Treatment</th><th style="text-align:left">Use</th></tr></thead><tbody><tr><td style="text-align:left">0</td><td style="text-align:left">Flat, 1px hairline border</td><td style="text-align:left">Cards, tiers, tiles</td></tr><tr><td style="text-align:left">1</td><td style="text-align:left"><code>rgba(0,0,0,0.15) 0 2px 10px</code></td><td style="text-align:left">Sales form card</td></tr><tr><td style="text-align:left">2</td><td style="text-align:left"><code>rgba(0,0,0,0.15) 0 2px 15px</code></td><td style="text-align:left">Spotlight card</td></tr><tr><td style="text-align:left">3</td><td style="text-align:left">Five-layer soft shadow up to 81px offset</td><td style="text-align:left">Nav dropdown menus</td></tr><tr><td style="text-align:left">Glass</td><td style="text-align:left"><code>backdrop-filter: blur(10–14px)</code> on translucent white</td><td style="text-align:left">Overlay header, hero tiles, deploy cards</td></tr></tbody></table></div>
+<h3 id="decorative-depth">Decorative Depth<a class="heading-anchor" href="#decorative-depth" aria-label="Link to Decorative Depth">#</a></h3>
+<p>Depth comes from texture, not shadow: halftone dither of the brand gradient behind screenshots, grey pixel-staircase mosaics on band edges, a faint dot grid and vertical guide lines across the hero.</p>
+<h2 id="shapes">Shapes<a class="heading-anchor" href="#shapes" aria-label="Link to Shapes">#</a></h2>
+<h3 id="border-radius-scale">Border Radius Scale<a class="heading-anchor" href="#border-radius-scale" aria-label="Link to Border Radius Scale">#</a></h3>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Token</th><th style="text-align:left">Value</th><th style="text-align:left">Use</th></tr></thead><tbody><tr><td style="text-align:left"><code>{rounded.none}</code></td><td style="text-align:left">0px</td><td style="text-align:left">Cards, tiles, banners, hero CTA</td></tr><tr><td style="text-align:left"><code>{rounded.xs}</code></td><td style="text-align:left">4px</td><td style="text-align:left">Buttons, inputs, selects</td></tr><tr><td style="text-align:left"><code>{rounded.sm}</code></td><td style="text-align:left">8px</td><td style="text-align:left">Pricing tabs (top corners), compare bar, support note</td></tr><tr><td style="text-align:left"><code>{rounded.md}</code></td><td style="text-align:left">16px</td><td style="text-align:left">Dropdown menus, sales form card bottom</td></tr><tr><td style="text-align:left"><code>{rounded.full}</code></td><td style="text-align:left">9999px</td><td style="text-align:left">Pills, carousel buttons</td></tr></tbody></table></div>
+<h3 id="photography-geometry">Photography Geometry<a class="heading-anchor" href="#photography-geometry" aria-label="Link to Photography Geometry">#</a></h3>
+<p>There is no photography. Visuals are dark UI screenshots with rounded window chrome, isometric 3D illustrations and monochrome customer logos at uniform height.</p>
+<h2 id="components">Components<a class="heading-anchor" href="#components" aria-label="Link to Components">#</a></h2>
+<h3 id="buttons">Buttons<a class="heading-anchor" href="#buttons" aria-label="Link to Buttons">#</a></h3>
+<p><strong><code>button-primary</code></strong> — &quot;Get free trial&quot; in the light header, &quot;Buy Premium&quot;, &quot;Get pricing&quot; and &quot;Get your free trial&quot; on white bands.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.primary}</code></span> fill with a matching 1px border, <span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.on-primary}</code></span> label in <code>{typography.button}</code>, <code>{rounded.xs}</code>, padding 11px 16px, 47px tall, no shadow.</li></ul>
+<p><strong><code>button-primary-inverse</code></strong> — &quot;Get free trial&quot; in the overlay header and &quot;Talk to sales&quot; on graphite bands.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.canvas}</code></span> fill with a 1px canvas border, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> label in <code>{typography.button}</code>, <code>{rounded.xs}</code>, padding 11px 16px, 47px tall.</li></ul>
+<p><strong><code>button-hero-gradient</code></strong> — &quot;Try for free&quot; under the home hero subtitle, with a right arrow.</p>
+<ul><li>Translucent gradient over <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span>, <span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.on-primary}</code></span> label in <code>{typography.button-link}</code>, square corners <code>{rounded.none}</code>, padding 24px, 72px tall, 370px wide, 1px white border at 20% and 12.5px backdrop blur.</li></ul>
+<p><strong><code>button-outline</code></strong> — &quot;Get started&quot; on the Free tier, &quot;Try for free&quot; beside &quot;Buy Premium&quot;, &quot;Buy GitLab Credits&quot;.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.canvas}</code></span> fill, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> border, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> label in <code>{typography.button}</code>, <code>{rounded.xs}</code>, padding 11px 16px, 47px tall, full tier width when alone.</li></ul>
+<p><strong><code>button-tertiary</code></strong> — &quot;View pricing&quot;, &quot;Contact sales&quot; and &quot;Explore all integrations&quot; beside filled buttons.</p>
+<ul><li>No fill or border, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> label in <code>{typography.button}</code> and chevron, padding 11px 16px 11px 0px so text aligns flush left, 45px tall.</li></ul>
+<p><strong><code>button-tertiary-on-dark</code></strong> — &quot;View recent updates&quot; and &quot;Read the case study&quot; on graphite platform bands.</p>
+<ul><li>No fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.on-primary}</code></span> label in <code>{typography.button}</code> with a trailing chevron, padding 11px 16px 11px 0px, 45px tall; otherwise identical to <code>button-tertiary</code>.</li></ul>
+<p><strong><code>button-text-link</code></strong> — &quot;Learn more about Premium&quot; under each tier and &quot;Learn more&quot; on add-on cards.</p>
+<ul><li>No fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#7759c2"></span><code>{colors.accent-link}</code></span> label in <code>{typography.body}</code>, underlined in tier cards, padding 11px 16px 11px 0px, 46px tall.</li></ul>
+<p><strong><code>button-banner</code></strong> — &quot;Learn more about GitLab Flex&quot; at the right of the dark Flex banner on the platform page.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.canvas}</code></span> fill with 1px canvas border, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> label in <code>{typography.button-link}</code>, <code>{rounded.xs}</code>, padding 12px 16px, 46px tall, opposite the banner copy.</li></ul>
+<p><strong><code>button-banner-square</code></strong> — &quot;Discover GitLab Flex&quot; in the home page Flex banner.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.canvas}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> label in <code>{typography.button-link}</code>, square corners <code>{rounded.none}</code>, padding 12px 16px, 46px tall; otherwise identical to <code>button-banner</code>.</li></ul>
+<p><strong><code>button-disabled</code></strong> — &quot;Continue&quot; in the sales form before a choice is made.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#d1d0d3"></span><code>{colors.hairline}</code></span> fill and border, <span class="tok-inline"><span class="tok-inline-dot" style="background:#74717a"></span><code>{colors.ink-muted}</code></span> label in <code>{typography.button}</code> with a chevron, <code>{rounded.xs}</code>, padding 11px 16px, 47px tall, spanning the full 480px form width.</li></ul>
+<p><strong><code>button-carousel</code></strong> — arrows beside the &quot;1 / 6&quot; counter above the customer quote.</p>
+<ul><li>Transparent fill, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#45424d"></span><code>{colors.hairline-dark}</code></span> ring, <span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.on-primary}</code></span> chevron, <code>{rounded.full}</code>, 40px square size, two in a row 8px apart.</li></ul>
+<h3 id="cards-containers">Cards &amp; Containers<a class="heading-anchor" href="#cards-containers" aria-label="Link to Cards &amp; Containers">#</a></h3>
+<p><strong><code>card-hero-tile</code></strong> — &quot;What&#39;s new in GitLab&quot; (tag &quot;19.6&quot;) and a &quot;BLOG&quot; tile, staggered on the hero grid.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#36353a"></span><code>{colors.surface-dark-tile}</code></span> translucent fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.on-primary}</code></span> title in <code>{typography.card-label}</code>, mono eyebrow above, <code>{rounded.none}</code>, padding 24px, 370px wide.</li></ul>
+<p><strong><code>card-feature</code></strong> — &quot;[ AI ORCHESTRATION ]&quot;, &quot;[ PLATFORM ]&quot; and full-width &quot;[ SECURITY ]&quot; under &quot;Ship faster.&quot;</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.canvas}</code></span> fill, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#d1d0d3"></span><code>{colors.hairline}</code></span> border, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> title in <code>{typography.heading-3}</code>, <code>{rounded.none}</code>; dark screenshot or dither panel on top, then eyebrow, description, tertiary link.</li></ul>
+<p><strong><code>card-numbered</code></strong> — &quot;01 One source of context&quot;, &quot;02&quot;, &quot;03&quot; on the dark control-plane band.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> fill, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#45424d"></span><code>{colors.hairline-dark}</code></span> border, <span class="tok-inline"><span class="tok-inline-dot" style="background:#f7f7f5"></span><code>{colors.ink-inverse-soft}</code></span> title in <code>{typography.heading-4}</code>, <code>{rounded.none}</code>, padding 24px, 243px tall; gradient-tinted mono numeral and arrow on top.</li></ul>
+<p><strong><code>card-stat</code></strong> — &quot;[ FINANCIAL SERVICES ] 1M&quot;, &quot;13x&quot;, &quot;6x&quot;, &quot;99%&quot; staggered across the industries grid.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#3a3a3f"></span><code>{colors.surface-dark-raised}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.on-primary}</code></span> numeral in <code>{typography.stat-mono}</code>, <code>{rounded.none}</code>, 370px wide; a bracketed mono header row above a hairline, caption and customer logo below.</li></ul>
+<p><strong><code>card-resource</code></strong> — three columns &quot;WHAT&#39;S NEW&quot;, &quot;BLOG&quot;, &quot;BLOG&quot; under the quote carousel on the home page.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#f7f7f5"></span><code>{colors.ink-inverse-soft}</code></span> title in <code>{typography.heading-4}</code>, <code>{rounded.none}</code>, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#45424d"></span><code>{colors.hairline-dark}</code></span> dividers, a small pink square before each mono eyebrow, <span class="tok-inline"><span class="tok-inline-dot" style="background:#a2a1a6"></span><code>{colors.ink-subtle}</code></span> summary.</li></ul>
+<p><strong><code>banner-flex</code></strong> — &quot;[ GITLAB FLEX ] Commit once, adjust anytime with flexible pricing&quot; closing the home feature grid.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.on-primary}</code></span> title in <code>{typography.heading-4}</code>, <code>{rounded.none}</code>, 194px tall; copy on the left, <code>button-banner-square</code> on the right.</li></ul>
+<p><strong><code>pricing-tab-active</code></strong> — &quot;GitLab.com&quot;, the selected segment of the deployment switch above the tiers.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.primary}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.on-primary}</code></span> label in <code>{typography.body}</code>, <code>{rounded.sm}</code> on the top corners only, padding 0px 8px, 52px tall, 230px wide, slanted right edge.</li></ul>
+<p><strong><code>pricing-tab</code></strong> — &quot;Self Managed&quot; and &quot;Dedicated&quot;, the unselected segments.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#e8e7eb"></span><code>{colors.surface-strong}</code></span> fill (the last fades to soft grey), <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> label in <code>{typography.body}</code>, <code>{rounded.sm}</code> top corners, padding 0px 8px, 52px tall; otherwise identical to <code>pricing-tab-active</code>.</li></ul>
+<p><strong><code>tier-card</code></strong> — the &quot;Free&quot; and &quot;Ultimate&quot; plan columns.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.canvas}</code></span> fill, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#d1d0d3"></span><code>{colors.hairline}</code></span> border, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> price in <code>{typography.heading-1}</code>, <code>{rounded.none}</code>, padding 32px 24px; name, description, price, button, credits note, then a checklist with purple ticks.</li></ul>
+<p><strong><code>tier-card-featured</code></strong> — &quot;Premium&quot; with the &quot;Most popular&quot; pill.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.canvas}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> price in <code>{typography.heading-1}</code>, <code>{rounded.none}</code>, padding 32px 24px; a 1px border graded from <span class="tok-inline"><span class="tok-inline-dot" style="background:#fc6d26"></span><code>{colors.brand-orange}</code></span> to hot pink, with paired &quot;Buy Premium&quot; and outline buttons.</li></ul>
+<p><strong><code>credits-note-promo</code></strong> — &quot;$8 included GitLab Credits per user/month…&quot; inside Premium and Ultimate.</p>
+<ul><li>Gradient fill fading from near-white to <span class="tok-inline"><span class="tok-inline-dot" style="background:#fcdfd2"></span><code>{colors.promo-peach}</code></span>, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> text in <code>{typography.body-sm}</code>, <code>{rounded.none}</code>, padding 8px 16px, full tier width.</li></ul>
+<p><strong><code>credits-note</code></strong> — &quot;AI features can be accessed via the purchase of GitLab Credits add-on.&quot; in the Free tier.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#f2f1f5"></span><code>{colors.surface-soft}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> text in <code>{typography.body-sm}</code>, <code>{rounded.none}</code>, padding 8px 16px; the neutral twin of <code>credits-note-promo</code>.</li></ul>
+<p><strong><code>badge-pill</code></strong> — &quot;Most popular&quot;, &quot;Available for Premium&quot;, &quot;Available on all plans&quot;.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#f2f1f5"></span><code>{colors.surface-soft}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> text in <code>{typography.label-bold}</code> (availability pills drop to 400), <code>{rounded.full}</code>, padding 2px 8px, 26px tall, wrapping in rows 8px apart.</li></ul>
+<p><strong><code>badge-promo</code></strong> — &quot;New&quot; on credit unlock cards and &quot;Coming soon&quot; on Advanced Capacity.</p>
+<ul><li>Peach gradient ending in <span class="tok-inline"><span class="tok-inline-dot" style="background:#fcdfd2"></span><code>{colors.promo-peach}</code></span>, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> text in <code>{typography.label-bold}</code>, <code>{rounded.full}</code>, padding 2px 8px, 26px tall.</li></ul>
+<p><strong><code>compare-accordion</code></strong> — the &quot;Compare all features&quot; bar with a plus icon below the tiers.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#f2f1f5"></span><code>{colors.surface-soft}</code></span> fill inside a 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#e8e7eb"></span><code>{colors.surface-strong}</code></span> frame, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> label in <code>{typography.heading-3}</code>, <code>{rounded.sm}</code>, padding 24px 32px, 86px tall, full container width.</li></ul>
+<p><strong><code>flex-tier-card</code></strong> — the &quot;GitLab Flex&quot; row on pricing: copy left, three checks and &quot;Get pricing&quot; right.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.canvas}</code></span> fill, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#d1d0d3"></span><code>{colors.hairline}</code></span> border, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> title in <code>{typography.heading-3}</code>, <code>{rounded.none}</code>, padding 32px 0px, a vertical hairline splitting the two halves.</li></ul>
+<p><strong><code>credits-unlock-panel</code></strong> — the &quot;What credits unlock&quot; right half of the GitLab Credits panel, stacking &quot;GitLab Orbit&quot; and &quot;Secrets Manager&quot; cards.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#f2f1f5"></span><code>{colors.surface-soft}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> text in <code>{typography.body}</code>, <code>{rounded.none}</code>, padding 32px; inner white cards carry hairline borders and pills.</li></ul>
+<p><strong><code>capability-card</code></strong> — &quot;Key Platform Capabilities&quot; on the platform page, overlapping the dither band.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.canvas}</code></span> fill, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#d1d0d3"></span><code>{colors.hairline}</code></span> border, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> title in <code>{typography.heading-3}</code>, <code>{rounded.none}</code>, padding 48px; two columns of rows, &quot;Show all&quot; in purple top right.</li></ul>
+<p><strong><code>capability-row</code></strong> — &quot;Planning&quot;, &quot;Source Code Management&quot;, &quot;Application Security&quot; rows with a chevron.</p>
+<ul><li>No fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> label in <code>{typography.card-label}</code>, <code>{rounded.none}</code>, padding 16px 6px, 60px tall, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#d1d0d3"></span><code>{colors.hairline}</code></span> divider below; groups end with a peach replacement note.</li></ul>
+<p><strong><code>deploy-card</code></strong> — &quot;Self-managed&quot;, &quot;GitLab.com&quot;, &quot;GitLab Dedicated&quot; on the &quot;Run it your way&quot; band.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#3a3a3f"></span><code>{colors.surface-dark-raised}</code></span> translucent fill with 14px backdrop blur, <span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.on-primary}</code></span> title in <code>{typography.heading-4}</code>, <code>{rounded.none}</code>, padding 24px, orange line icon above, stacked 8px apart.</li></ul>
+<p><strong><code>integration-tile</code></strong> — logo tiles for AWS, Google Cloud, Cursor, PagerDuty, Slack and Jira.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.canvas}</code></span> fill, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#d1d0d3"></span><code>{colors.hairline}</code></span> border, <code>{rounded.none}</code>, padding 32px 24px, 118px tall, logo centred in full color, two-up grid with 8px gaps.</li></ul>
+<p><strong><code>spotlight-card</code></strong> — &quot;Are you just managing tools…&quot; on a dotted grey band.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.canvas}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> title in <code>{typography.heading-4}</code>, <code>{rounded.none}</code>, padding 48px, level 2 shadow; copy and &quot;Get your DevOps maturity score&quot; left, illustration right.</li></ul>
+<p><strong><code>faq-row</code></strong> — pricing FAQ questions such as &quot;What is a user?&quot; on the grey band.</p>
+<ul><li>No fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> question in <code>{typography.accordion-question}</code>, <code>{rounded.none}</code>, padding 16px 0px, 70px tall, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#d1d0d3"></span><code>{colors.hairline}</code></span> divider and a plus icon on the right.</li></ul>
+<p><strong><code>faq-row-dark</code></strong> — platform FAQ &quot;What is GitLab?&quot; and siblings on graphite.</p>
+<ul><li>No fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#f7f7f5"></span><code>{colors.ink-inverse-soft}</code></span> question in <code>{typography.card-label}</code>, <code>{rounded.none}</code>, padding 24px 0px, 74px tall, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#45424d"></span><code>{colors.hairline-dark}</code></span> divider, plus icon right.</li></ul>
+<h3 id="inputs-forms">Inputs &amp; Forms<a class="heading-anchor" href="#inputs-forms" aria-label="Link to Inputs &amp; Forms">#</a></h3>
+<p><strong><code>form-card</code></strong> — &quot;Step 1/2, How can we help you?&quot; floating on the sales page dither half.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.canvas}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> heading in <code>{typography.heading-4}</code>, <code>{rounded.md}</code> on bottom corners, padding 32px, level 1 shadow; an ink progress track caps the top edge.</li></ul>
+<p><strong><code>input-text</code></strong> — &quot;Work email address&quot;, the second field of the sales form.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface-white}</code></span> fill, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> border, <span class="tok-inline"><span class="tok-inline-dot" style="background:#666666"></span><code>{colors.ink-placeholder}</code></span> text in <code>{typography.input}</code>, <code>{rounded.xs}</code>, padding 14px, 48px tall, 480px wide, label above.</li></ul>
+<p><strong><code>select</code></strong> — &quot;What would you like to discuss?&quot; showing &quot;Select an option&quot;.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.surface-white}</code></span> fill, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> border, <span class="tok-inline"><span class="tok-inline-dot" style="background:#666666"></span><code>{colors.ink-placeholder}</code></span> text in <code>{typography.input}</code>, <code>{rounded.xs}</code>, padding 14px, 48px tall, chevron right; matches <code>input-text</code>.</li></ul>
+<p><strong><code>form-label</code></strong> — &quot;What would you like to discuss?&quot; and &quot;Work email address&quot; above each field.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> text in <code>{typography.form-label}</code>, sitting 8px above its field with 24px between field groups.</li></ul>
+<p><strong><code>form-support-note</code></strong> — &quot;Need billing or technical help? Contact support.&quot; above the first field.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#f2f1f5"></span><code>{colors.surface-soft}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#74717a"></span><code>{colors.ink-muted}</code></span> text in <code>{typography.body}</code> with a <span class="tok-inline"><span class="tok-inline-dot" style="background:#7759c2"></span><code>{colors.accent-link}</code></span> link, <code>{rounded.sm}</code>, padding 8px 12px, 40px tall.</li></ul>
+<p><strong><code>sales-accordion-row</code></strong> — &quot;Compare plans and get a custom quote&quot;, &quot;FAQs&quot; and two more left of the form.</p>
+<ul><li>No fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> label in <code>{typography.card-label}</code>, <code>{rounded.none}</code>, 66px tall, 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#e8e7eb"></span><code>{colors.surface-strong}</code></span> dividers, an orange line icon before and a plus after.</li></ul>
+<h3 id="navigation">Navigation<a class="heading-anchor" href="#navigation" aria-label="Link to Navigation">#</a></h3>
+<p><strong><code>announcement-bar</code></strong> — &quot;GitLab Orbit is generally available…&quot; with &quot;Read the announcement →&quot; across the top.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#35333b"></span><code>{colors.surface-announcement}</code></span> base under a graphite-to-gradient image, <span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.on-primary}</code></span> text in <code>{typography.body-strong}</code>, 52px tall, link underlined.</li></ul>
+<p><strong><code>nav-header</code></strong> — the light header on pricing, sales and platform: logo, &quot;Platform&quot;, &quot;Solutions&quot;, &quot;Pricing&quot;, &quot;Resources&quot;.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.canvas}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> links in <code>{typography.body}</code>, padding 0px 24px, 68px tall; search icon, &quot;Request a demo&quot;, &quot;Get free trial&quot;, &quot;Sign in&quot;, globe at right.</li></ul>
+<p><strong><code>nav-header-overlay</code></strong> — the same header over the home hero.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> tinted at 10% with 10px backdrop blur, <span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.on-primary}</code></span> links in <code>{typography.body}</code>, padding 0px 24px, 69px tall; &quot;Get free trial&quot; switches to <code>button-primary-inverse</code>.</li></ul>
+<p><strong><code>button-nav-secondary</code></strong> — &quot;Request a demo&quot; in the header.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.canvas}</code></span> fill matching the bar, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> label in <code>{typography.button}</code>, <code>{rounded.xs}</code>, padding 11px 16px, 45px tall; reads as bold text, turning canvas-colored on the overlay header.</li></ul>
+<p><strong><code>button-nav-ghost</code></strong> — &quot;Sign in&quot; at the far right of the header.</p>
+<ul><li>No fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#74717a"></span><code>{colors.ink-muted}</code></span> label in <code>{typography.body}</code>, <code>{rounded.xs}</code>, padding 8px, 40px tall; becomes canvas-colored on the overlay header.</li></ul>
+<p><strong><code>tab-faq-category</code></strong> — &quot;License and Subscription&quot;, &quot;Payments and Pricing&quot; and more above the pricing FAQ.</p>
+<ul><li>No fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> label in <code>{typography.body}</code>, padding 0px 24px, 68px tall; the active tab gets a 3px <span class="tok-inline"><span class="tok-inline-dot" style="background:#7225ba"></span><code>{colors.tab-violet}</code></span> underline, the strip floats with a soft shadow.</li></ul>
+<p><strong><code>footer</code></strong> — link columns &quot;Pricing&quot;, &quot;Platform&quot;, &quot;Solutions&quot;, &quot;Resources&quot;, &quot;Company&quot; beside the wordmark.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.on-primary}</code></span> links in <code>{typography.body}</code>, headings in <code>{typography.card-label}</code>, padding 40px 16px; social icons, a hairline rule and trademark line close it.</li></ul>
+<h3 id="signature-components">Signature Components<a class="heading-anchor" href="#signature-components" aria-label="Link to Signature Components">#</a></h3>
+<p><strong><code>hero-grid</code></strong> — the home hero &quot;Speed you can trust, all the way to production&quot;.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> fill, <span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.on-primary}</code></span> headline in <code>{typography.display}</code>, 976px tall; faint dot dither, vertical guide lines, staggered <code>card-hero-tile</code> pair and a vertical &quot;BUILD WITH GITLAB&quot; mono stamp.</li></ul>
+<p><strong><code>logo-marquee</code></strong> — the scrolling customer strip: Barclays, Thales, Ericsson, NVIDIA and others.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> fill on home, padding 32px 48px, monochrome logos fading at both edges; on pricing it reappears in ink on canvas under &quot;Trusted by&quot;.</li></ul>
+<p><strong><code>gradient-dither-band</code></strong> — the closing &quot;Start building faster today&quot; and &quot;Own what&#39;s next&quot; blocks.</p>
+<ul><li><span class="tok-inline"><span class="tok-inline-dot" style="background:#fcfbfc"></span><code>{colors.canvas}</code></span> fill with a soft pink-to-orange glow or pixel dither of the brand gradient, <span class="tok-inline"><span class="tok-inline-dot" style="background:#18171d"></span><code>{colors.ink}</code></span> headline in <code>{typography.display}</code>, <code>button-primary</code> and <code>button-tertiary</code> centred below.</li></ul>
+<h2 id="do-s-and-don-ts">Do&#39;s and Don&#39;ts<a class="heading-anchor" href="#do-s-and-don-ts" aria-label="Link to Do&#39;s and Don&#39;ts">#</a></h2>
+<h3 id="do">Do<a class="heading-anchor" href="#do" aria-label="Link to Do">#</a></h3>
+<ul><li>Keep every call to action ink or paper: <code>button-primary</code> on light bands, <code>button-primary-inverse</code> on graphite.</li><li>Pair a filled button with <code>button-tertiary</code>, a bare label and chevron, never with a second filled button.</li><li>Draw card groups with 1px <span class="tok-inline"><span class="tok-inline-dot" style="background:#d1d0d3"></span><code>{colors.hairline}</code></span> on light and <span class="tok-inline"><span class="tok-inline-dot" style="background:#45424d"></span><code>{colors.hairline-dark}</code></span> on dark, at <code>{rounded.none}</code>.</li><li>Reserve <code>{rounded.xs}</code> for buttons and fields and <code>{rounded.full}</code> for <code>badge-pill</code> and <code>badge-promo</code>.</li><li>Render the brand gradient as dither, gradient text or a translucent fill, as on <code>button-hero-gradient</code>.</li><li>Set eyebrows in <code>{typography.eyebrow-mono}</code>, uppercase and bracketed.</li><li>Use <span class="tok-inline"><span class="tok-inline-dot" style="background:#7759c2"></span><code>{colors.accent-link}</code></span> only for text links and &quot;Show all&quot; toggles.</li><li>Alternate graphite and paper bands so each section change reads as a hard edge.</li></ul>
+<h3 id="don-t">Don&#39;t<a class="heading-anchor" href="#don-t" aria-label="Link to Don&#39;t">#</a></h3>
+<ul><li>Don&#39;t fill a button or band with <span class="tok-inline"><span class="tok-inline-dot" style="background:#fc6d26"></span><code>{colors.brand-orange}</code></span>, <span class="tok-inline"><span class="tok-inline-dot" style="background:#e53c97"></span><code>{colors.brand-pink}</code></span> or <span class="tok-inline"><span class="tok-inline-dot" style="background:#7759c2"></span><code>{colors.accent-link}</code></span>.</li><li>Don&#39;t round cards; <code>tier-card</code>, <code>card-feature</code> and <code>spotlight-card</code> are all square.</li><li>Don&#39;t add drop shadows to ordinary cards; shadows belong to <code>form-card</code>, <code>spotlight-card</code> and menus.</li><li>Don&#39;t set headlines below weight 580 or with positive tracking.</li><li>Don&#39;t use GitLab Mono for body paragraphs or button labels.</li><li>Don&#39;t place <span class="tok-inline"><span class="tok-inline-dot" style="background:#a2a1a6"></span><code>{colors.ink-subtle}</code></span> text on canvas; it is the secondary text color for graphite only.</li><li>Don&#39;t introduce a colored featured tier fill; <code>tier-card-featured</code> differs only by its gradient border.</li></ul></article>
+          </div>
+          <div class="doc-pane" data-doc-pane="raw" hidden>
+            <pre class="doc-raw" data-doc-raw data-raw-url="/design/gitlab/DESIGN.md">Loading DESIGN.md…</pre>
+          </div>
+          <div class="doc-pane" data-doc-pane="prompt" hidden>
+            <div class="prompt-pane">
+              <p class="prompt-pane-lead">Paste this into your coding agent after dropping the file into your project.</p>
+              <pre data-prompt-text>Read DESIGN.md at the project root before writing any UI.
+
+Design system: GitLab (Developer Tools &amp; IDEs, light theme).
+Treat the file as the source of truth for:
+- colors and their roles
+- typography: families, sizes, weights, line heights and tracking
+- spacing, radii and elevation
+- component states, motion and voice
+
+Do not invent tokens, fonts or spacing values outside the file. If a rule is ambiguous, choose the most restrained interpretation and note the decision.
+
+Now build the screen I describe below.</pre>
+              <button class="button button-primary button-sm" type="button" data-copy-target="[data-prompt-text]"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy prompt</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="prevnext" aria-label="Browse systems">
+      <a class="prevnext-link prevnext-prev" href="/design/github-actions/"><span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg> Previous</span><b>GitHub Actions</b><em>Developer Tools &amp; IDEs</em></a>
+      <a class="prevnext-link prevnext-next" href="/design/go/"><span>Next <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span><b>Go</b><em>Developer Tools &amp; IDEs</em></a>
+    </nav>
+
+    
+    <section class="related">
+      <div class="section-heading related-head">
+        <div class="section-heading-top">
+          <p class="eyebrow">More in Developer Tools &amp; IDEs</p>
+          <a class="text-link" href="/category/developer-tools-and-ides/">All 41 systems <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+        <h2>Keep <em>looking.</em></h2>
+      </div>
+      <div class="card-grid card-grid-related">
+        
+  <a class="system-card" href="/design/angular/" data-category="developer-tools-and-ides" data-mode="light" data-search="angular web framework. signal red, structured docs, shield mark, dense api references. developer tools &amp; ides angular inter inter inter inter inter inter inter inter inter inter inter inter primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#1f2937;--s-primary:#dd0031;--s-on-primary:#ffffff;--s-surface:#f9fafb;--s-line:#e5e7eb;--s-muted:#050606;--s-aa:#dd0031;--s-accent:#b50028;--s-radius:4px;--s-font-display:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-word">
+        <span class="cv-number">044</span>
+        <span class="cv-corner" style="background:#dd0031"></span>
+        <span class="cv-wordmark" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Angular</span>
+        <span class="cv-wordmark-line"></span>
+        <span class="cv-foot"><span>Developer Tools &amp; IDEs</span><span>Light</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Angular</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Web framework. Signal red, structured docs, shield mark, dense API references.</p>
+      <div class="card-meta">
+        <span>Developer Tools &amp; IDEs</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/astro/" data-category="developer-tools-and-ides" data-mode="dark" data-search="astro content framework. dark space canvas, orange comet accent, docs-first, island diagrams. developer tools &amp; ides astro inter inter inter inter inter inter inter inter inter inter inter inter primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#0f0e17;--s-ink:#f5f5f5;--s-primary:#ff5d01;--s-on-primary:#262626;--s-surface:#171625;--s-line:#2a2738;--s-muted:#fafafb;--s-aa:#ff5d01;--s-accent:#ff7a2f;--s-radius:8px;--s-font-display:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-glyph">
+        <span class="cv-number">045</span>
+        <span class="cv-mode">Dark</span>
+        <span class="cv-aa" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span>
+        <span class="cv-glyph-foot"><span>Inter</span><span>56px</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Astro</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Content framework. Dark space canvas, orange comet accent, docs-first, island diagrams.</p>
+      <div class="card-meta">
+        <span>Developer Tools &amp; IDEs</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/bitbucket/" data-category="developer-tools-and-ides" data-mode="light" data-search="bitbucket git code hosting. one saturated atlassian blue, charlie display headlines, pill ctas, angled color bands developer tools &amp; ides bitbucket charlie display charlie display charlie display charlie display charlie display charlie display charlie display charlie display charlie display charlie display charlie display charlie text charlie text charlie text charlie text charlie text charlie text charlie text charlie text charlie text charlie text charlie text primary primary on primary on-primary primary deep primary-deep icon blue icon-blue canvas canvas surface wash surface-wash surface soft surface-soft surface lime surface-lime surface chip surface-chip surface field surface-field surface field soft surface-field-soft ink ink ink body ink-body ink muted ink-muted ink slate ink-slate ink midnight ink-midnight ink field ink-field hairline hairline hairline soft hairline-soft hairline field hairline-field success success">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#101214;--s-primary:#1868db;--s-on-primary:#ffffff;--s-surface:#f5f6f6;--s-line:#b7b9be;--s-muted:#040404;--s-aa:#1868db;--s-accent:#0052cc;--s-radius:8px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-ui">
+        <span class="cv-number">046</span>
+        <span class="cv-mode">Light</span>
+        <div class="cv-window">
+          <div class="cv-bar"><i></i><i></i><i></i><span></span></div>
+          <div class="cv-nav"><b>Bitbucket</b><span></span><span></span><em></em></div>
+          <div class="cv-hero">
+            <div class="cv-lines"><i class="l1"></i><i class="l2"></i><i class="l3"></i><span class="cv-btn"></span></div>
+            <div class="cv-tile"><span class="cv-tile-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Bitbucket</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Git code hosting. One saturated Atlassian blue, Charlie Display headlines, pill CTAs, angled color bands</p>
+      <div class="card-meta">
+        <span>Developer Tools &amp; IDEs</span>
+        <span class="meta-dot"></span>
+        <span>21 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/bun/" data-category="developer-tools-and-ides" data-mode="light" data-search="bun fast js runtime. warm dough canvas, pink bun mark, mono benchmarks, docs-first layout. developer tools &amp; ides bun inter inter inter inter inter inter inter inter inter inter inter inter primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#fbf0df;--s-ink:#14151a;--s-primary:#f472b6;--s-on-primary:#333333;--s-surface:#f6e7d0;--s-line:#e5d5bd;--s-muted:#050504;--s-aa:#c35b92;--s-accent:#b45309;--s-radius:8px;--s-font-display:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-pal">
+        <span class="cv-number">047</span>
+        <span class="cv-mode">Light</span>
+        <div class="cv-strips">
+          <span style="background:#f472b6"></span><span style="background:#c85d95"></span><span style="background:#fad9d8"></span><span style="background:#ffffff"></span><span style="background:#14151a"></span>
+        </div>
+        <div class="cv-pal-meta">
+          <span class="cv-pal-name" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Bun</span>
+          <span class="cv-pal-hex">#f472b6</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Bun</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Fast JS runtime. Warm dough canvas, pink bun mark, mono benchmarks, docs-first layout.</p>
+      <div class="card-meta">
+        <span>Developer Tools &amp; IDEs</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/chrome/" data-category="developer-tools-and-ides" data-mode="light" data-search="google chrome web browser. four-color mark, white chrome, tab-first ui, blue links. developer tools &amp; ides chrome roboto roboto roboto roboto roboto roboto roboto roboto roboto roboto roboto roboto primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#202124;--s-primary:#1a73e8;--s-on-primary:#ffffff;--s-surface:#f8f9fa;--s-line:#dadce0;--s-muted:#050505;--s-aa:#1a73e8;--s-accent:#b45309;--s-radius:8px;--s-font-display:&quot;Roboto&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Roboto&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-word">
+        <span class="cv-number">057</span>
+        <span class="cv-corner" style="background:#1a73e8"></span>
+        <span class="cv-wordmark" style="font-family:&quot;Roboto&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Google Chrome</span>
+        <span class="cv-wordmark-line"></span>
+        <span class="cv-foot"><span>Developer Tools &amp; IDEs</span><span>Light</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Google Chrome</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Web browser. Four-color mark, white chrome, tab-first UI, blue links.</p>
+      <div class="card-meta">
+        <span>Developer Tools &amp; IDEs</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/cursor/" data-category="developer-tools-and-ides" data-mode="light" data-search="cursor ai-first code editor. sleek dark interface, gradient accents developer tools &amp; ides cursor cursorgothic cursorgothic cursorgothic cursorgothic cursorgothic cursorgothic cursorgothic cursorgothic cursorgothic cursorgothic cursorgothic jetbrains mono cursorgothic cursorgothic primary primary primary active primary-active ink ink body body body strong body-strong muted muted muted soft muted-soft hairline hairline hairline soft hairline-soft hairline strong hairline-strong canvas canvas canvas soft canvas-soft surface card surface-card surface strong surface-strong on primary on-primary timeline thinking timeline-thinking timeline grep timeline-grep timeline read timeline-read timeline edit timeline-edit timeline done timeline-done semantic error semantic-error semantic success semantic-success">
+    <div class="card-visual" style="--s-canvas:#f7f7f4;--s-ink:#26251e;--s-primary:#f54e00;--s-on-primary:#191919;--s-surface:#ffffff;--s-line:#e6e5e0;--s-muted:#060606;--s-aa:#e94a00;--s-accent:#d04200;--s-radius:8px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-glyph">
+        <span class="cv-number">048</span>
+        <span class="cv-mode">Light</span>
+        <span class="cv-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span>
+        <span class="cv-glyph-foot"><span>CursorGothic</span><span>72px</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Cursor</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">AI-first code editor. Sleek dark interface, gradient accents</p>
+      <div class="card-meta">
+        <span>Developer Tools &amp; IDEs</span>
+        <span class="meta-dot"></span>
+        <span>22 colors</span>
+      </div>
+    </div>
+  </a>
+      </div>
+    </section>
+  </div></main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-lead">
+        <div class="footer-brand">
+          <span class="brand-mark brand-mark-lg"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+          <p class="footer-wordmark">design-md<span>.</span>online<br><em>index</em></p>
+          <p class="footer-blurb">A field guide to design systems, written for humans and their agents.</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <p class="footer-heading">Library</p>
+            <a href="/#collection">All systems</a>
+            <a href="/#categories">Categories</a>
+            <a href="/#how">How it works</a>
+            <a href="/about/">About the index</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">Categories</p>
+            <a href="/category/ai-and-llm-platforms/">AI &amp; LLM Platforms</a><a href="/category/developer-tools-and-ides/">Developer Tools &amp; IDEs</a><a href="/category/backend-database-and-devops/">Backend, Database &amp; DevOps</a><a href="/category/productivity-and-saas/">Productivity &amp; SaaS</a><a href="/category/design-and-creative-tools/">Design &amp; Creative Tools</a><a href="/category/fintech-and-crypto/">Fintech &amp; Crypto</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">For agents</p>
+            <a href="/llms.txt">llms.txt</a>
+            <a href="/data/systems.json">systems.json</a>
+            <a href="/sitemap.xml">sitemap.xml</a>
+            <a href="/design/stripe/DESIGN.md" download>Example DESIGN.md</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>An independent, open-source index of the awesome-design-md collection.</p>
+        <p>Brand names and design languages belong to their owners. Built for study, not imitation.</p>
+      </div>
+    </div>
+  </footer><div class="toast" role="status" aria-live="polite" data-toast></div><script src="/assets/app.js" defer></script></body></html>

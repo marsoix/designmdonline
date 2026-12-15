@@ -1,0 +1,947 @@
+<!doctype html>
+<html lang="en" data-theme="light" class="is-detail">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spotify Design System &amp; DESIGN.md — design-md.online</title>
+  <meta name="description" content="Music streaming. Vibrant green on dark, bold type, album-art-driven. 17 colors, the type ramp and components. Copy or download the DESIGN.md.">
+  <link rel="canonical" href="https://design-md.online/design/spotify/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#f4efe4">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="design-md.online">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Spotify Design System &amp; DESIGN.md — design-md.online">
+  <meta property="og:description" content="Music streaming. Vibrant green on dark, bold type, album-art-driven. 17 colors, the type ramp and components. Copy or download the DESIGN.md.">
+  <meta property="og:url" content="https://design-md.online/design/spotify/">
+  <meta property="og:image" content="https://design-md.online/assets/og.png">
+  <meta property="og:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Spotify Design System &amp; DESIGN.md — design-md.online">
+  <meta name="twitter:description" content="Music streaming. Vibrant green on dark, bold type, album-art-driven. 17 colors, the type ramp and components. Copy or download the DESIGN.md.">
+  <meta name="twitter:image" content="https://design-md.online/assets/og.png">
+  <meta name="twitter:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://design-md.online/design/spotify/#design-md","name":"Spotify DESIGN.md","description":"Music streaming. Vibrant green on dark, bold type, album-art-driven","url":"https://design-md.online/design/spotify/","codeSampleType":"text/markdown","programmingLanguage":"Markdown","about":{"@type":"Thing","name":"Media & Consumer Tech"},"isPartOf":{"@id":"https://design-md.online/#website"},"publisher":{"@type":"Organization","name":"design-md.online","url":"https://design-md.online/"},"encoding":{"@type":"MediaObject","contentUrl":"https://design-md.online/design/spotify/DESIGN.md","encodingFormat":"text/markdown"},"keywords":"Spotify, design system, DESIGN.md, Media & Consumer Tech, SpotifyMixUITitle, SpotifyMixUI"},{"@type":"BreadcrumbList","@id":"https://design-md.online/design/spotify/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Index","item":"https://design-md.online/"},{"@type":"ListItem","position":2,"name":"Media & Consumer Tech","item":"https://design-md.online/category/media-and-consumer-tech/"},{"@type":"ListItem","position":3,"name":"Spotify","item":"https://design-md.online/design/spotify/"}]}]}</script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("adm-theme");
+        var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.dataset.theme = theme;
+      } catch (error) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+        <span class="brand-type">design-md<span class="brand-dot">.</span>online</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/#collection">Library</a><a href="/#how">How it works</a><a href="/about/">About</a>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-sun"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg></span>
+          <span class="theme-moon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg></span>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="menu-open"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+          <span class="menu-close"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </header><main id="main">
+  <div class="detail container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Index</a><span>/</span>
+      <a href="/category/media-and-consumer-tech/">Media &amp; Consumer Tech</a><span>/</span>
+      <span aria-current="page">Spotify</span>
+    </nav>
+
+    <header class="detail-head">
+      <div class="detail-kicker">
+        <a class="kicker-category" href="/category/media-and-consumer-tech/">Media &amp; Consumer Tech</a>
+        <span class="kicker-dot"></span>
+        <span>Dark theme</span>
+        <span class="kicker-dot"></span>
+        <span>No. 265 / 334</span>
+      </div>
+      <div class="detail-head-grid">
+        <div class="detail-title">
+          <h1>Spotify</h1>
+          <p class="detail-tagline">Music streaming. Vibrant green on dark, bold type, album-art-driven</p>
+          <div class="detail-badges">
+            <span class="badge"><i class="badge-swatch" style="background:#121212;border-color:#b3b3b3"></i>#121212</span>
+            <span class="badge"><i class="badge-swatch" style="background:#1ed760;border-color:transparent"></i>#1ed760</span>
+            <span class="badge">17 colors</span>
+            <span class="badge">14 type styles</span>
+            <span class="badge">24px radius</span>
+          </div>
+        </div>
+        <aside class="use-card">
+          <p class="aside-label">Use this system</p>
+          <div class="action-list">
+            <button class="action-btn action-btn-primary" type="button" data-copy-url="/design/spotify/DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy DESIGN.md</button>
+            <a class="action-btn" href="/design/spotify/DESIGN.md" download="spotify-DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></svg> Download file</a>
+            <a class="action-btn" href="#document"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Zm0 0v5h5"/></svg> Read the document</a>
+          </div>
+          <p class="action-note">Drop it in your project root, then tell your agent to read it before writing UI.</p>
+        </aside>
+      </div>
+    </header>
+
+    <nav class="identity-nav" aria-label="Jump to tokens">
+      <a href="#palette"><span>Palette</span><b>17 colors</b></a>
+      <a href="#typography"><span>Typography</span><b>14 styles</b></a>
+      <a href="#shape"><span>Shape &amp; space</span><b>24px radius</b></a>
+      <a href="#document"><span>DESIGN.md</span><b>Copy · Download</b></a>
+    </nav>
+
+    <section class="specimen-section" aria-label="Live specimen">
+      
+  <div class="specimen-stage">
+    <div class="specimen-browser">
+      <div class="demo-chrome">
+        <span class="demo-traffic"><i></i><i></i><i></i></span>
+        <span class="demo-url"><span class="demo-lock"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Zm0 0v5h5"/></svg></span>spotify<b>/design</b></span>
+        <span class="demo-live"><i></i>Dark theme</span>
+      </div>
+      <div class="specimen-body">
+        
+  <div class="mini mini-large" style="--s-canvas:#121212;--s-ink:#ffffff;--s-primary:#1ed760;--s-on-primary:#404040;--s-surface:#181818;--s-line:#b3b3b3;--s-muted:#fbfbfb;--s-aa:#1ed760;--s-accent:#ffa42b;--s-radius:20px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+    <div class="mini-nav">
+      <span class="mini-brand"><span class="mini-logo">S</span><span class="mini-wordmark">Spotify</span></span>
+      <span class="mini-links"><span>Product</span><span>Company</span><span>Pricing</span></span>
+      <span class="mini-pill">Get started</span>
+    </div>
+    <div class="mini-hero">
+      <div class="mini-copy">
+        <span class="mini-eyebrow">Media &amp; Consumer Tech</span>
+        <div class="mini-title" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:26px;font-weight:700;line-height:normal;letter-spacing:normal">Stories worth your attention.</div>
+        <p class="mini-text">Music streaming. Vibrant green on dark, bold type, album-art-driven</p>
+        <div class="mini-actions">
+          <span class="mini-btn mini-btn-solid">Start building</span>
+          <span class="mini-btn mini-btn-ghost">Documentation</span>
+        </div>
+      </div>
+      <div class="mini-specimen">
+        <div class="mini-specimen-top"><span>Type specimen</span><span>Section Title</span></div>
+        <div class="mini-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</div>
+        <div class="mini-specimen-meta"><span>SpotifyMixUITitle</span><span>24px (1.50rem)</span></div>
+        <div class="mini-swatch-row"><i style="background:#1ed760" title="Spotify Green #1ed760"></i><i style="background:#121212" title="Near Black #121212"></i><i style="background:#181818" title="Dark Surface #181818"></i><i style="background:#1f1f1f" title="Mid Dark #1f1f1f"></i><i style="background:#ffffff" title="White #ffffff"></i></div>
+      </div>
+    </div>
+    <div class="mini-foot">
+      <span class="mini-foot-item"><i style="background:#1ed760"></i>#1ed760</span>
+      <span class="mini-foot-item">17 color tokens</span>
+      <span class="mini-foot-item">14 type styles</span>
+      <span class="mini-foot-item">24px radius</span>
+    </div>
+  </div>
+      </div>
+    </div>
+    <aside class="specimen-aside" style="--s-canvas:#121212;--s-ink:#ffffff;--s-primary:#1ed760;--s-on-primary:#404040;--s-surface:#181818;--s-line:#b3b3b3;--s-muted:#fbfbfb;--s-aa:#1ed760;--s-accent:#ffa42b;--s-radius:20px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      <div class="aside-block">
+        <span class="aside-label">Core palette</span>
+        <div class="aside-palette">
+          
+            <span class="aside-swatch">
+              <i style="background:#1ed760"></i>
+              <span><b>Spotify Green</b><code>#1ed760</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#121212"></i>
+              <span><b>Near Black</b><code>#121212</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#181818"></i>
+              <span><b>Dark Surface</b><code>#181818</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#1f1f1f"></i>
+              <span><b>Mid Dark</b><code>#1f1f1f</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#ffffff"></i>
+              <span><b>White</b><code>#ffffff</code></span>
+            </span>
+        </div>
+      </div>
+      <div class="aside-block">
+        <span class="aside-label">Display face</span>
+        <p class="aside-face" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">SpotifyMixUITitle</p>
+        <p class="aside-note">24px (1.50rem) · 700 weight</p>
+      </div>
+      <div class="aside-block">
+        <span class="aside-label">Shape</span>
+        <div class="aside-shape-row">
+          <span class="aside-shape" style="border-radius:24px"></span>
+          <span class="aside-note">24px base radius</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+    </section>
+
+    <section class="token-section" id="palette">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">01</span>
+      <p class="eyebrow">Color</p>
+    </div>
+    <h2>Palette <em>&amp; roles.</em></h2>
+    <p class="section-lead">17 tokens extracted from the file. Ratios shown against the dark canvas.</p>
+  </div>
+      
+  <div class="swatch-grid">
+    
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#1ed760;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">9.8:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Spotify Green</span>
+            <code>#1ed760</code>
+            <span class="swatch-role">Brand</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#121212;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Near Black</span>
+            <code>#121212</code>
+            <span class="swatch-role">Token</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#181818;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Dark Surface</span>
+            <code>#181818</code>
+            <span class="swatch-role">Surface</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#1f1f1f;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Mid Dark</span>
+            <code>#1f1f1f</code>
+            <span class="swatch-role">Token</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffffff;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">18.7:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">White</span>
+            <code>#ffffff</code>
+            <span class="swatch-role">Token</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#b3b3b3;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">8.9:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Silver</span>
+            <code>#b3b3b3</code>
+            <span class="swatch-role">Token</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#cbcbcb;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">11.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Near White</span>
+            <code>#cbcbcb</code>
+            <span class="swatch-role">Token</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#fdfdfd;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">18.4:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Light</span>
+            <code>#fdfdfd</code>
+            <span class="swatch-role">Token</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#f3727f;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">6.7:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Negative Red</span>
+            <code>#f3727f</code>
+            <span class="swatch-role">Semantic</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffa42b;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">9.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Warning Orange</span>
+            <code>#ffa42b</code>
+            <span class="swatch-role">Semantic</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#539df5;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">6.7:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Announcement Blue</span>
+            <code>#539df5</code>
+            <span class="swatch-role">Semantic</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#252525;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.2:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Dark Card</span>
+            <code>#252525</code>
+            <span class="swatch-role">Surface</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#272727;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.3:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Mid Card</span>
+            <code>#272727</code>
+            <span class="swatch-role">Surface</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#4d4d4d;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">2.2:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Border Gray</span>
+            <code>#4d4d4d</code>
+            <span class="swatch-role">Border</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#7c7c7c;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">4.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Light Border</span>
+            <code>#7c7c7c</code>
+            <span class="swatch-role">Border</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#eeeeee;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">16.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Light Surface</span>
+            <code>#eeeeee</code>
+            <span class="swatch-role">Surface</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#1db954;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">7.2:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Spotify Green Border</span>
+            <code>#1db954</code>
+            <span class="swatch-role">Border</span>
+          </div>
+        </div>
+  </div>
+    </section>
+
+    <section class="token-section" id="typography">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">02</span>
+      <p class="eyebrow">Typography</p>
+    </div>
+    <h2>The type <em>ramp.</em></h2>
+    <p class="section-lead">Families, sizes, weights and tracking exactly as specified. Local faces fall back to the closest system stack.</p>
+  </div>
+      
+  <div class="type-families">
+    <span class="type-family">SpotifyMixUITitle<em class="is-local">Local</em></span><span class="type-family">SpotifyMixUI<em class="is-local">Local</em></span>
+  </div>
+  <div class="type-list">
+    
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Section Title</span>
+            <span class="type-specs">SpotifyMixUITitle · 24px (1.50rem) · 700 / normal · normal</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:24px;font-weight:700;line-height:normal;letter-spacing:normal">Clarity at every scale.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Body</span>
+            <span class="type-specs">SpotifyMixUI · 16px (1.00rem) · 400 / normal · normal</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:16px;font-weight:400;line-height:normal;letter-spacing:normal">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Caption Bold</span>
+            <span class="type-specs">SpotifyMixUI · 14px (0.88rem) · 700 / 1.50–1.54 · normal</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:14px;font-weight:700;line-height:1.50–1.54;letter-spacing:normal">A small detail, considered.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Feature Heading</span>
+            <span class="type-specs">SpotifyMixUI · 18px (1.13rem) · 600 / 1.30 (tight) · normal</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:18px;font-weight:600;line-height:1.30 (tight);letter-spacing:normal">Clarity at every scale.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Body Bold</span>
+            <span class="type-specs">SpotifyMixUI · 16px (1.00rem) · 700 / normal · normal</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:16px;font-weight:700;line-height:normal;letter-spacing:normal">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Button Uppercase</span>
+            <span class="type-specs">SpotifyMixUI · 14px (0.88rem) · 600700 / 1.00 (tight) · 1.4px–2px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:14px;font-weight:600700;line-height:1.00 (tight);letter-spacing:1.4px–2px">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Button</span>
+            <span class="type-specs">SpotifyMixUI · 14px (0.88rem) · 700 / normal · 0.14px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:14px;font-weight:700;line-height:normal;letter-spacing:0.14px">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Nav Link Bold</span>
+            <span class="type-specs">SpotifyMixUI · 14px (0.88rem) · 700 / normal · normal</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:14px;font-weight:700;line-height:normal;letter-spacing:normal">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Nav Link</span>
+            <span class="type-specs">SpotifyMixUI · 14px (0.88rem) · 400 / normal · normal</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:14px;font-weight:400;line-height:normal;letter-spacing:normal">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+  </div>
+    </section>
+
+    <section class="token-section" id="shape">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">03</span>
+      <p class="eyebrow">Shape &amp; space</p>
+    </div>
+    <h2>Radii <em>&amp; rhythm.</em></h2>
+    <p class="section-lead">The geometry and spacing scale that give the system its physical feel.</p>
+  </div>
+      <div class="shape-grid">
+        <div class="shape-block">
+          <h3 class="mini-heading">Corner radii</h3>
+          
+  <div class="radius-grid">
+    
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:0px"></span>
+        <span class="radius-meta"><b>Radius</b><code>0px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:500px"></span>
+        <span class="radius-meta"><b>Radius</b><code>500px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:8px"></span>
+        <span class="radius-meta"><b>Radius</b><code>8px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:9999px"></span>
+        <span class="radius-meta"><b>Radius</b><code>9999px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:50%"></span>
+        <span class="radius-meta"><b>Circle</b><code>50%</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:1px"></span>
+        <span class="radius-meta"><b>Radius</b><code>1px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:16px"></span>
+        <span class="radius-meta"><b>Radius</b><code>16px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:14px"></span>
+        <span class="radius-meta"><b>Radius</b><code>14px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:12px"></span>
+        <span class="radius-meta"><b>Radius</b><code>12px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:24px"></span>
+        <span class="radius-meta"><b>Radius</b><code>24px</code></span>
+      </div>
+  </div>
+        </div>
+        <div class="shape-block">
+          <h3 class="mini-heading">Spacing scale</h3>
+          
+  <div class="spacing-list">
+    
+      <div class="spacing-row">
+        <code class="spacing-value">1px</code>
+        <span class="spacing-bar"><i style="width:5%"></i></span>
+        <span class="spacing-name">1px</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">2px</code>
+        <span class="spacing-bar"><i style="width:10%"></i></span>
+        <span class="spacing-name">2px</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">3px</code>
+        <span class="spacing-bar"><i style="width:15%"></i></span>
+        <span class="spacing-name">3px</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">4px</code>
+        <span class="spacing-bar"><i style="width:20%"></i></span>
+        <span class="spacing-name">4px</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">5px</code>
+        <span class="spacing-bar"><i style="width:25%"></i></span>
+        <span class="spacing-name">5px</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">6px</code>
+        <span class="spacing-bar"><i style="width:30%"></i></span>
+        <span class="spacing-name">6px</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">8px</code>
+        <span class="spacing-bar"><i style="width:40%"></i></span>
+        <span class="spacing-name">8px</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">10px</code>
+        <span class="spacing-bar"><i style="width:50%"></i></span>
+        <span class="spacing-name">10px</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">12px</code>
+        <span class="spacing-bar"><i style="width:60%"></i></span>
+        <span class="spacing-name">12px</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">14px</code>
+        <span class="spacing-bar"><i style="width:70%"></i></span>
+        <span class="spacing-name">14px</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">15px</code>
+        <span class="spacing-bar"><i style="width:75%"></i></span>
+        <span class="spacing-name">15px</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">16px</code>
+        <span class="spacing-bar"><i style="width:80%"></i></span>
+        <span class="spacing-name">16px</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">20px</code>
+        <span class="spacing-bar"><i style="width:100%"></i></span>
+        <span class="spacing-name">20px</span>
+      </div>
+  </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="doc-block" id="document">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">04</span>
+      <p class="eyebrow">The source</p>
+    </div>
+    <h2>Read the <em>file.</em></h2>
+    <p class="section-lead">The complete DESIGN.md behind Spotify, rendered for reading — or copy the raw Markdown for your agent.</p>
+  </div>
+      <div class="doc-toolbar">
+        <div class="doc-tabs" role="tablist" aria-label="Document view">
+          <button type="button" class="doc-tab is-active" role="tab" aria-selected="true" data-doc-tab="preview">Rendered</button>
+          <button type="button" class="doc-tab" role="tab" aria-selected="false" data-doc-tab="raw">Raw Markdown</button>
+          <button type="button" class="doc-tab" role="tab" aria-selected="false" data-doc-tab="prompt">Agent prompt</button>
+        </div>
+        <div class="doc-toolbar-actions">
+          <button class="copy-btn" type="button" data-copy-url="/design/spotify/DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Copy file</span></button>
+          <a class="copy-btn" href="/design/spotify/DESIGN.md" download="spotify-DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></svg><span>Download</span></a>
+        </div>
+      </div>
+      <div class="doc-layout">
+        
+  <aside class="doc-toc">
+    <div class="toc-sticky">
+      <span class="aside-label">On this page</span>
+      <nav aria-label="Document contents">
+        <a href="#1-visual-theme-atmosphere" data-toc-link class="toc-depth-2">1. Visual Theme &amp; Atmosphere</a><a href="#2-color-palette-roles" data-toc-link class="toc-depth-2">2. Color Palette &amp; Roles</a><a href="#primary-brand" data-toc-link class="toc-depth-3">Primary Brand</a><a href="#text" data-toc-link class="toc-depth-3">Text</a><a href="#semantic" data-toc-link class="toc-depth-3">Semantic</a><a href="#surface-border" data-toc-link class="toc-depth-3">Surface &amp; Border</a><a href="#shadows" data-toc-link class="toc-depth-3">Shadows</a><a href="#3-typography-rules" data-toc-link class="toc-depth-2">3. Typography Rules</a><a href="#font-families" data-toc-link class="toc-depth-3">Font Families</a><a href="#hierarchy" data-toc-link class="toc-depth-3">Hierarchy</a><a href="#principles" data-toc-link class="toc-depth-3">Principles</a><a href="#4-component-stylings" data-toc-link class="toc-depth-2">4. Component Stylings</a><a href="#buttons" data-toc-link class="toc-depth-3">Buttons</a><a href="#cards-containers" data-toc-link class="toc-depth-3">Cards &amp; Containers</a><a href="#inputs" data-toc-link class="toc-depth-3">Inputs</a><a href="#navigation" data-toc-link class="toc-depth-3">Navigation</a><a href="#5-layout-principles" data-toc-link class="toc-depth-2">5. Layout Principles</a><a href="#spacing-system" data-toc-link class="toc-depth-3">Spacing System</a><a href="#grid-container" data-toc-link class="toc-depth-3">Grid &amp; Container</a><a href="#whitespace-philosophy" data-toc-link class="toc-depth-3">Whitespace Philosophy</a><a href="#border-radius-scale" data-toc-link class="toc-depth-3">Border Radius Scale</a><a href="#6-depth-elevation" data-toc-link class="toc-depth-2">6. Depth &amp; Elevation</a><a href="#7-do-s-and-don-ts" data-toc-link class="toc-depth-2">7. Do&#39;s and Don&#39;ts</a><a href="#do" data-toc-link class="toc-depth-3">Do</a><a href="#don-t" data-toc-link class="toc-depth-3">Don&#39;t</a><a href="#8-responsive-behavior" data-toc-link class="toc-depth-2">8. Responsive Behavior</a><a href="#breakpoints" data-toc-link class="toc-depth-3">Breakpoints</a><a href="#collapsing-strategy" data-toc-link class="toc-depth-3">Collapsing Strategy</a><a href="#9-agent-prompt-guide" data-toc-link class="toc-depth-2">9. Agent Prompt Guide</a><a href="#quick-color-reference" data-toc-link class="toc-depth-3">Quick Color Reference</a><a href="#example-component-prompts" data-toc-link class="toc-depth-3">Example Component Prompts</a><a href="#iteration-guide" data-toc-link class="toc-depth-3">Iteration Guide</a>
+      </nav>
+    </div>
+  </aside>
+        <div class="doc-main">
+          <div class="doc-pane is-active" data-doc-pane="preview">
+            <article class="prose"><h2 id="1-visual-theme-atmosphere">1. Visual Theme &amp; Atmosphere<a class="heading-anchor" href="#1-visual-theme-atmosphere" aria-label="Link to 1. Visual Theme &amp; Atmosphere">#</a></h2>
+<p>Spotify&#39;s web interface is a dark, immersive music player that wraps listeners in a near-black cocoon (<code>#121212</code>, <code>#181818</code>, <code>#1f1f1f</code>) where album art and content become the primary source of color. The design philosophy is &quot;content-first darkness&quot; — the UI recedes into shadow so that music, podcasts, and playlists can glow. Every surface is a shade of charcoal, creating a theater-like environment where the only true color comes from the iconic Spotify Green (<code>#1ed760</code>) and the album artwork itself.</p>
+<p>The typography uses SpotifyMixUI and SpotifyMixUITitle — proprietary fonts from the CircularSp family (Circular by Lineto, customized for Spotify) with an extensive fallback stack that includes Arabic, Hebrew, Cyrillic, Greek, Devanagari, and CJK fonts, reflecting Spotify&#39;s global reach. The type system is compact and functional: 700 (bold) for emphasis and navigation, 600 (semibold) for secondary emphasis, and 400 (regular) for body. Buttons use uppercase with positive letter-spacing (1.4px–2px) for a systematic, label-like quality.</p>
+<p>What distinguishes Spotify is its pill-and-circle geometry. Primary buttons use 500px–9999px radius (full pill), circular play buttons use 50% radius, and search inputs are 500px pills. Combined with heavy shadows (<code>rgba(0,0,0,0.5) 0px 8px 24px</code>) on elevated elements and a unique inset border-shadow combo (<code>rgb(18,18,18) 0px 1px 0px, rgb(124,124,124) 0px 0px 0px 1px inset</code>), the result is an interface that feels like a premium audio device — tactile, rounded, and built for touch.</p>
+<p><strong>Key Characteristics:</strong></p>
+<ul><li>Near-black immersive dark theme (<code>#121212</code>–<code>#1f1f1f</code>) — UI disappears behind content</li><li>Spotify Green (<code>#1ed760</code>) as singular brand accent — never decorative, always functional</li><li>SpotifyMixUI/CircularSp font family with global script support</li><li>Pill buttons (500px–9999px) and circular controls (50%) — rounded, touch-optimized</li><li>Uppercase button labels with wide letter-spacing (1.4px–2px)</li><li>Heavy shadows on elevated elements (<code>rgba(0,0,0,0.5) 0px 8px 24px</code>)</li><li>Semantic colors: negative red (<code>#f3727f</code>), warning orange (<code>#ffa42b</code>), announcement blue (<code>#539df5</code>)</li><li>Album art as the primary color source — the UI is achromatic by design</li></ul>
+<h2 id="2-color-palette-roles">2. Color Palette &amp; Roles<a class="heading-anchor" href="#2-color-palette-roles" aria-label="Link to 2. Color Palette &amp; Roles">#</a></h2>
+<h3 id="primary-brand">Primary Brand<a class="heading-anchor" href="#primary-brand" aria-label="Link to Primary Brand">#</a></h3>
+<ul><li><strong>Spotify Green</strong> (<code>#1ed760</code>): Primary brand accent — play buttons, active states, CTAs</li><li><strong>Near Black</strong> (<code>#121212</code>): Deepest background surface</li><li><strong>Dark Surface</strong> (<code>#181818</code>): Cards, containers, elevated surfaces</li><li><strong>Mid Dark</strong> (<code>#1f1f1f</code>): Button backgrounds, interactive surfaces</li></ul>
+<h3 id="text">Text<a class="heading-anchor" href="#text" aria-label="Link to Text">#</a></h3>
+<ul><li><strong>White</strong> (<code>#ffffff</code>): <code>--text-base</code>, primary text</li><li><strong>Silver</strong> (<code>#b3b3b3</code>): Secondary text, muted labels, inactive nav</li><li><strong>Near White</strong> (<code>#cbcbcb</code>): Slightly brighter secondary text</li><li><strong>Light</strong> (<code>#fdfdfd</code>): Near-pure white for maximum emphasis</li></ul>
+<h3 id="semantic">Semantic<a class="heading-anchor" href="#semantic" aria-label="Link to Semantic">#</a></h3>
+<ul><li><strong>Negative Red</strong> (<code>#f3727f</code>): <code>--text-negative</code>, error states</li><li><strong>Warning Orange</strong> (<code>#ffa42b</code>): <code>--text-warning</code>, warning states</li><li><strong>Announcement Blue</strong> (<code>#539df5</code>): <code>--text-announcement</code>, info states</li></ul>
+<h3 id="surface-border">Surface &amp; Border<a class="heading-anchor" href="#surface-border" aria-label="Link to Surface &amp; Border">#</a></h3>
+<ul><li><strong>Dark Card</strong> (<code>#252525</code>): Elevated card surface</li><li><strong>Mid Card</strong> (<code>#272727</code>): Alternate card surface</li><li><strong>Border Gray</strong> (<code>#4d4d4d</code>): Button borders on dark</li><li><strong>Light Border</strong> (<code>#7c7c7c</code>): Outlined button borders, muted links</li><li><strong>Separator</strong> (<code>#b3b3b3</code>): Divider lines</li><li><strong>Light Surface</strong> (<code>#eeeeee</code>): Light-mode buttons (rare)</li><li><strong>Spotify Green Border</strong> (<code>#1db954</code>): Green accent border variant</li></ul>
+<h3 id="shadows">Shadows<a class="heading-anchor" href="#shadows" aria-label="Link to Shadows">#</a></h3>
+<ul><li><strong>Heavy</strong> (<code>rgba(0,0,0,0.5) 0px 8px 24px</code>): Dialogs, menus, elevated panels</li><li><strong>Medium</strong> (<code>rgba(0,0,0,0.3) 0px 8px 8px</code>): Cards, dropdowns</li><li><strong>Inset Border</strong> (<code>rgb(18,18,18) 0px 1px 0px, rgb(124,124,124) 0px 0px 0px 1px inset</code>): Input border-shadow combo</li></ul>
+<h2 id="3-typography-rules">3. Typography Rules<a class="heading-anchor" href="#3-typography-rules" aria-label="Link to 3. Typography Rules">#</a></h2>
+<h3 id="font-families">Font Families<a class="heading-anchor" href="#font-families" aria-label="Link to Font Families">#</a></h3>
+<ul><li><strong>Title</strong>: <code>SpotifyMixUITitle</code>, fallbacks: <code>CircularSp-Arab, CircularSp-Hebr, CircularSp-Cyrl, CircularSp-Grek, CircularSp-Deva, Helvetica Neue, helvetica, arial, Hiragino Sans, Hiragino Kaku Gothic ProN, Meiryo, MS Gothic</code></li><li><strong>UI / Body</strong>: <code>SpotifyMixUI</code>, same fallback stack</li></ul>
+<h3 id="hierarchy">Hierarchy<a class="heading-anchor" href="#hierarchy" aria-label="Link to Hierarchy">#</a></h3>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Role</th><th style="text-align:left">Font</th><th style="text-align:left">Size</th><th style="text-align:left">Weight</th><th style="text-align:left">Line Height</th><th style="text-align:left">Letter Spacing</th><th style="text-align:left">Notes</th></tr></thead><tbody><tr><td style="text-align:left">Section Title</td><td style="text-align:left">SpotifyMixUITitle</td><td style="text-align:left">24px (1.50rem)</td><td style="text-align:left">700</td><td style="text-align:left">normal</td><td style="text-align:left">normal</td><td style="text-align:left">Bold title weight</td></tr><tr><td style="text-align:left">Feature Heading</td><td style="text-align:left">SpotifyMixUI</td><td style="text-align:left">18px (1.13rem)</td><td style="text-align:left">600</td><td style="text-align:left">1.30 (tight)</td><td style="text-align:left">normal</td><td style="text-align:left">Semibold section heads</td></tr><tr><td style="text-align:left">Body Bold</td><td style="text-align:left">SpotifyMixUI</td><td style="text-align:left">16px (1.00rem)</td><td style="text-align:left">700</td><td style="text-align:left">normal</td><td style="text-align:left">normal</td><td style="text-align:left">Emphasized text</td></tr><tr><td style="text-align:left">Body</td><td style="text-align:left">SpotifyMixUI</td><td style="text-align:left">16px (1.00rem)</td><td style="text-align:left">400</td><td style="text-align:left">normal</td><td style="text-align:left">normal</td><td style="text-align:left">Standard body</td></tr><tr><td style="text-align:left">Button Uppercase</td><td style="text-align:left">SpotifyMixUI</td><td style="text-align:left">14px (0.88rem)</td><td style="text-align:left">600–700</td><td style="text-align:left">1.00 (tight)</td><td style="text-align:left">1.4px–2px</td><td style="text-align:left"><code>text-transform: uppercase</code></td></tr><tr><td style="text-align:left">Button</td><td style="text-align:left">SpotifyMixUI</td><td style="text-align:left">14px (0.88rem)</td><td style="text-align:left">700</td><td style="text-align:left">normal</td><td style="text-align:left">0.14px</td><td style="text-align:left">Standard button</td></tr><tr><td style="text-align:left">Nav Link Bold</td><td style="text-align:left">SpotifyMixUI</td><td style="text-align:left">14px (0.88rem)</td><td style="text-align:left">700</td><td style="text-align:left">normal</td><td style="text-align:left">normal</td><td style="text-align:left">Navigation</td></tr><tr><td style="text-align:left">Nav Link</td><td style="text-align:left">SpotifyMixUI</td><td style="text-align:left">14px (0.88rem)</td><td style="text-align:left">400</td><td style="text-align:left">normal</td><td style="text-align:left">normal</td><td style="text-align:left">Inactive nav</td></tr><tr><td style="text-align:left">Caption Bold</td><td style="text-align:left">SpotifyMixUI</td><td style="text-align:left">14px (0.88rem)</td><td style="text-align:left">700</td><td style="text-align:left">1.50–1.54</td><td style="text-align:left">normal</td><td style="text-align:left">Bold metadata</td></tr><tr><td style="text-align:left">Caption</td><td style="text-align:left">SpotifyMixUI</td><td style="text-align:left">14px (0.88rem)</td><td style="text-align:left">400</td><td style="text-align:left">normal</td><td style="text-align:left">normal</td><td style="text-align:left">Metadata</td></tr><tr><td style="text-align:left">Small Bold</td><td style="text-align:left">SpotifyMixUI</td><td style="text-align:left">12px (0.75rem)</td><td style="text-align:left">700</td><td style="text-align:left">1.50</td><td style="text-align:left">normal</td><td style="text-align:left">Tags, counts</td></tr><tr><td style="text-align:left">Small</td><td style="text-align:left">SpotifyMixUI</td><td style="text-align:left">12px (0.75rem)</td><td style="text-align:left">400</td><td style="text-align:left">normal</td><td style="text-align:left">normal</td><td style="text-align:left">Fine print</td></tr><tr><td style="text-align:left">Badge</td><td style="text-align:left">SpotifyMixUI</td><td style="text-align:left">10.5px (0.66rem)</td><td style="text-align:left">600</td><td style="text-align:left">1.33</td><td style="text-align:left">normal</td><td style="text-align:left"><code>text-transform: capitalize</code></td></tr><tr><td style="text-align:left">Micro</td><td style="text-align:left">SpotifyMixUI</td><td style="text-align:left">10px (0.63rem)</td><td style="text-align:left">400</td><td style="text-align:left">normal</td><td style="text-align:left">normal</td><td style="text-align:left">Smallest text</td></tr></tbody></table></div>
+<h3 id="principles">Principles<a class="heading-anchor" href="#principles" aria-label="Link to Principles">#</a></h3>
+<ul><li><strong>Bold/regular binary</strong>: Most text is either 700 (bold) or 400 (regular), with 600 used sparingly. This creates a clear visual hierarchy through weight contrast rather than size variation.</li><li><strong>Uppercase buttons as system</strong>: Button labels use uppercase + wide letter-spacing (1.4px–2px), creating a systematic &quot;label&quot; voice distinct from content text.</li><li><strong>Compact sizing</strong>: The range is 10px–24px — narrower than most systems. Spotify&#39;s type is compact and functional, designed for scanning playlists, not reading articles.</li><li><strong>Global script support</strong>: The extensive fallback stack (Arabic, Hebrew, Cyrillic, Greek, Devanagari, CJK) reflects Spotify&#39;s 180+ market reach.</li></ul>
+<h2 id="4-component-stylings">4. Component Stylings<a class="heading-anchor" href="#4-component-stylings" aria-label="Link to 4. Component Stylings">#</a></h2>
+<h3 id="buttons">Buttons<a class="heading-anchor" href="#buttons" aria-label="Link to Buttons">#</a></h3>
+<p><strong>Dark Pill</strong></p>
+<ul><li>Background: <code>#1f1f1f</code></li><li>Text: <code>#ffffff</code> or <code>#b3b3b3</code></li><li>Padding: 8px 16px</li><li>Radius: 9999px (full pill)</li><li>Use: Navigation pills, secondary actions</li></ul>
+<p><strong>Dark Large Pill</strong></p>
+<ul><li>Background: <code>#181818</code></li><li>Text: <code>#ffffff</code></li><li>Padding: 0px 43px</li><li>Radius: 500px</li><li>Use: Primary app navigation buttons</li></ul>
+<p><strong>Light Pill</strong></p>
+<ul><li>Background: <code>#eeeeee</code></li><li>Text: <code>#181818</code></li><li>Radius: 500px</li><li>Use: Light-mode CTAs (cookie consent, marketing)</li></ul>
+<p><strong>Outlined Pill</strong></p>
+<ul><li>Background: transparent</li><li>Text: <code>#ffffff</code></li><li>Border: <code>1px solid #7c7c7c</code></li><li>Padding: 4px 16px 4px 36px (asymmetric for icon)</li><li>Radius: 9999px</li><li>Use: Follow buttons, secondary actions</li></ul>
+<p><strong>Circular Play</strong></p>
+<ul><li>Background: <code>#1f1f1f</code></li><li>Text: <code>#ffffff</code></li><li>Padding: 12px</li><li>Radius: 50% (circle)</li><li>Use: Play/pause controls</li></ul>
+<h3 id="cards-containers">Cards &amp; Containers<a class="heading-anchor" href="#cards-containers" aria-label="Link to Cards &amp; Containers">#</a></h3>
+<ul><li>Background: <code>#181818</code> or <code>#1f1f1f</code></li><li>Radius: 6px–8px</li><li>No visible borders on most cards</li><li>Hover: slight background lightening</li><li>Shadow: <code>rgba(0,0,0,0.3) 0px 8px 8px</code> on elevated</li></ul>
+<h3 id="inputs">Inputs<a class="heading-anchor" href="#inputs" aria-label="Link to Inputs">#</a></h3>
+<ul><li>Search input: <code>#1f1f1f</code> background, <code>#ffffff</code> text</li><li>Radius: 500px (pill)</li><li>Padding: 12px 96px 12px 48px (icon-aware)</li><li>Focus: border becomes <code>#000000</code>, outline <code>1px solid</code></li></ul>
+<h3 id="navigation">Navigation<a class="heading-anchor" href="#navigation" aria-label="Link to Navigation">#</a></h3>
+<ul><li>Dark sidebar with SpotifyMixUI 14px weight 700 for active, 400 for inactive</li><li><code>#b3b3b3</code> muted color for inactive items, <code>#ffffff</code> for active</li><li>Circular icon buttons (50% radius)</li><li>Spotify logo top-left in green</li></ul>
+<h2 id="5-layout-principles">5. Layout Principles<a class="heading-anchor" href="#5-layout-principles" aria-label="Link to 5. Layout Principles">#</a></h2>
+<h3 id="spacing-system">Spacing System<a class="heading-anchor" href="#spacing-system" aria-label="Link to Spacing System">#</a></h3>
+<ul><li>Base unit: 8px</li><li>Scale: 1px, 2px, 3px, 4px, 5px, 6px, 8px, 10px, 12px, 14px, 15px, 16px, 20px</li></ul>
+<h3 id="grid-container">Grid &amp; Container<a class="heading-anchor" href="#grid-container" aria-label="Link to Grid &amp; Container">#</a></h3>
+<ul><li>Sidebar (fixed) + main content area</li><li>Grid-based album/playlist cards</li><li>Full-width now-playing bar at bottom</li><li>Responsive content area fills remaining space</li></ul>
+<h3 id="whitespace-philosophy">Whitespace Philosophy<a class="heading-anchor" href="#whitespace-philosophy" aria-label="Link to Whitespace Philosophy">#</a></h3>
+<ul><li><strong>Dark compression</strong>: Spotify packs content densely — playlist grids, track lists, and navigation are all tightly spaced. The dark background provides visual rest between elements without needing large gaps.</li><li><strong>Content density over breathing room</strong>: This is an app, not a marketing site. Every pixel serves the listening experience.</li></ul>
+<h3 id="border-radius-scale">Border Radius Scale<a class="heading-anchor" href="#border-radius-scale" aria-label="Link to Border Radius Scale">#</a></h3>
+<ul><li>Minimal (2px): Badges, explicit tags</li><li>Subtle (4px): Inputs, small elements</li><li>Standard (6px): Album art containers, cards</li><li>Comfortable (8px): Sections, dialogs</li><li>Medium (10px–20px): Panels, overlay elements</li><li>Large (100px): Large pill buttons</li><li>Pill (500px): Primary buttons, search input</li><li>Full Pill (9999px): Navigation pills, search</li><li>Circle (50%): Play buttons, avatars, icons</li></ul>
+<h2 id="6-depth-elevation">6. Depth &amp; Elevation<a class="heading-anchor" href="#6-depth-elevation" aria-label="Link to 6. Depth &amp; Elevation">#</a></h2>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Level</th><th style="text-align:left">Treatment</th><th style="text-align:left">Use</th></tr></thead><tbody><tr><td style="text-align:left">Base (Level 0)</td><td style="text-align:left"><code>#121212</code> background</td><td style="text-align:left">Deepest layer, page background</td></tr><tr><td style="text-align:left">Surface (Level 1)</td><td style="text-align:left"><code>#181818</code> or <code>#1f1f1f</code></td><td style="text-align:left">Cards, sidebar, containers</td></tr><tr><td style="text-align:left">Elevated (Level 2)</td><td style="text-align:left"><code>rgba(0,0,0,0.3) 0px 8px 8px</code></td><td style="text-align:left">Dropdown menus, hover cards</td></tr><tr><td style="text-align:left">Dialog (Level 3)</td><td style="text-align:left"><code>rgba(0,0,0,0.5) 0px 8px 24px</code></td><td style="text-align:left">Modals, overlays, menus</td></tr><tr><td style="text-align:left">Inset (Border)</td><td style="text-align:left"><code>rgb(18,18,18) 0px 1px 0px, rgb(124,124,124) 0px 0px 0px 1px inset</code></td><td style="text-align:left">Input borders</td></tr></tbody></table></div>
+<p><strong>Shadow Philosophy</strong>: Spotify uses notably heavy shadows for a dark-themed app. The 0.5 opacity shadow at 24px blur creates a dramatic &quot;floating in darkness&quot; effect for dialogs and menus, while the 0.3 opacity at 8px blur provides a more subtle card lift. The unique inset border-shadow combination on inputs creates a recessed, tactile quality.</p>
+<h2 id="7-do-s-and-don-ts">7. Do&#39;s and Don&#39;ts<a class="heading-anchor" href="#7-do-s-and-don-ts" aria-label="Link to 7. Do&#39;s and Don&#39;ts">#</a></h2>
+<h3 id="do">Do<a class="heading-anchor" href="#do" aria-label="Link to Do">#</a></h3>
+<ul><li>Use near-black backgrounds (<code>#121212</code>–<code>#1f1f1f</code>) — depth through shade variation</li><li>Apply Spotify Green (<code>#1ed760</code>) only for play controls, active states, and primary CTAs</li><li>Use pill shape (500px–9999px) for all buttons — circular (50%) for play controls</li><li>Apply uppercase + wide letter-spacing (1.4px–2px) on button labels</li><li>Keep typography compact (10px–24px range) — this is an app, not a magazine</li><li>Use heavy shadows (<code>0.3–0.5 opacity</code>) for elevated elements on dark backgrounds</li><li>Let album art provide color — the UI itself is achromatic</li></ul>
+<h3 id="don-t">Don&#39;t<a class="heading-anchor" href="#don-t" aria-label="Link to Don&#39;t">#</a></h3>
+<ul><li>Don&#39;t use Spotify Green decoratively or on backgrounds — it&#39;s functional only</li><li>Don&#39;t use light backgrounds for primary surfaces — the dark immersion is core</li><li>Don&#39;t skip the pill/circle geometry on buttons — square buttons break the identity</li><li>Don&#39;t use thin/subtle shadows — on dark backgrounds, shadows need to be heavy to be visible</li><li>Don&#39;t add additional brand colors — green + achromatic grays is the complete palette</li><li>Don&#39;t use relaxed line-heights — Spotify&#39;s typography is compact and dense</li><li>Don&#39;t expose raw gray borders — use shadow-based or inset borders instead</li></ul>
+<h2 id="8-responsive-behavior">8. Responsive Behavior<a class="heading-anchor" href="#8-responsive-behavior" aria-label="Link to 8. Responsive Behavior">#</a></h2>
+<h3 id="breakpoints">Breakpoints<a class="heading-anchor" href="#breakpoints" aria-label="Link to Breakpoints">#</a></h3>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Name</th><th style="text-align:left">Width</th><th style="text-align:left">Key Changes</th></tr></thead><tbody><tr><td style="text-align:left">Mobile Small</td><td style="text-align:left">&lt;425px</td><td style="text-align:left">Compact mobile layout</td></tr><tr><td style="text-align:left">Mobile</td><td style="text-align:left">425–576px</td><td style="text-align:left">Standard mobile</td></tr><tr><td style="text-align:left">Tablet</td><td style="text-align:left">576–768px</td><td style="text-align:left">2-column grid</td></tr><tr><td style="text-align:left">Tablet Large</td><td style="text-align:left">768–896px</td><td style="text-align:left">Expanded layout</td></tr><tr><td style="text-align:left">Desktop Small</td><td style="text-align:left">896–1024px</td><td style="text-align:left">Sidebar visible</td></tr><tr><td style="text-align:left">Desktop</td><td style="text-align:left">1024–1280px</td><td style="text-align:left">Full desktop layout</td></tr><tr><td style="text-align:left">Large Desktop</td><td style="text-align:left">&gt;1280px</td><td style="text-align:left">Expanded grid</td></tr></tbody></table></div>
+<h3 id="collapsing-strategy">Collapsing Strategy<a class="heading-anchor" href="#collapsing-strategy" aria-label="Link to Collapsing Strategy">#</a></h3>
+<ul><li>Sidebar: full → collapsed → hidden</li><li>Album grid: 5 columns → 3 → 2 → 1</li><li>Now-playing bar: maintained at all sizes</li><li>Search: pill input maintained, width adjusts</li><li>Navigation: sidebar → bottom bar on mobile</li></ul>
+<h2 id="9-agent-prompt-guide">9. Agent Prompt Guide<a class="heading-anchor" href="#9-agent-prompt-guide" aria-label="Link to 9. Agent Prompt Guide">#</a></h2>
+<h3 id="quick-color-reference">Quick Color Reference<a class="heading-anchor" href="#quick-color-reference" aria-label="Link to Quick Color Reference">#</a></h3>
+<ul><li>Background: Near Black (<code>#121212</code>)</li><li>Surface: Dark Card (<code>#181818</code>)</li><li>Text: White (<code>#ffffff</code>)</li><li>Secondary text: Silver (<code>#b3b3b3</code>)</li><li>Accent: Spotify Green (<code>#1ed760</code>)</li><li>Border: <code>#4d4d4d</code></li><li>Error: Negative Red (<code>#f3727f</code>)</li></ul>
+<h3 id="example-component-prompts">Example Component Prompts<a class="heading-anchor" href="#example-component-prompts" aria-label="Link to Example Component Prompts">#</a></h3>
+<ul><li>&quot;Create a dark card: #181818 background, 8px radius. Title at 16px SpotifyMixUI weight 700, white text. Subtitle at 14px weight 400, #b3b3b3. Shadow rgba(0,0,0,0.3) 0px 8px 8px on hover.&quot;</li><li>&quot;Design a pill button: #1f1f1f background, white text, 9999px radius, 8px 16px padding. 14px SpotifyMixUI weight 700, uppercase, letter-spacing 1.4px.&quot;</li><li>&quot;Build a circular play button: Spotify Green (#1ed760) background, #000000 icon, 50% radius, 12px padding.&quot;</li><li>&quot;Create search input: #1f1f1f background, white text, 500px radius, 12px 48px padding. Inset border: rgb(124,124,124) 0px 0px 0px 1px inset.&quot;</li><li>&quot;Design navigation sidebar: #121212 background. Active items: 14px weight 700, white. Inactive: 14px weight 400, #b3b3b3.&quot;</li></ul>
+<h3 id="iteration-guide">Iteration Guide<a class="heading-anchor" href="#iteration-guide" aria-label="Link to Iteration Guide">#</a></h3>
+<ol><li>Start with #121212 — everything lives in near-black darkness</li><li>Spotify Green for functional highlights only (play, active, CTA)</li><li>Pill everything — 500px for large, 9999px for small, 50% for circular</li><li>Uppercase + wide tracking on buttons — the systematic label voice</li><li>Heavy shadows (0.3–0.5 opacity) for elevation — light shadows are invisible on dark</li><li>Album art provides all the color — the UI stays achromatic</li></ol></article>
+          </div>
+          <div class="doc-pane" data-doc-pane="raw" hidden>
+            <pre class="doc-raw" data-doc-raw data-raw-url="/design/spotify/DESIGN.md">Loading DESIGN.md…</pre>
+          </div>
+          <div class="doc-pane" data-doc-pane="prompt" hidden>
+            <div class="prompt-pane">
+              <p class="prompt-pane-lead">Paste this into your coding agent after dropping the file into your project.</p>
+              <pre data-prompt-text>Read DESIGN.md at the project root before writing any UI.
+
+Design system: Spotify (Media &amp; Consumer Tech, dark theme).
+Treat the file as the source of truth for:
+- colors and their roles
+- typography: families, sizes, weights, line heights and tracking
+- spacing, radii and elevation
+- component states, motion and voice
+
+Do not invent tokens, fonts or spacing values outside the file. If a rule is ambiguous, choose the most restrained interpretation and note the decision.
+
+Now build the screen I describe below.</pre>
+              <button class="button button-primary button-sm" type="button" data-copy-target="[data-prompt-text]"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy prompt</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="prevnext" aria-label="Browse systems">
+      <a class="prevnext-link prevnext-prev" href="/design/spacex/"><span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg> Previous</span><b>SpaceX</b><em>Media &amp; Consumer Tech</em></a>
+      <a class="prevnext-link prevnext-next" href="/design/substack/"><span>Next <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span><b>Substack</b><em>Media &amp; Consumer Tech</em></a>
+    </nav>
+
+    
+    <section class="related">
+      <div class="section-heading related-head">
+        <div class="section-heading-top">
+          <p class="eyebrow">More in Media &amp; Consumer Tech</p>
+          <a class="text-link" href="/category/media-and-consumer-tech/">All 41 systems <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+        <h2>Keep <em>looking.</em></h2>
+      </div>
+      <div class="card-grid card-grid-related">
+        
+  <a class="system-card" href="/design/1win/" data-category="media-and-consumer-tech" data-mode="dark" data-search="1win crypto casino and sportsbook. near-black canvas, vivid green action color, dense game-tile rails media &amp; consumer tech 1win inter inter inter inter inter inter primary primary secondary secondary on primary on-primary canvas canvas surface surface hairline hairline ink ink muted muted faint faint black black">
+    <div class="card-visual" style="--s-canvas:#141415;--s-ink:#f0f2f5;--s-primary:#00b24b;--s-on-primary:#262626;--s-surface:#2e3035;--s-line:#2d2f33;--s-muted:#fafafb;--s-aa:#00b24b;--s-accent:#0075ff;--s-radius:8px;--s-font-display:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-word">
+        <span class="cv-number">238</span>
+        <span class="cv-corner" style="background:#00b24b"></span>
+        <span class="cv-wordmark" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">1win</span>
+        <span class="cv-wordmark-line"></span>
+        <span class="cv-foot"><span>Media &amp; Consumer Tech</span><span>Dark</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>1win</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Crypto casino and sportsbook. Near-black canvas, vivid green action color, dense game-tile rails</p>
+      <div class="card-meta">
+        <span>Media &amp; Consumer Tech</span>
+        <span class="meta-dot"></span>
+        <span>10 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/aljazeera/" data-category="media-and-consumer-tech" data-mode="light" data-search="al jazeera global news network. flat white paper, dense roboto headlines, orange signature and live red media &amp; consumer tech aljazeera roboto roboto roboto roboto roboto roboto roboto roboto roboto roboto roboto primary primary on primary on-primary live red live-red ink ink charcoal charcoal slate slate canvas canvas soft soft hairline hairline silver silver indigo indigo night navy night-navy network canvas network-canvas gold gold amber amber select gold select-gold rail teal rail-teal rail red rail-red mist mist graphite graphite">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#000000;--s-primary:#fa9000;--s-on-primary:#333333;--s-surface:#f5f5f5;--s-line:#d8d8d8;--s-muted:#060606;--s-aa:#c87300;--s-accent:#dba200;--s-radius:10px;--s-font-display:&quot;Roboto&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Roboto&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-glyph">
+        <span class="cv-number">239</span>
+        <span class="cv-mode">Light</span>
+        <span class="cv-aa" style="font-family:&quot;Roboto&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span>
+        <span class="cv-glyph-foot"><span>Roboto</span><span>36px</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Al Jazeera</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Global news network. Flat white paper, dense Roboto headlines, orange signature and live red</p>
+      <div class="card-meta">
+        <span>Media &amp; Consumer Tech</span>
+        <span class="meta-dot"></span>
+        <span>20 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/apple/" data-category="media-and-consumer-tech" data-mode="light" data-search="apple consumer electronics. premium white space, sf pro, cinematic imagery media &amp; consumer tech apple sf pro display sf pro display sf pro text sf pro display sf pro text sf pro display sf pro text sf pro text sf pro text sf pro text sf pro text sf pro text sf pro text sf pro text sf pro text sf pro text primary primary primary focus primary-focus primary on dark primary-on-dark ink ink body body body on dark body-on-dark body muted body-muted ink muted 80 ink-muted-80 ink muted 48 ink-muted-48 divider soft divider-soft hairline hairline canvas canvas canvas parchment canvas-parchment surface pearl surface-pearl surface tile 1 surface-tile-1 surface tile 2 surface-tile-2 surface tile 3 surface-tile-3 surface black surface-black surface chip translucent surface-chip-translucent on primary on-primary on dark on-dark">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#1d1d1f;--s-primary:#0066cc;--s-on-primary:#ffffff;--s-surface:#f6f6f6;--s-line:#e0e0e0;--s-muted:#070707;--s-aa:#0066cc;--s-accent:#0071e3;--s-radius:11px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-ui">
+        <span class="cv-number">240</span>
+        <span class="cv-mode">Light</span>
+        <div class="cv-window">
+          <div class="cv-bar"><i></i><i></i><i></i><span></span></div>
+          <div class="cv-nav"><b>Apple</b><span></span><span></span><em></em></div>
+          <div class="cv-hero">
+            <div class="cv-lines"><i class="l1"></i><i class="l2"></i><i class="l3"></i><span class="cv-btn"></span></div>
+            <div class="cv-tile"><span class="cv-tile-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Apple</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Consumer electronics. Premium white space, SF Pro, cinematic imagery</p>
+      <div class="card-meta">
+        <span>Media &amp; Consumer Tech</span>
+        <span class="meta-dot"></span>
+        <span>21 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/bbc/" data-category="media-and-consumer-tech" data-mode="light" data-search="bbc public broadcaster. reith type, red section blocks, dense news grid, no decoration. media &amp; consumer tech bbc reith serif reith serif reith serif reith serif reith serif reith serif reith serif reith sans reith sans reith sans reith sans reith sans primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#111111;--s-primary:#bb1919;--s-on-primary:#ffffff;--s-surface:#f5f5f5;--s-line:#e5e5e5;--s-muted:#050505;--s-aa:#bb1919;--s-accent:#b45309;--s-radius:0px;--s-font-display:Georgia, &quot;Times New Roman&quot;, serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-pal">
+        <span class="cv-number">241</span>
+        <span class="cv-mode">Light</span>
+        <div class="cv-strips">
+          <span style="background:#bb1919"></span><span style="background:#991515"></span><span style="background:#f3d6d6"></span><span style="background:#ffffff"></span><span style="background:#111111"></span>
+        </div>
+        <div class="cv-pal-meta">
+          <span class="cv-pal-name" style="font-family:Georgia, &quot;Times New Roman&quot;, serif">BBC</span>
+          <span class="cv-pal-hex">#bb1919</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>BBC</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Public broadcaster. Reith type, red section blocks, dense news grid, no decoration.</p>
+      <div class="card-meta">
+        <span>Media &amp; Consumer Tech</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/cnn/" data-category="media-and-consumer-tech" data-mode="light" data-search="cnn news network. cnn red, white pages, breaking-news bands, dense headlines. media &amp; consumer tech cnn cnn sans cnn sans cnn sans cnn sans cnn sans cnn sans cnn sans cnn sans cnn sans cnn sans cnn sans cnn sans primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#111111;--s-primary:#cc0000;--s-on-primary:#ffffff;--s-surface:#f5f5f5;--s-line:#e5e5e5;--s-muted:#050505;--s-aa:#cc0000;--s-accent:#a70000;--s-radius:0px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-word">
+        <span class="cv-number">242</span>
+        <span class="cv-corner" style="background:#cc0000"></span>
+        <span class="cv-wordmark" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">CNN</span>
+        <span class="cv-wordmark-line"></span>
+        <span class="cv-foot"><span>Media &amp; Consumer Tech</span><span>Light</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>CNN</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">News network. CNN red, white pages, breaking-news bands, dense headlines.</p>
+      <div class="card-meta">
+        <span>Media &amp; Consumer Tech</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/discord/" data-category="media-and-consumer-tech" data-mode="dark" data-search="discord chat for communities. dark blurple shell, stacked surfaces, playful blurple cta. media &amp; consumer tech discord gg sans gg sans gg sans gg sans gg sans gg sans gg sans gg sans gg sans gg sans gg sans gg sans primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#313338;--s-ink:#f2f3f5;--s-primary:#5865f2;--s-on-primary:#ffffff;--s-surface:#2b2d31;--s-line:#3f4147;--s-muted:#fbfcfc;--s-aa:#717cf4;--s-accent:#fbbf24;--s-radius:8px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-glyph">
+        <span class="cv-number">243</span>
+        <span class="cv-mode">Dark</span>
+        <span class="cv-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span>
+        <span class="cv-glyph-foot"><span>gg sans</span><span>56px</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Discord</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Chat for communities. Dark blurple shell, stacked surfaces, playful blurple CTA.</p>
+      <div class="card-meta">
+        <span>Media &amp; Consumer Tech</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+      </div>
+    </section>
+  </div></main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-lead">
+        <div class="footer-brand">
+          <span class="brand-mark brand-mark-lg"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+          <p class="footer-wordmark">design-md<span>.</span>online<br><em>index</em></p>
+          <p class="footer-blurb">A field guide to design systems, written for humans and their agents.</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <p class="footer-heading">Library</p>
+            <a href="/#collection">All systems</a>
+            <a href="/#categories">Categories</a>
+            <a href="/#how">How it works</a>
+            <a href="/about/">About the index</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">Categories</p>
+            <a href="/category/ai-and-llm-platforms/">AI &amp; LLM Platforms</a><a href="/category/developer-tools-and-ides/">Developer Tools &amp; IDEs</a><a href="/category/backend-database-and-devops/">Backend, Database &amp; DevOps</a><a href="/category/productivity-and-saas/">Productivity &amp; SaaS</a><a href="/category/design-and-creative-tools/">Design &amp; Creative Tools</a><a href="/category/fintech-and-crypto/">Fintech &amp; Crypto</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">For agents</p>
+            <a href="/llms.txt">llms.txt</a>
+            <a href="/data/systems.json">systems.json</a>
+            <a href="/sitemap.xml">sitemap.xml</a>
+            <a href="/design/stripe/DESIGN.md" download>Example DESIGN.md</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>An independent, open-source index of the awesome-design-md collection.</p>
+        <p>Brand names and design languages belong to their owners. Built for study, not imitation.</p>
+      </div>
+    </div>
+  </footer><div class="toast" role="status" aria-live="polite" data-toast></div><script src="/assets/app.js" defer></script></body></html>

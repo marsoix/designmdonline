@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="en" data-theme="light" class="is-detail">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Airbnb Design System &amp; DESIGN.md — design-md.online</title>
+  <meta name="description" content="Travel marketplace. Warm coral accent, photography-driven, rounded UI. 23 colors, the type ramp and components. Copy or download the DESIGN.md.">
+  <link rel="canonical" href="https://design-md.online/design/airbnb/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#f4efe4">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="design-md.online">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Airbnb Design System &amp; DESIGN.md — design-md.online">
+  <meta property="og:description" content="Travel marketplace. Warm coral accent, photography-driven, rounded UI. 23 colors, the type ramp and components. Copy or download the DESIGN.md.">
+  <meta property="og:url" content="https://design-md.online/design/airbnb/">
+  <meta property="og:image" content="https://design-md.online/assets/og.png">
+  <meta property="og:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Airbnb Design System &amp; DESIGN.md — design-md.online">
+  <meta name="twitter:description" content="Travel marketplace. Warm coral accent, photography-driven, rounded UI. 23 colors, the type ramp and components. Copy or download the DESIGN.md.">
+  <meta name="twitter:image" content="https://design-md.online/assets/og.png">
+  <meta name="twitter:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareSourceCode","@id":"https://design-md.online/design/airbnb/#design-md","name":"Airbnb DESIGN.md","description":"Travel marketplace. Warm coral accent, photography-driven, rounded UI","url":"https://design-md.online/design/airbnb/","codeSampleType":"text/markdown","programmingLanguage":"Markdown","about":{"@type":"Thing","name":"E-commerce & Retail"},"isPartOf":{"@id":"https://design-md.online/#website"},"publisher":{"@type":"Organization","name":"design-md.online","url":"https://design-md.online/"},"encoding":{"@type":"MediaObject","contentUrl":"https://design-md.online/design/airbnb/DESIGN.md","encodingFormat":"text/markdown"},"keywords":"Airbnb, design system, DESIGN.md, E-commerce & Retail, Airbnb Cereal VF, Airbnb Cereal VF"},{"@type":"BreadcrumbList","@id":"https://design-md.online/design/airbnb/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Index","item":"https://design-md.online/"},{"@type":"ListItem","position":2,"name":"E-commerce & Retail","item":"https://design-md.online/category/e-commerce-and-retail/"},{"@type":"ListItem","position":3,"name":"Airbnb","item":"https://design-md.online/design/airbnb/"}]}]}</script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("adm-theme");
+        var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.dataset.theme = theme;
+      } catch (error) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+        <span class="brand-type">design-md<span class="brand-dot">.</span>online</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/#collection">Library</a><a href="/#how">How it works</a><a href="/about/">About</a>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-sun"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg></span>
+          <span class="theme-moon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg></span>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="menu-open"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+          <span class="menu-close"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </header><main id="main">
+  <div class="detail container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Index</a><span>/</span>
+      <a href="/category/e-commerce-and-retail/">E-commerce &amp; Retail</a><span>/</span>
+      <span aria-current="page">Airbnb</span>
+    </nav>
+
+    <header class="detail-head">
+      <div class="detail-kicker">
+        <a class="kicker-category" href="/category/e-commerce-and-retail/">E-commerce &amp; Retail</a>
+        <span class="kicker-dot"></span>
+        <span>Light theme</span>
+        <span class="kicker-dot"></span>
+        <span>No. 215 / 334</span>
+      </div>
+      <div class="detail-head-grid">
+        <div class="detail-title">
+          <h1>Airbnb</h1>
+          <p class="detail-tagline">Travel marketplace. Warm coral accent, photography-driven, rounded UI</p>
+          <div class="detail-badges">
+            <span class="badge"><i class="badge-swatch" style="background:#ffffff;border-color:#dddddd"></i>#ffffff</span>
+            <span class="badge"><i class="badge-swatch" style="background:#ff385c;border-color:transparent"></i>#ff385c</span>
+            <span class="badge">23 colors</span>
+            <span class="badge">18 type styles</span>
+            <span class="badge">14px radius</span>
+          </div>
+        </div>
+        <aside class="use-card">
+          <p class="aside-label">Use this system</p>
+          <div class="action-list">
+            <button class="action-btn action-btn-primary" type="button" data-copy-url="/design/airbnb/DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy DESIGN.md</button>
+            <a class="action-btn" href="/design/airbnb/DESIGN.md" download="airbnb-DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></svg> Download file</a>
+            <a class="action-btn" href="#document"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Zm0 0v5h5"/></svg> Read the document</a>
+          </div>
+          <p class="action-note">Drop it in your project root, then tell your agent to read it before writing UI.</p>
+        </aside>
+      </div>
+    </header>
+
+    <nav class="identity-nav" aria-label="Jump to tokens">
+      <a href="#palette"><span>Palette</span><b>23 colors</b></a>
+      <a href="#typography"><span>Typography</span><b>18 styles</b></a>
+      <a href="#shape"><span>Shape &amp; space</span><b>14px radius</b></a>
+      <a href="#document"><span>DESIGN.md</span><b>Copy · Download</b></a>
+    </nav>
+
+    <section class="specimen-section" aria-label="Live specimen">
+      
+  <div class="specimen-stage">
+    <div class="specimen-browser">
+      <div class="demo-chrome">
+        <span class="demo-traffic"><i></i><i></i><i></i></span>
+        <span class="demo-url"><span class="demo-lock"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Zm0 0v5h5"/></svg></span>airbnb<b>/design</b></span>
+        <span class="demo-live"><i></i>Light theme</span>
+      </div>
+      <div class="specimen-body">
+        
+  <div class="mini mini-large" style="--s-canvas:#ffffff;--s-ink:#222222;--s-primary:#ff385c;--s-on-primary:#191919;--s-surface:#f2f2f2;--s-line:#dddddd;--s-muted:#050505;--s-aa:#f23557;--s-accent:#ffd1da;--s-radius:14px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+    <div class="mini-nav">
+      <span class="mini-brand"><span class="mini-logo">A</span><span class="mini-wordmark">Airbnb</span></span>
+      <span class="mini-links"><span>Product</span><span>Company</span><span>Pricing</span></span>
+      <span class="mini-pill">Get started</span>
+    </div>
+    <div class="mini-hero">
+      <div class="mini-copy">
+        <span class="mini-eyebrow">E-commerce &amp; Retail</span>
+        <div class="mini-title" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:28px;font-weight:700;line-height:1.43;letter-spacing:0">Built to be desired.</div>
+        <p class="mini-text">Travel marketplace. Warm coral accent, photography-driven, rounded UI</p>
+        <div class="mini-actions">
+          <span class="mini-btn mini-btn-solid">Start building</span>
+          <span class="mini-btn mini-btn-ghost">Documentation</span>
+        </div>
+      </div>
+      <div class="mini-specimen">
+        <div class="mini-specimen-top"><span>Type specimen</span><span>Display Xl</span></div>
+        <div class="mini-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</div>
+        <div class="mini-specimen-meta"><span>Airbnb Cereal VF</span><span>28px</span></div>
+        <div class="mini-swatch-row"><i style="background:#ff385c" title="Primary #ff385c"></i><i style="background:#e00b41" title="Primary Active #e00b41"></i><i style="background:#ffd1da" title="Primary Disabled #ffd1da"></i><i style="background:#c13515" title="Primary Error Text #c13515"></i><i style="background:#b32505" title="Primary Error Text Hover #b32505"></i></div>
+      </div>
+    </div>
+    <div class="mini-foot">
+      <span class="mini-foot-item"><i style="background:#ff385c"></i>#ff385c</span>
+      <span class="mini-foot-item">23 color tokens</span>
+      <span class="mini-foot-item">18 type styles</span>
+      <span class="mini-foot-item">14px radius</span>
+    </div>
+  </div>
+      </div>
+    </div>
+    <aside class="specimen-aside" style="--s-canvas:#ffffff;--s-ink:#222222;--s-primary:#ff385c;--s-on-primary:#191919;--s-surface:#f2f2f2;--s-line:#dddddd;--s-muted:#050505;--s-aa:#f23557;--s-accent:#ffd1da;--s-radius:14px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      <div class="aside-block">
+        <span class="aside-label">Core palette</span>
+        <div class="aside-palette">
+          
+            <span class="aside-swatch">
+              <i style="background:#ff385c"></i>
+              <span><b>Primary</b><code>#ff385c</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#e00b41"></i>
+              <span><b>Primary Active</b><code>#e00b41</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#ffd1da"></i>
+              <span><b>Primary Disabled</b><code>#ffd1da</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#c13515"></i>
+              <span><b>Primary Error Text</b><code>#c13515</code></span>
+            </span>
+            <span class="aside-swatch">
+              <i style="background:#b32505"></i>
+              <span><b>Primary Error Text Hover</b><code>#b32505</code></span>
+            </span>
+        </div>
+      </div>
+      <div class="aside-block">
+        <span class="aside-label">Display face</span>
+        <p class="aside-face" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Airbnb Cereal VF</p>
+        <p class="aside-note">28px · 700 weight</p>
+      </div>
+      <div class="aside-block">
+        <span class="aside-label">Shape</span>
+        <div class="aside-shape-row">
+          <span class="aside-shape" style="border-radius:14px"></span>
+          <span class="aside-note">14px base radius</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+    </section>
+
+    <section class="token-section" id="palette">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">01</span>
+      <p class="eyebrow">Color</p>
+    </div>
+    <h2>Palette <em>&amp; roles.</em></h2>
+    <p class="section-lead">23 tokens extracted from the file. Ratios shown against the light canvas.</p>
+  </div>
+      
+  <div class="swatch-grid">
+    
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ff385c;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">3.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Primary</span>
+            <code>#ff385c</code>
+            <span class="swatch-role">Brand · primary</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#e00b41;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">4.9:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Primary Active</span>
+            <code>#e00b41</code>
+            <span class="swatch-role">Brand · primary-active</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffd1da;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.4:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Primary Disabled</span>
+            <code>#ffd1da</code>
+            <span class="swatch-role">Brand · primary-disabled</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#c13515;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">5.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Primary Error Text</span>
+            <code>#c13515</code>
+            <span class="swatch-role">Semantic · primary-error-text</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#b32505;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">6.6:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Primary Error Text Hover</span>
+            <code>#b32505</code>
+            <span class="swatch-role">Semantic · primary-error-text-hover</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#460479;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">13.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Luxe</span>
+            <code>#460479</code>
+            <span class="swatch-role">Token · luxe</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#92174d;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">8.6:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Plus</span>
+            <code>#92174d</code>
+            <span class="swatch-role">Token · plus</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#222222;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">15.9:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Ink</span>
+            <code>#222222</code>
+            <span class="swatch-role">Text · ink</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#3f3f3f;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">10.5:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Body</span>
+            <code>#3f3f3f</code>
+            <span class="swatch-role">Text · body</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#6a6a6a;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">5.4:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Muted</span>
+            <code>#6a6a6a</code>
+            <span class="swatch-role">Text · muted</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#929292;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">3.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Muted Soft</span>
+            <code>#929292</code>
+            <span class="swatch-role">Text · muted-soft</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#dddddd;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.4:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Hairline</span>
+            <code>#dddddd</code>
+            <span class="swatch-role">Border · hairline</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ebebeb;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.2:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Hairline Soft</span>
+            <code>#ebebeb</code>
+            <span class="swatch-role">Border · hairline-soft</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#c1c1c1;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.8:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Border Strong</span>
+            <code>#c1c1c1</code>
+            <span class="swatch-role">Border · border-strong</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffffff;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Canvas</span>
+            <code>#ffffff</code>
+            <span class="swatch-role">Surface · canvas</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#f7f7f7;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Surface Soft</span>
+            <code>#f7f7f7</code>
+            <span class="swatch-role">Surface · surface-soft</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffffff;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Surface Card</span>
+            <code>#ffffff</code>
+            <span class="swatch-role">Surface · surface-card</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#f2f2f2;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.1:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Surface Strong</span>
+            <code>#f2f2f2</code>
+            <span class="swatch-role">Surface · surface-strong</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffffff;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">On Primary</span>
+            <code>#ffffff</code>
+            <span class="swatch-role">Text · on-primary</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#ffffff;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">1.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">On Dark</span>
+            <code>#ffffff</code>
+            <span class="swatch-role">Token · on-dark</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#428bff;color:#000000">
+            <span>Aa</span>
+            <span class="swatch-ratio">3.3:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Legal Link</span>
+            <code>#428bff</code>
+            <span class="swatch-role">Text · legal-link</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#222222;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">15.9:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Star Rating</span>
+            <code>#222222</code>
+            <span class="swatch-role">Token · star-rating</span>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-chip" style="background:#000000;color:#ffffff">
+            <span>Aa</span>
+            <span class="swatch-ratio">21.0:1</span>
+          </div>
+          <div class="swatch-meta">
+            <span class="swatch-name">Scrim</span>
+            <code>#000000</code>
+            <span class="swatch-role">Token · scrim</span>
+          </div>
+        </div>
+  </div>
+    </section>
+
+    <section class="token-section" id="typography">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">02</span>
+      <p class="eyebrow">Typography</p>
+    </div>
+    <h2>The type <em>ramp.</em></h2>
+    <p class="section-lead">Families, sizes, weights and tracking exactly as specified. Local faces fall back to the closest system stack.</p>
+  </div>
+      
+  <div class="type-families">
+    <span class="type-family">Airbnb Cereal VF<em class="is-local">Local</em></span>
+  </div>
+  <div class="type-list">
+    
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Display Xl</span>
+            <span class="type-specs">Airbnb Cereal VF · 28px · 700 / 1.43 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:28px;font-weight:700;line-height:1.43;letter-spacing:0">Build something worth remembering.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Title Md</span>
+            <span class="type-specs">Airbnb Cereal VF · 16px · 600 / 1.25 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:16px;font-weight:600;line-height:1.25;letter-spacing:0">Clarity at every scale.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Body Md</span>
+            <span class="type-specs">Airbnb Cereal VF · 16px · 400 / 1.5 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:16px;font-weight:400;line-height:1.5;letter-spacing:0">The quick brown fox jumps over the lazy dog.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Caption</span>
+            <span class="type-specs">Airbnb Cereal VF · 14px · 500 / 1.29 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:14px;font-weight:500;line-height:1.29;letter-spacing:0">A small detail, considered.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Display Lg</span>
+            <span class="type-specs">Airbnb Cereal VF · 22px · 500 / 1.18 · -0.44px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:22px;font-weight:500;line-height:1.18;letter-spacing:-0.44px">Build something worth remembering.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Display Md</span>
+            <span class="type-specs">Airbnb Cereal VF · 21px · 700 / 1.43 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:21px;font-weight:700;line-height:1.43;letter-spacing:0">Build something worth remembering.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Display Sm</span>
+            <span class="type-specs">Airbnb Cereal VF · 20px · 600 / 1.20 · -0.18px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:20px;font-weight:600;line-height:1.20;letter-spacing:-0.18px">Build something worth remembering.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Title Sm</span>
+            <span class="type-specs">Airbnb Cereal VF · 16px · 500 / 1.25 · 0</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:16px;font-weight:500;line-height:1.25;letter-spacing:0">Clarity at every scale.</p>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-role">Rating Display</span>
+            <span class="type-specs">Airbnb Cereal VF · 64px · 700 / 1.1 · -1px</span>
+          </div>
+          <p class="type-sample" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;font-size:60px;font-weight:700;line-height:1.1;letter-spacing:-1px">Build something worth remembering.</p>
+        </div>
+  </div>
+    </section>
+
+    <section class="token-section" id="shape">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">03</span>
+      <p class="eyebrow">Shape &amp; space</p>
+    </div>
+    <h2>Radii <em>&amp; rhythm.</em></h2>
+    <p class="section-lead">The geometry and spacing scale that give the system its physical feel.</p>
+  </div>
+      <div class="shape-grid">
+        <div class="shape-block">
+          <h3 class="mini-heading">Corner radii</h3>
+          
+  <div class="radius-grid">
+    
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:0px"></span>
+        <span class="radius-meta"><b>None</b><code>0px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:4px"></span>
+        <span class="radius-meta"><b>Xs</b><code>4px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:8px"></span>
+        <span class="radius-meta"><b>Sm</b><code>8px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:14px"></span>
+        <span class="radius-meta"><b>Md</b><code>14px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:20px"></span>
+        <span class="radius-meta"><b>Lg</b><code>20px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:32px"></span>
+        <span class="radius-meta"><b>Xl</b><code>32px</code></span>
+      </div>
+      <div class="radius-item">
+        <span class="radius-box" style="border-radius:9999px"></span>
+        <span class="radius-meta"><b>Full</b><code>9999px</code></span>
+      </div>
+  </div>
+        </div>
+        <div class="shape-block">
+          <h3 class="mini-heading">Spacing scale</h3>
+          
+  <div class="spacing-list">
+    
+      <div class="spacing-row">
+        <code class="spacing-value">2px</code>
+        <span class="spacing-bar"><i style="width:3.125%"></i></span>
+        <span class="spacing-name">Xxs</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">4px</code>
+        <span class="spacing-bar"><i style="width:6.25%"></i></span>
+        <span class="spacing-name">Xs</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">8px</code>
+        <span class="spacing-bar"><i style="width:12.5%"></i></span>
+        <span class="spacing-name">Sm</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">12px</code>
+        <span class="spacing-bar"><i style="width:18.75%"></i></span>
+        <span class="spacing-name">Md</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">16px</code>
+        <span class="spacing-bar"><i style="width:25%"></i></span>
+        <span class="spacing-name">Base</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">24px</code>
+        <span class="spacing-bar"><i style="width:37.5%"></i></span>
+        <span class="spacing-name">Lg</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">32px</code>
+        <span class="spacing-bar"><i style="width:50%"></i></span>
+        <span class="spacing-name">Xl</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">48px</code>
+        <span class="spacing-bar"><i style="width:75%"></i></span>
+        <span class="spacing-name">Xxl</span>
+      </div>
+      <div class="spacing-row">
+        <code class="spacing-value">64px</code>
+        <span class="spacing-bar"><i style="width:100%"></i></span>
+        <span class="spacing-name">Section</span>
+      </div>
+  </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="doc-block" id="document">
+      
+  <div class="section-heading">
+    <div class="section-heading-top">
+      <span class="section-index">04</span>
+      <p class="eyebrow">The source</p>
+    </div>
+    <h2>Read the <em>file.</em></h2>
+    <p class="section-lead">The complete DESIGN.md behind Airbnb, rendered for reading — or copy the raw Markdown for your agent.</p>
+  </div>
+      <div class="doc-toolbar">
+        <div class="doc-tabs" role="tablist" aria-label="Document view">
+          <button type="button" class="doc-tab is-active" role="tab" aria-selected="true" data-doc-tab="preview">Rendered</button>
+          <button type="button" class="doc-tab" role="tab" aria-selected="false" data-doc-tab="raw">Raw Markdown</button>
+          <button type="button" class="doc-tab" role="tab" aria-selected="false" data-doc-tab="prompt">Agent prompt</button>
+        </div>
+        <div class="doc-toolbar-actions">
+          <button class="copy-btn" type="button" data-copy-url="/design/airbnb/DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>Copy file</span></button>
+          <a class="copy-btn" href="/design/airbnb/DESIGN.md" download="airbnb-DESIGN.md"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></svg><span>Download</span></a>
+        </div>
+      </div>
+      <div class="doc-layout">
+        
+  <aside class="doc-toc">
+    <div class="toc-sticky">
+      <span class="aside-label">On this page</span>
+      <nav aria-label="Document contents">
+        <a href="#overview" data-toc-link class="toc-depth-2">Overview</a><a href="#colors" data-toc-link class="toc-depth-2">Colors</a><a href="#brand-accent" data-toc-link class="toc-depth-3">Brand &amp; Accent</a><a href="#surface" data-toc-link class="toc-depth-3">Surface</a><a href="#hairlines-borders" data-toc-link class="toc-depth-3">Hairlines &amp; Borders</a><a href="#text" data-toc-link class="toc-depth-3">Text</a><a href="#semantic" data-toc-link class="toc-depth-3">Semantic</a><a href="#scrim" data-toc-link class="toc-depth-3">Scrim</a><a href="#typography" data-toc-link class="toc-depth-2">Typography</a><a href="#font-family" data-toc-link class="toc-depth-3">Font Family</a><a href="#hierarchy" data-toc-link class="toc-depth-3">Hierarchy</a><a href="#principles" data-toc-link class="toc-depth-3">Principles</a><a href="#note-on-font-substitutes" data-toc-link class="toc-depth-3">Note on Font Substitutes</a><a href="#layout" data-toc-link class="toc-depth-2">Layout</a><a href="#spacing-system" data-toc-link class="toc-depth-3">Spacing System</a><a href="#grid-container" data-toc-link class="toc-depth-3">Grid &amp; Container</a><a href="#whitespace-philosophy" data-toc-link class="toc-depth-3">Whitespace Philosophy</a><a href="#elevation" data-toc-link class="toc-depth-2">Elevation</a><a href="#components" data-toc-link class="toc-depth-2">Components</a><a href="#buttons" data-toc-link class="toc-depth-3">Buttons</a><a href="#search-surface" data-toc-link class="toc-depth-3">Search Surface</a><a href="#top-navigation" data-toc-link class="toc-depth-3">Top Navigation</a><a href="#listing-cards" data-toc-link class="toc-depth-3">Listing Cards</a><a href="#listing-detail" data-toc-link class="toc-depth-3">Listing Detail</a><a href="#date-picker" data-toc-link class="toc-depth-3">Date Picker</a><a href="#forms" data-toc-link class="toc-depth-3">Forms</a><a href="#footer" data-toc-link class="toc-depth-3">Footer</a><a href="#responsive-behavior" data-toc-link class="toc-depth-2">Responsive Behavior</a><a href="#touch-targets" data-toc-link class="toc-depth-3">Touch Targets</a><a href="#collapsing-strategy" data-toc-link class="toc-depth-3">Collapsing Strategy</a><a href="#known-gaps" data-toc-link class="toc-depth-2">Known Gaps</a>
+      </nav>
+    </div>
+  </aside>
+        <div class="doc-main">
+          <div class="doc-pane is-active" data-doc-pane="preview">
+            <article class="prose"><h2 id="overview">Overview<a class="heading-anchor" href="#overview" aria-label="Link to Overview">#</a></h2>
+<p>Airbnb is the canonical example of a generous, photography-led consumer marketplace. The base canvas is <strong>pure white</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span> — #ffffff) with deep near-black ink (<span class="tok-inline"><span class="tok-inline-dot" style="background:#222222"></span><code>{colors.ink}</code></span> — #222222) for headlines and body, and a single voltage of <strong>Rausch</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#ff385c"></span><code>{colors.primary}</code></span> — #ff385c) carrying every primary CTA, the search-button orb, the heart save state, and inline brand links. There is no secondary brand color in mainline marketing — the <strong>Luxe purple</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#460479"></span><code>{colors.luxe}</code></span> — #460479) and <strong>Plus magenta</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#92174d"></span><code>{colors.plus}</code></span> — #92174d) tokens are sub-brand accents that only appear inside Airbnb Luxe / Plus contexts.</p>
+<p>Type runs <strong>Airbnb Cereal VF</strong> (a custom variable font Airbnb licenses), with <strong>Circular</strong> as the historic in-house fallback and a system stack underneath. Cereal sits at modest weights — display headlines render at 22–28px in weight 500–600, not the heavy 700+ weights that financial or enterprise systems lean on. The hero h1 (&quot;Inspiration for future getaways&quot;) on the homepage is just 28px / 700, which would feel small on a typical SaaS page; here it works because the layout leans on photography (city collage, property cards) for visual weight rather than typographic muscle.</p>
+<p>The shape language is <strong>soft</strong>. Buttons are 8px radius (<code>{rounded.sm}</code>), property cards are ~14px (<code>{rounded.md}</code>), the search bar is fully pill-shaped (<code>{rounded.full}</code>), wishlist hearts and search orbs are circles (<code>{rounded.full}</code>), and category strip rounded corners run at 32px (<code>{rounded.xl}</code>). There is essentially no hard corner anywhere except the body grid itself — every interactive element is rounded.</p>
+<p><strong>Key Characteristics:</strong></p>
+<ul><li>Single accent color: <span class="tok-inline"><span class="tok-inline-dot" style="background:#ff385c"></span><code>{colors.primary}</code></span> (#ff385c — &quot;Rausch&quot;) carries every primary CTA, the search orb, the heart save state, and the brand wordmark. Used scarcely — most pages are 90% white + ink with one or two Rausch moments.</li><li>Custom variable type: <code>Airbnb Cereal VF</code>. Display weights sit at 500–700, body at 400. Modest weight is intentional — the system trusts photography for visual heft.</li><li>Three-product top nav: Homes, Experiences, Services — each with a hand-illustrated 32px icon and &quot;NEW&quot; badges (<code>{component.new-tag}</code>) on the two newer products. Active tab uses an underline rule (<code>{component.product-tab-active}</code>).</li><li>Pill-shaped global search bar: white surface, fully rounded (<code>{rounded.full}</code>), divided by 1px hairlines into Where / When / Who segments, terminated by a circular Rausch search orb (<code>{component.search-orb}</code>).</li><li>Property cards are photo-first: aspect-ratio rectangles with <code>{rounded.md}</code> corner clipping, swipeable image carousel, &quot;Guest favorite&quot; floating badge top-left, heart icon top-right, then 4–5 lines of meta beneath.</li><li>Editorial dropdowns (footer, language picker) are clean text columns over the white canvas — no card surface, no shadow.</li><li>The design system caps elevation at one shadow tier (<code>box-shadow: rgba(0,0,0,0.02) 0 0 0 1px, rgba(0,0,0,0.04) 0 2px 6px, rgba(0,0,0,0.1) 0 4px 8px</code>) — used on hover-floated cards and search/account dropdowns.</li><li>8px base spacing system, with major sections at <code>{spacing.section}</code> (64px) — generous but not airy enough to feel editorial-magazine; the marketplace density wants more cards per scroll.</li></ul>
+<h2 id="colors">Colors<a class="heading-anchor" href="#colors" aria-label="Link to Colors">#</a></h2>
+<h3 id="brand-accent">Brand &amp; Accent<a class="heading-anchor" href="#brand-accent" aria-label="Link to Brand &amp; Accent">#</a></h3>
+<ul><li><strong>Rausch</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#ff385c"></span><code>{colors.primary}</code></span> — #ff385c): The single brand color. Used for primary CTA backgrounds (Reserve, Continue), the search orb, the heart save state on property cards, and inline brand links. The most recognizable color in consumer travel.</li><li><strong>Rausch Active</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#e00b41"></span><code>{colors.primary-active}</code></span> — #e00b41): The press / pointer-down variant — slightly more saturated. Used on <code>{component.button-primary-active}</code>.</li><li><strong>Rausch Disabled</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#ffd1da"></span><code>{colors.primary-disabled}</code></span> — #ffd1da): A pale tint used on disabled CTAs.</li><li><strong>Luxe Purple</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#460479"></span><code>{colors.luxe}</code></span> — #460479): Sub-brand accent for Airbnb Luxe. Only appears inside Luxe-branded surfaces — never in mainline marketing.</li><li><strong>Plus Magenta</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#92174d"></span><code>{colors.plus}</code></span> — #92174d): Sub-brand accent for Airbnb Plus. Same scoping as Luxe — sub-product only.</li></ul>
+<h3 id="surface">Surface<a class="heading-anchor" href="#surface" aria-label="Link to Surface">#</a></h3>
+<ul><li><strong>Canvas</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.canvas}</code></span> — #ffffff): The default page floor for every public page. Airbnb does not have a dark mode on the public web.</li><li><strong>Surface Soft</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#f7f7f7"></span><code>{colors.surface-soft}</code></span> — #f7f7f7): The lightest fill — used on disabled fields, sub-nav hover backgrounds, and the inline search filter band.</li><li><strong>Surface Strong</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#f2f2f2"></span><code>{colors.surface-strong}</code></span> — #f2f2f2): Slightly heavier fill — circular icon-button surface (e.g., the breadcrumb back-arrow and listing toolbar buttons).</li></ul>
+<h3 id="hairlines-borders">Hairlines &amp; Borders<a class="heading-anchor" href="#hairlines-borders" aria-label="Link to Hairlines &amp; Borders">#</a></h3>
+<ul><li><strong>Hairline</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#dddddd"></span><code>{colors.hairline}</code></span> — #dddddd): The default 1px border tone — search bar dividers, table separators, footer column splitters, card 1px borders.</li><li><strong>Hairline Soft</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#ebebeb"></span><code>{colors.hairline-soft}</code></span> — #ebebeb): A lighter divider used on long-scrolling editorial body separators.</li><li><strong>Border Strong</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#c1c1c1"></span><code>{colors.border-strong}</code></span> — #c1c1c1): A heavier stroke used on disabled outline buttons and form input outlines after focus.</li></ul>
+<h3 id="text">Text<a class="heading-anchor" href="#text" aria-label="Link to Text">#</a></h3>
+<ul><li><strong>Ink</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#222222"></span><code>{colors.ink}</code></span> — #222222): The dominant text color on light surfaces. Display headlines, body paragraphs, primary nav links, and most inline link text. Never pure black.</li><li><strong>Body</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#3f3f3f"></span><code>{colors.body}</code></span> — #3f3f3f): A secondary running-text color used inside long-form review and amenity copy where ink would feel too heavy.</li><li><strong>Muted</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#6a6a6a"></span><code>{colors.muted}</code></span> — #6a6a6a): Sub-titles inside city link blocks (&quot;Cottage rentals&quot;, &quot;Villa rentals&quot;), inactive product-tab labels, footer category sub-labels, &quot;View all&quot; links.</li><li><strong>Muted Soft</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#929292"></span><code>{colors.muted-soft}</code></span> — #929292): Disabled link text. Used very sparingly.</li><li><strong>Star Rating</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#222222"></span><code>{colors.star-rating}</code></span> — #222222): The same ink token — Airbnb&#39;s star icon and &quot;4.81&quot; rating numbers all render in ink rather than a yellow/gold color, which is a deliberate brand choice (yellow stars feel cheap in travel context).</li><li><strong>On Primary</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#ffffff"></span><code>{colors.on-primary}</code></span> — #ffffff): White text on Rausch CTAs.</li></ul>
+<h3 id="semantic">Semantic<a class="heading-anchor" href="#semantic" aria-label="Link to Semantic">#</a></h3>
+<ul><li><strong>Error</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#c13515"></span><code>{colors.primary-error-text}</code></span> — #c13515): Inline error text for form validation. Distinct from Rausch — slightly darker, more saturated red.</li><li><strong>Error Hover</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#b32505"></span><code>{colors.primary-error-text-hover}</code></span> — #b32505): Darkens on link hover.</li><li><strong>Legal Link Blue</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#428bff"></span><code>{colors.legal-link}</code></span> — #428bff): Inline links inside legal copy (Privacy, Terms). Only used inside the legal sub-band.</li></ul>
+<h3 id="scrim">Scrim<a class="heading-anchor" href="#scrim" aria-label="Link to Scrim">#</a></h3>
+<ul><li><strong>Scrim</strong> (<span class="tok-inline"><span class="tok-inline-dot" style="background:#000000"></span><code>{colors.scrim}</code></span> — #000000 at 50% opacity): The global modal backdrop tone — date picker, login dialog, language picker. Stored as the base hex; opacity is applied at render time.</li></ul>
+<h2 id="typography">Typography<a class="heading-anchor" href="#typography" aria-label="Link to Typography">#</a></h2>
+<h3 id="font-family">Font Family<a class="heading-anchor" href="#font-family" aria-label="Link to Font Family">#</a></h3>
+<p>The system runs <strong>Airbnb Cereal VF</strong> for everything — display, body, navigation, captions, microcopy. Fallbacks walk <code>Circular, -apple-system, system-ui, Roboto, &quot;Helvetica Neue&quot;, sans-serif</code>. <strong>Circular</strong> is the historic in-house typeface still kept as the first non-variable fallback; system stacks back it up.</p>
+<p>There is no separate display family. The variable font carries the entire scale.</p>
+<h3 id="hierarchy">Hierarchy<a class="heading-anchor" href="#hierarchy" aria-label="Link to Hierarchy">#</a></h3>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Token</th><th style="text-align:left">Size</th><th style="text-align:left">Weight</th><th style="text-align:left">Line Height</th><th style="text-align:left">Letter Spacing</th><th style="text-align:left">Use</th></tr></thead><tbody><tr><td style="text-align:left"><code>{typography.rating-display}</code></td><td style="text-align:left">64px</td><td style="text-align:left">700</td><td style="text-align:left">1.1</td><td style="text-align:left">-1px</td><td style="text-align:left">Listing detail rating display (&quot;4.81&quot;)</td></tr><tr><td style="text-align:left"><code>{typography.display-xl}</code></td><td style="text-align:left">28px</td><td style="text-align:left">700</td><td style="text-align:left">1.43</td><td style="text-align:left">0</td><td style="text-align:left">Homepage h1 (&quot;Inspiration for future getaways&quot;)</td></tr><tr><td style="text-align:left"><code>{typography.display-lg}</code></td><td style="text-align:left">22px</td><td style="text-align:left">500</td><td style="text-align:left">1.18</td><td style="text-align:left">-0.44px</td><td style="text-align:left">Listing detail h1 (&quot;Close to Fethiye Aliyah Bali Beach…&quot;)</td></tr><tr><td style="text-align:left"><code>{typography.display-md}</code></td><td style="text-align:left">21px</td><td style="text-align:left">700</td><td style="text-align:left">1.43</td><td style="text-align:left">0</td><td style="text-align:left">Section heads inside listing detail (&quot;What this place offers&quot;)</td></tr><tr><td style="text-align:left"><code>{typography.display-sm}</code></td><td style="text-align:left">20px</td><td style="text-align:left">600</td><td style="text-align:left">1.20</td><td style="text-align:left">-0.18px</td><td style="text-align:left">Sub-section titles (&quot;Things to know&quot;)</td></tr><tr><td style="text-align:left"><code>{typography.title-md}</code></td><td style="text-align:left">16px</td><td style="text-align:left">600</td><td style="text-align:left">1.25</td><td style="text-align:left">0</td><td style="text-align:left">City link block titles (&quot;Wilmington&quot;, &quot;Athens&quot;)</td></tr><tr><td style="text-align:left"><code>{typography.title-sm}</code></td><td style="text-align:left">16px</td><td style="text-align:left">500</td><td style="text-align:left">1.25</td><td style="text-align:left">0</td><td style="text-align:left">Footer column heads (&quot;Support&quot;, &quot;Hosting&quot;, &quot;Airbnb&quot;)</td></tr><tr><td style="text-align:left"><code>{typography.body-md}</code></td><td style="text-align:left">16px</td><td style="text-align:left">400</td><td style="text-align:left">1.5</td><td style="text-align:left">0</td><td style="text-align:left">Default running-text inside listing copy</td></tr><tr><td style="text-align:left"><code>{typography.body-sm}</code></td><td style="text-align:left">14px</td><td style="text-align:left">400</td><td style="text-align:left">1.43</td><td style="text-align:left">0</td><td style="text-align:left">Card meta lines, dates, prices, distance text</td></tr><tr><td style="text-align:left"><code>{typography.caption}</code></td><td style="text-align:left">14px</td><td style="text-align:left">500</td><td style="text-align:left">1.29</td><td style="text-align:left">0</td><td style="text-align:left">Search field segment labels (&quot;Where&quot;, &quot;When&quot;, &quot;Who&quot;)</td></tr><tr><td style="text-align:left"><code>{typography.caption-sm}</code></td><td style="text-align:left">13px</td><td style="text-align:left">400</td><td style="text-align:left">1.23</td><td style="text-align:left">0</td><td style="text-align:left">Footer legal line (&quot;© 2026 Airbnb, Inc.&quot;)</td></tr><tr><td style="text-align:left"><code>{typography.badge}</code></td><td style="text-align:left">11px</td><td style="text-align:left">600</td><td style="text-align:left">1.18</td><td style="text-align:left">0</td><td style="text-align:left">&quot;Guest favorite&quot; floating badge text</td></tr><tr><td style="text-align:left"><code>{typography.micro-label}</code></td><td style="text-align:left">12px</td><td style="text-align:left">700</td><td style="text-align:left">1.33</td><td style="text-align:left">0</td><td style="text-align:left">Card amenity micro-labels (&quot;Inline 6&quot;)</td></tr><tr><td style="text-align:left"><code>{typography.uppercase-tag}</code></td><td style="text-align:left">8px</td><td style="text-align:left">700</td><td style="text-align:left">1.25</td><td style="text-align:left">0.32px (uppercase)</td><td style="text-align:left">&quot;NEW&quot; badge on product nav tabs</td></tr><tr><td style="text-align:left"><code>{typography.button-md}</code></td><td style="text-align:left">16px</td><td style="text-align:left">500</td><td style="text-align:left">1.25</td><td style="text-align:left">0</td><td style="text-align:left">Primary CTA button labels</td></tr><tr><td style="text-align:left"><code>{typography.button-sm}</code></td><td style="text-align:left">14px</td><td style="text-align:left">500</td><td style="text-align:left">1.29</td><td style="text-align:left">0</td><td style="text-align:left">Pill button labels (category strip)</td></tr><tr><td style="text-align:left"><code>{typography.link}</code></td><td style="text-align:left">14px</td><td style="text-align:left">400</td><td style="text-align:left">1.43</td><td style="text-align:left">0</td><td style="text-align:left">Inline body links</td></tr><tr><td style="text-align:left"><code>{typography.nav-link}</code></td><td style="text-align:left">16px</td><td style="text-align:left">600</td><td style="text-align:left">1.25</td><td style="text-align:left">0</td><td style="text-align:left">Top product-nav labels (Homes, Experiences, Services)</td></tr></tbody></table></div>
+<h3 id="principles">Principles<a class="heading-anchor" href="#principles" aria-label="Link to Principles">#</a></h3>
+<p>Display weights stay modest. The homepage h1 at 28px / 700 is deliberately small — it tucks under the search bar so photography and the city-link grid carry visual hierarchy. The listing-detail h1 at 22px / 500 is even quieter; the listing photo banner does the work above it.</p>
+<p>The single typographically loud moment in the entire system is the <strong>rating display</strong> (<code>{typography.rating-display}</code> — 64px / 700) on listing pages. That is the only place the system trusts type alone to carry hierarchy — rating numbers are a peak trust signal, so they get the loudest treatment.</p>
+<h3 id="note-on-font-substitutes">Note on Font Substitutes<a class="heading-anchor" href="#note-on-font-substitutes" aria-label="Link to Note on Font Substitutes">#</a></h3>
+<p>If Airbnb Cereal VF and Circular are unavailable, <strong>Inter</strong> is the closest open-source substitute. Adjust display headlines down by ~2% in line-height to match Cereal&#39;s slightly tighter cap height; otherwise the proportions transfer cleanly.</p>
+<h2 id="layout">Layout<a class="heading-anchor" href="#layout" aria-label="Link to Layout">#</a></h2>
+<h3 id="spacing-system">Spacing System<a class="heading-anchor" href="#spacing-system" aria-label="Link to Spacing System">#</a></h3>
+<ul><li><strong>Base unit:</strong> 4px (with 2px micro-step).</li><li><strong>Tokens:</strong> <code>{spacing.xxs}</code> 2px · <code>{spacing.xs}</code> 4px · <code>{spacing.sm}</code> 8px · <code>{spacing.md}</code> 12px · <code>{spacing.base}</code> 16px · <code>{spacing.lg}</code> 24px · <code>{spacing.xl}</code> 32px · <code>{spacing.xxl}</code> 48px · <code>{spacing.section}</code> 64px.</li><li><strong>Section padding (vertical):</strong> <code>{spacing.section}</code> (64px) for major page bands; tighter than typical SaaS marketing (80–96px) because marketplace pages need higher card density per scroll.</li><li><strong>Card internal padding:</strong> <code>{spacing.lg}</code> (24px) for <code>{component.host-card}</code> and <code>{component.reservation-card}</code>; <code>{spacing.base}</code> (16px) for property-card meta block; <code>{spacing.sm}</code> (8px) for caption / date-row gutters.</li><li><strong>Gutters:</strong> <code>{spacing.base}</code> (16px) between cards in the homepage city grid; <code>{spacing.lg}</code> (24px) inside footer column gutters; <code>{spacing.xs}</code> (4px) on dense category-strip dividers.</li></ul>
+<h3 id="grid-container">Grid &amp; Container<a class="heading-anchor" href="#grid-container" aria-label="Link to Grid &amp; Container">#</a></h3>
+<ul><li><strong>Max content width:</strong> ~1280px centered on the homepage and editorial pages. Listing detail pages cap closer to 1080px to keep the photo banner and reservation rail readable.</li><li><strong>City link grid (homepage footer):</strong> 6-column grid at desktop with each cell housing a city name in <code>{typography.title-md}</code> and a category sub-label in <code>{typography.body-sm}</code> muted.</li><li><strong>Listing detail:</strong> 2-column with photo / amenity body on the left (~64% width) and a sticky reservation card (<code>{component.reservation-card}</code>) on the right (~32%).</li><li><strong>Footer:</strong> 3-column link list (Support / Hosting / Airbnb) at desktop, collapsing to 1-column on mobile.</li></ul>
+<h3 id="whitespace-philosophy">Whitespace Philosophy<a class="heading-anchor" href="#whitespace-philosophy" aria-label="Link to Whitespace Philosophy">#</a></h3>
+<p>The system gives editorial bands 64px of vertical breathing room but compresses card grids — property and city-link cards sit just 16px apart. The contrast is intentional: the page reads as &quot;open hero, dense marketplace below,&quot; reinforcing the marketplace nature without overwhelming the visitor at the fold.</p>
+<h2 id="elevation">Elevation<a class="heading-anchor" href="#elevation" aria-label="Link to Elevation">#</a></h2>
+<p>The system has essentially <strong>one shadow tier</strong> plus the flat baseline.</p>
+<ul><li><strong>Flat (no shadow):</strong> Body, hero, footer, all editorial bands — 95% of surfaces.</li><li><strong>Card hover float:</strong> <code>box-shadow: rgba(0, 0, 0, 0.02) 0 0 0 1px, rgba(0, 0, 0, 0.04) 0 2px 6px 0, rgba(0, 0, 0, 0.1) 0 4px 8px 0</code> — applied to property cards on pointer hover, the search bar at rest, and the dropdown menus (account menu, language picker, date picker). This is the single shadow definition in the entire system.</li><li><strong>Modal scrim:</strong> <span class="tok-inline"><span class="tok-inline-dot" style="background:#000000"></span><code>{colors.scrim}</code></span> rendered at 50% opacity — the global modal backdrop. Used on date pickers, login dialogs, language picker.</li></ul>
+<p>There are no progressive elevation tiers — the system either has the one shadow or none. Depth comes from photography, the white-on-white surface separation, and rounded-corner clipping rather than from layered shadows.</p>
+<h2 id="components">Components<a class="heading-anchor" href="#components" aria-label="Link to Components">#</a></h2>
+<h3 id="buttons">Buttons<a class="heading-anchor" href="#buttons" aria-label="Link to Buttons">#</a></h3>
+<p><strong><code>button-primary</code></strong> — Rausch fill, white text, 8px radius, 14×24px padding, 48px height, weight 500. The most common CTA across the system: &quot;Reserve&quot;, &quot;Continue&quot;, &quot;Search&quot;, account-flow primaries.</p>
+<p><strong><code>button-primary-active</code></strong> — The press state. Background flips to <span class="tok-inline"><span class="tok-inline-dot" style="background:#e00b41"></span><code>{colors.primary-active}</code></span>. No transform, no shadow change.</p>
+<p><strong><code>button-primary-disabled</code></strong> — Pale Rausch tint at #ffd1da with white text. Cursor not-allowed.</p>
+<p><strong><code>button-secondary</code></strong> — White fill with ink text and a 1px ink outline. 8px radius. Used for &quot;Save&quot;, &quot;Cancel&quot;, and inverse CTAs over Rausch surfaces.</p>
+<p><strong><code>button-tertiary-text</code></strong> — Plain ink text, no surface, no border. Underlined on hover. Used for &quot;Show more&quot; type links and modal close labels.</p>
+<p><strong><code>button-pill-rausch</code></strong> — A pill-shaped Rausch CTA used on featured cells (e.g., &quot;Become a host&quot; sub-CTA) — 9999px radius, 10×20px padding, 14px label.</p>
+<h3 id="search-surface">Search Surface<a class="heading-anchor" href="#search-surface" aria-label="Link to Search Surface">#</a></h3>
+<p><strong><code>search-bar-pill</code></strong> — The signature global search bar. White fill, 9999px radius, 64px height, 1px hairline 1px-shadow border. Internally divided by vertical hairline rules into <code>{component.search-field-segment}</code> cells (Where / When / Who). Each segment holds an uppercase caption label above a placeholder line in <code>{typography.caption}</code>.</p>
+<p><strong><code>search-orb</code></strong> — The circular Rausch orb terminating the right edge of the search bar. 48×48px, fully rounded, white magnifying-glass icon centered. The hottest single color moment on the homepage.</p>
+<h3 id="top-navigation">Top Navigation<a class="heading-anchor" href="#top-navigation" aria-label="Link to Top Navigation">#</a></h3>
+<p><strong><code>top-nav</code></strong> — White surface, 80px height, 1px bottom hairline. The Airbnb wordmark sits flush left, the three product tabs (Homes / Experiences / Services) sit in the dead center, and account utilities (host link, language globe, account menu) sit flush right.</p>
+<p><strong><code>product-tab-active</code></strong> — Ink label in <code>{typography.nav-link}</code>, 32px hand-illustrated icon, 2px ink underline rule beneath the icon-label pair.</p>
+<p><strong><code>product-tab-inactive</code></strong> — Muted label, illustrated icon, no underline. Becomes active on click.</p>
+<p><strong><code>new-tag</code></strong> — A tiny rounded-pill badge (<code>{rounded.full}</code>) anchored top-right of an icon, carrying the uppercase &quot;NEW&quot; label in <code>{typography.uppercase-tag}</code> (8px / 700 with 0.32px tracking, uppercase). Used on Experiences and Services to signal recency.</p>
+<h3 id="listing-cards">Listing Cards<a class="heading-anchor" href="#listing-cards" aria-label="Link to Listing Cards">#</a></h3>
+<p><strong><code>property-card</code></strong> — A photo-first card. 1:1 aspect-ratio image with <code>{rounded.md}</code> corner clipping, image carousel dots overlay, &quot;Guest favorite&quot; floating badge top-left (<code>{component.guest-favorite-badge}</code>), and a heart icon top-right (<code>{component.icon-button-circle}</code> in default outlined state, Rausch-filled when saved). Beneath the image: 4–5 lines of meta — title (<code>{typography.title-md}</code>), distance / dates (<code>{typography.body-sm}</code> muted), and price (&quot;$X night&quot;) right-aligned.</p>
+<p><strong><code>property-card-photo</code></strong> — The photo plate itself, separated as a token because some surfaces (wishlist, search results) reuse just the photo without the meta block.</p>
+<p><strong><code>experience-card</code></strong> — A taller-aspect card (4:5) for experience listings. Same <code>{rounded.md}</code> clipping, floating &quot;NEW&quot; badge top-left, heart top-right, and a single-line title beneath.</p>
+<p><strong><code>guest-favorite-badge</code></strong> — White rounded pill (<code>{rounded.full}</code>) at 11px / 600 weight. Sits over the photo with the system&#39;s only shadow tier applied for elevation.</p>
+<h3 id="listing-detail">Listing Detail<a class="heading-anchor" href="#listing-detail" aria-label="Link to Listing Detail">#</a></h3>
+<p><strong><code>rating-display-card</code></strong> — The signature listing-detail moment. A 64px / 700 rating number (&quot;4.81&quot;) flanked left and right by tiny laurel-wreath SVG ornaments. Beneath the rating: &quot;Guest favorite&quot; tagline and a row of ink stat columns. The largest typographic weight in the whole system.</p>
+<p><strong><code>amenity-row</code></strong> — A 1-column list of amenity icons + ink labels in <code>{typography.body-md}</code>. 12px row padding, no border between rows; section is closed by a 1px hairline divider above and below.</p>
+<p><strong><code>reviews-card</code></strong> — A 2-column grid of review excerpts. Each column holds an author row (avatar, name, date) above a 3-line excerpt with &quot;Show more&quot; tertiary link.</p>
+<p><strong><code>host-card</code></strong> — A white card with <code>{rounded.md}</code> rounding and 24px padding holding a host avatar, name, &quot;Superhost&quot; badge, response-rate stat, and a &quot;Contact host&quot; <code>{component.button-secondary}</code>.</p>
+<p><strong><code>reservation-card</code></strong> — The sticky right-rail card on listing detail pages. White surface, <code>{rounded.md}</code> rounding, 1px hairline border, 1px shadow tier elevation, 24px padding. Contains: nightly price (<code>{typography.display-md}</code> ink), date-range selector, guest-count stepper, &quot;Reserve&quot; primary CTA full-width, and a fee breakdown stack beneath in <code>{typography.body-sm}</code>.</p>
+<h3 id="date-picker">Date Picker<a class="heading-anchor" href="#date-picker" aria-label="Link to Date Picker">#</a></h3>
+<p><strong><code>date-picker-day</code></strong> — A 40×40px circular cell carrying the day number in <code>{typography.body-sm}</code>. Default state is transparent fill, ink text.</p>
+<p><strong><code>date-picker-day-selected</code></strong> — Ink fill, white text, full circle (<code>{rounded.full}</code>). Range states between two selected days carry a <span class="tok-inline"><span class="tok-inline-dot" style="background:#f7f7f7"></span><code>{colors.surface-soft}</code></span> lozenge background that connects them.</p>
+<h3 id="forms">Forms<a class="heading-anchor" href="#forms" aria-label="Link to Forms">#</a></h3>
+<p><strong><code>text-input</code></strong> — White surface, 1px hairline outline, <code>{rounded.sm}</code> 8px radius, 56px height, 14×12px padding. Stacked label above (in <code>{typography.caption}</code> muted), placeholder text in <code>{typography.body-md}</code> muted. On focus, the border thickens to 2px ink and the border color flips to <span class="tok-inline"><span class="tok-inline-dot" style="background:#222222"></span><code>{colors.ink}</code></span> — no glow, no ring.</p>
+<h3 id="footer">Footer<a class="heading-anchor" href="#footer" aria-label="Link to Footer">#</a></h3>
+<p><strong><code>footer-light</code></strong> — White surface (matches the page canvas — Airbnb has no contrast footer), 48×80px padding. Three columns of link blocks (Support / Hosting / Airbnb), separated by generous 24px gutters. Each column heads with a <code>{typography.title-sm}</code> ink label and stacks <code>{component.footer-link}</code> rows in <code>{typography.body-sm}</code> ink.</p>
+<p><strong><code>legal-band</code></strong> — A bottom strip beneath the footer columns carrying the copyright line, language picker (globe icon + &quot;English (US)&quot; link), currency picker, and social icons (Facebook, X, Instagram). All text in muted <span class="tok-inline"><span class="tok-inline-dot" style="background:#6a6a6a"></span><code>{colors.muted}</code></span> at <code>{typography.caption-sm}</code>.</p>
+<h2 id="responsive-behavior">Responsive Behavior<a class="heading-anchor" href="#responsive-behavior" aria-label="Link to Responsive Behavior">#</a></h2>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Name</th><th style="text-align:left">Width</th><th style="text-align:left">Key Changes</th></tr></thead><tbody><tr><td style="text-align:left">Mobile</td><td style="text-align:left">&lt; 744px</td><td style="text-align:left">Top nav collapses to logo + hamburger; product tabs hide behind a sheet; search bar collapses to a single tappable pill; property cards stack 1-up; city grid 1-column; listing detail collapses reservation card to a sticky bottom bar.</td></tr><tr><td style="text-align:left">Tablet</td><td style="text-align:left">744–1128px</td><td style="text-align:left">Top nav keeps product tabs but search bar narrows; property cards 2-up; city grid 2–3 column; reservation card stays sticky right-rail at narrower width.</td></tr><tr><td style="text-align:left">Desktop</td><td style="text-align:left">1128–1440px</td><td style="text-align:left">Full top nav with three product tabs centered; search bar at full pill width with all 3 segments visible; property cards 4-up; city grid 6-column; listing detail 2-column with reservation rail.</td></tr><tr><td style="text-align:left">Wide</td><td style="text-align:left">&gt; 1440px</td><td style="text-align:left">Content width caps at 1440px on listing/search pages and ~1280px on editorial; gutters absorb the rest.</td></tr></tbody></table></div>
+<h3 id="touch-targets">Touch Targets<a class="heading-anchor" href="#touch-targets" aria-label="Link to Touch Targets">#</a></h3>
+<ul><li>Primary CTAs at minimum 48×48px (above WCAG AAA).</li><li>Search orb is 48×48px circular — the most-tapped element on the page.</li><li>Heart save button is 32×32px circular — borderline for AAA but compensated by a generous 12px padding inside the photo card.</li><li>Date-picker day cells are 40×40px circular.</li></ul>
+<h3 id="collapsing-strategy">Collapsing Strategy<a class="heading-anchor" href="#collapsing-strategy" aria-label="Link to Collapsing Strategy">#</a></h3>
+<ul><li>Top product tabs collapse into a hamburger sheet below 744px.</li><li>Search bar&#39;s 3 segments collapse into a single-tap entry that opens a full-screen search overlay on mobile.</li><li>Property and city-link grids drop column counts cleanly at each breakpoint — never reflow rows; always reduce columns.</li><li>Reservation card on listing detail switches from sticky right-rail to a sticky bottom bar on mobile, carrying just the &quot;Reserve&quot; CTA + nightly price summary.</li></ul>
+<h2 id="known-gaps">Known Gaps<a class="heading-anchor" href="#known-gaps" aria-label="Link to Known Gaps">#</a></h2>
+<ul><li><strong>Hover state colors:</strong> intentionally not documented per the global no-hover policy — Airbnb&#39;s actual <code>:hover</code> styling for property cards is a subtle elevation lift, but precise extraction is unreliable.</li><li><strong>Loading states / skeleton screens:</strong> not visible on the extracted surfaces.</li><li><strong>Map view styling:</strong> the search-results map uses Mapbox-tinted tiles with custom Rausch markers; not captured here.</li><li><strong>Form input error states:</strong> error text color (<span class="tok-inline"><span class="tok-inline-dot" style="background:#c13515"></span><code>{colors.primary-error-text}</code></span>) is documented, but the full input outline + helper-text combination on validation failure was not visible in the captured surfaces.</li><li><strong>Sub-brand palettes:</strong> Luxe (<span class="tok-inline"><span class="tok-inline-dot" style="background:#460479"></span><code>{colors.luxe}</code></span>) and Plus (<span class="tok-inline"><span class="tok-inline-dot" style="background:#92174d"></span><code>{colors.plus}</code></span>) are documented as tokens, but their full sub-system (typography overrides, surface treatment) lives on separate sub-domains and is not captured here.</li></ul></article>
+          </div>
+          <div class="doc-pane" data-doc-pane="raw" hidden>
+            <pre class="doc-raw" data-doc-raw data-raw-url="/design/airbnb/DESIGN.md">Loading DESIGN.md…</pre>
+          </div>
+          <div class="doc-pane" data-doc-pane="prompt" hidden>
+            <div class="prompt-pane">
+              <p class="prompt-pane-lead">Paste this into your coding agent after dropping the file into your project.</p>
+              <pre data-prompt-text>Read DESIGN.md at the project root before writing any UI.
+
+Design system: Airbnb (E-commerce &amp; Retail, light theme).
+Treat the file as the source of truth for:
+- colors and their roles
+- typography: families, sizes, weights, line heights and tracking
+- spacing, radii and elevation
+- component states, motion and voice
+
+Do not invent tokens, fonts or spacing values outside the file. If a rule is ambiguous, choose the most restrained interpretation and note the decision.
+
+Now build the screen I describe below.</pre>
+              <button class="button button-primary button-sm" type="button" data-copy-target="[data-prompt-text]"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy prompt</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="prevnext" aria-label="Browse systems">
+      <a class="prevnext-link prevnext-prev" href="/design/adidas/"><span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg> Previous</span><b>Adidas</b><em>E-commerce &amp; Retail</em></a>
+      <a class="prevnext-link prevnext-next" href="/design/aliexpress/"><span>Next <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span><b>AliExpress</b><em>E-commerce &amp; Retail</em></a>
+    </nav>
+
+    
+    <section class="related">
+      <div class="section-heading related-head">
+        <div class="section-heading-top">
+          <p class="eyebrow">More in E-commerce &amp; Retail</p>
+          <a class="text-link" href="/category/e-commerce-and-retail/">All 24 systems <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+        <h2>Keep <em>looking.</em></h2>
+      </div>
+      <div class="card-grid card-grid-related">
+        
+  <a class="system-card" href="/design/adidas/" data-category="e-commerce-and-retail" data-mode="light" data-search="adidas sportswear. black-and-white editorial, bold display type, product-first photography, three stripes. e-commerce &amp; retail adidas helvetica neue helvetica neue helvetica neue helvetica neue helvetica neue helvetica neue helvetica neue helvetica neue helvetica neue helvetica neue helvetica neue helvetica neue primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#000000;--s-primary:#000000;--s-on-primary:#ffffff;--s-surface:#f5f5f5;--s-line:#e5e5e5;--s-muted:#050505;--s-aa:#000000;--s-accent:#b45309;--s-radius:0px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-word">
+        <span class="cv-number">214</span>
+        <span class="cv-corner" style="background:#000000"></span>
+        <span class="cv-wordmark" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Adidas</span>
+        <span class="cv-wordmark-line"></span>
+        <span class="cv-foot"><span>E-commerce &amp; Retail</span><span>Light</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Adidas</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Sportswear. Black-and-white editorial, bold display type, product-first photography, three stripes.</p>
+      <div class="card-meta">
+        <span>E-commerce &amp; Retail</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/aliexpress/" data-category="e-commerce-and-retail" data-mode="light" data-search="aliexpress global marketplace. aliexpress red, dense listings, discount-first, utility chrome. e-commerce &amp; retail aliexpress arial arial arial arial arial arial arial arial arial arial arial arial primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#1b1b1b;--s-primary:#e62e04;--s-on-primary:#000000;--s-surface:#fff7f5;--s-line:#f2e3df;--s-muted:#050505;--s-aa:#e62e04;--s-accent:#bd2603;--s-radius:8px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-glyph">
+        <span class="cv-number">216</span>
+        <span class="cv-mode">Light</span>
+        <span class="cv-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span>
+        <span class="cv-glyph-foot"><span>Arial</span><span>56px</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>AliExpress</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Global marketplace. AliExpress red, dense listings, discount-first, utility chrome.</p>
+      <div class="card-meta">
+        <span>E-commerce &amp; Retail</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/amazon/" data-category="e-commerce-and-retail" data-mode="light" data-search="amazon e-commerce giant. white shelves, squid ink, orange smile, dense utility chrome. e-commerce &amp; retail amazon amazon ember amazon ember amazon ember amazon ember amazon ember amazon ember amazon ember amazon ember amazon ember amazon ember amazon ember amazon ember primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#0f1111;--s-primary:#ff9900;--s-on-primary:#404040;--s-surface:#f7f8f8;--s-line:#d5d9d9;--s-muted:#040404;--s-aa:#cc7a00;--s-accent:#d17d00;--s-radius:8px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-ui">
+        <span class="cv-number">217</span>
+        <span class="cv-mode">Light</span>
+        <div class="cv-window">
+          <div class="cv-bar"><i></i><i></i><i></i><span></span></div>
+          <div class="cv-nav"><b>Amazon</b><span></span><span></span><em></em></div>
+          <div class="cv-hero">
+            <div class="cv-lines"><i class="l1"></i><i class="l2"></i><i class="l3"></i><span class="cv-btn"></span></div>
+            <div class="cv-tile"><span class="cv-tile-aa" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Amazon</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">E-commerce giant. White shelves, squid ink, orange smile, dense utility chrome.</p>
+      <div class="card-meta">
+        <span>E-commerce &amp; Retail</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/bestbuy/" data-category="e-commerce-and-retail" data-mode="light" data-search="best buy electronics retail. best buy blue, yellow tag, product grids, spec-first. e-commerce &amp; retail bestbuy inter inter inter inter inter inter inter inter inter inter inter inter primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#1b1b1b;--s-primary:#0046be;--s-on-primary:#ffffff;--s-surface:#f5f8ff;--s-line:#e3eaf5;--s-muted:#050607;--s-aa:#0046be;--s-accent:#00399c;--s-radius:4px;--s-font-display:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-pal">
+        <span class="cv-number">218</span>
+        <span class="cv-mode">Light</span>
+        <div class="cv-strips">
+          <span style="background:#0046be"></span><span style="background:#00399c"></span><span style="background:#d1def3"></span><span style="background:#ffffff"></span><span style="background:#1b1b1b"></span>
+        </div>
+        <div class="cv-pal-meta">
+          <span class="cv-pal-name" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Best Buy</span>
+          <span class="cv-pal-hex">#0046be</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Best Buy</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Electronics retail. Best Buy blue, yellow tag, product grids, spec-first.</p>
+      <div class="card-meta">
+        <span>E-commerce &amp; Retail</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/ebay/" data-category="e-commerce-and-retail" data-mode="light" data-search="ebay marketplace. white shelves, multicolor mark, dense listings, utility-first. e-commerce &amp; retail ebay market sans market sans market sans market sans market sans market sans market sans market sans market sans market sans market sans market sans primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#111111;--s-primary:#e53238;--s-on-primary:#000000;--s-surface:#f7f7f7;--s-line:#e5e5e5;--s-muted:#050505;--s-aa:#e53238;--s-accent:#0064d2;--s-radius:8px;--s-font-display:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-word">
+        <span class="cv-number">219</span>
+        <span class="cv-corner" style="background:#e53238"></span>
+        <span class="cv-wordmark" style="font-family:-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">eBay</span>
+        <span class="cv-wordmark-line"></span>
+        <span class="cv-foot"><span>E-commerce &amp; Retail</span><span>Light</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>eBay</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Marketplace. White shelves, multicolor mark, dense listings, utility-first.</p>
+      <div class="card-meta">
+        <span>E-commerce &amp; Retail</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+  <a class="system-card" href="/design/etsy/" data-category="e-commerce-and-retail" data-mode="light" data-search="etsy handmade marketplace. etsy orange, warm white, product grids, craft-forward. e-commerce &amp; retail etsy inter inter inter inter inter inter inter inter inter inter inter inter primary primary primary deep primary-deep primary soft primary-soft on primary on-primary ink ink ink secondary ink-secondary muted muted canvas canvas surface surface surface strong surface-strong hairline hairline hairline strong hairline-strong accent accent success success warning warning danger danger">
+    <div class="card-visual" style="--s-canvas:#ffffff;--s-ink:#222222;--s-primary:#f1641e;--s-on-primary:#262626;--s-surface:#fdf7f2;--s-line:#f0e4d8;--s-muted:#050505;--s-aa:#e55f1d;--s-accent:#b45309;--s-radius:10px;--s-font-display:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif;--s-font-body:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">
+      
+      <div class="cv cv-glyph">
+        <span class="cv-number">220</span>
+        <span class="cv-mode">Light</span>
+        <span class="cv-aa" style="font-family:&quot;Inter&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, system-ui, sans-serif">Aa</span>
+        <span class="cv-glyph-foot"><span>Inter</span><span>56px</span></span>
+      </div>
+    </div>
+    <div class="card-info">
+      <div class="card-title-row">
+        <h3>Etsy</h3>
+        <span class="card-arrow"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </div>
+      <p class="card-desc">Handmade marketplace. Etsy orange, warm white, product grids, craft-forward.</p>
+      <div class="card-meta">
+        <span>E-commerce &amp; Retail</span>
+        <span class="meta-dot"></span>
+        <span>16 colors</span>
+      </div>
+    </div>
+  </a>
+      </div>
+    </section>
+  </div></main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-lead">
+        <div class="footer-brand">
+          <span class="brand-mark brand-mark-lg"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+          <p class="footer-wordmark">design-md<span>.</span>online<br><em>index</em></p>
+          <p class="footer-blurb">A field guide to design systems, written for humans and their agents.</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <p class="footer-heading">Library</p>
+            <a href="/#collection">All systems</a>
+            <a href="/#categories">Categories</a>
+            <a href="/#how">How it works</a>
+            <a href="/about/">About the index</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">Categories</p>
+            <a href="/category/ai-and-llm-platforms/">AI &amp; LLM Platforms</a><a href="/category/developer-tools-and-ides/">Developer Tools &amp; IDEs</a><a href="/category/backend-database-and-devops/">Backend, Database &amp; DevOps</a><a href="/category/productivity-and-saas/">Productivity &amp; SaaS</a><a href="/category/design-and-creative-tools/">Design &amp; Creative Tools</a><a href="/category/fintech-and-crypto/">Fintech &amp; Crypto</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">For agents</p>
+            <a href="/llms.txt">llms.txt</a>
+            <a href="/data/systems.json">systems.json</a>
+            <a href="/sitemap.xml">sitemap.xml</a>
+            <a href="/design/stripe/DESIGN.md" download>Example DESIGN.md</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>An independent, open-source index of the awesome-design-md collection.</p>
+        <p>Brand names and design languages belong to their owners. Built for study, not imitation.</p>
+      </div>
+    </div>
+  </footer><div class="toast" role="status" aria-live="polite" data-toast></div><script src="/assets/app.js" defer></script></body></html>
