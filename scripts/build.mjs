@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
 import { loadSystems } from "./lib/data.mjs";
 import { homePage, detailPage, aboutPage, notFoundPage, categoryPage, categoriesPage, insightsPage, guidePage } from "./lib/pages.mjs";
 import { computeInsights } from "./lib/insights.mjs";
@@ -17,6 +18,15 @@ function write(relative, contents) {
   fs.mkdirSync(path.dirname(target), { recursive: true });
   fs.writeFileSync(target, contents);
   return target;
+}
+
+/* Content hash so a stale CDN copy can never pair old CSS with new HTML. */
+function assetVersion() {
+  const hash = crypto.createHash("sha256");
+  for (const file of ["styles.css", "app.js", "favicon.svg"]) {
+    hash.update(fs.readFileSync(path.join(SITE_DIR, "assets", file)));
+  }
+  return hash.digest("hex").slice(0, 10);
 }
 
 function xmlEscape(value) {
@@ -206,6 +216,7 @@ function build() {
     systems,
     categories,
     baseUrl,
+    assetVersion: assetVersion(),
     repo: "https://github.com/VoltAgent/awesome-design-md",
     getdesign: "https://getdesign.md",
     generatedAt: now.toISOString(),
@@ -254,6 +265,12 @@ function build() {
 
 /assets/*
   Cache-Control: public, max-age=86400
+
+/assets/styles.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/app.js
+  Cache-Control: public, max-age=31536000, immutable
 
 /design/*/DESIGN.md
   Content-Type: text/markdown; charset=utf-8

@@ -108,6 +108,13 @@ if (!fs.existsSync(DIST)) {
       if (!exists) error(`${relative}: broken link -> ${href}`);
     }
 
+    for (const match of html.matchAll(/(?:href|src)="([^"]*assets\/[^"]*)"/g)) {
+      const value = match[1];
+      if (!value.startsWith("/") && !/^https?:/i.test(value)) {
+        error(`${relative}: relative asset URL -> ${value}`);
+      }
+    }
+
     const title = html.match(/<title>([\s\S]*?)<\/title>/)?.[1];
     if (!title) {
       error(`${relative}: missing <title>`);

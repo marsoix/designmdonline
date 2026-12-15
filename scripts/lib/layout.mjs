@@ -92,7 +92,7 @@ export function head(ctx, options) {
   <meta name="twitter:image" content="${ctx.baseUrl}/assets/og.png">
   <meta name="twitter:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
   ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replaceAll("<", "\\u003c")}</script>` : ""}
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon.svg?v=${esc(ctx.assetVersion)}" type="image/svg+xml">
   ${fontLinks}
   <script>
     (function () {
@@ -103,7 +103,7 @@ export function head(ctx, options) {
       } catch (error) {}
     })();
   </script>
-  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/styles.css?v=${esc(ctx.assetVersion)}">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>`;
@@ -198,5 +198,5 @@ export function page(ctx, options) {
   return `${head(ctx, rest)}${header(ctx, rest.active)}<main id="main">${content}</main>${footer(
     ctx,
     ctx.categories,
-  )}<div class="toast" role="status" aria-live="polite" data-toast></div><script src="/assets/app.js" defer></script></body></html>`;
+  )}<div class="toast" role="status" aria-live="polite" data-toast></div><script src="/assets/app.js?v=${esc(ctx.assetVersion)}" defer></script></body></html>`;
 }

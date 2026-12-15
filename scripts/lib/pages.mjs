@@ -908,7 +908,7 @@ function barRow({ label, count, max, color = "" }) {
 function barExamples(systems, prefix = "") {
   return `<p class="bar-examples">${prefix ? `<span>${esc(prefix)}</span>` : ""}${systems
     .map((system) => `<a href="${system.pagePath}">${esc(system.name)}</a>`)
-    .join("")}</p>`;
+    .join(" · ")}</p>`;
 }
 
 export function insightsPage(ctx, insights) {
