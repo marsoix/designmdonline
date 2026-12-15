@@ -12,6 +12,7 @@ import {
   categoryChips,
   modeChips,
   systemVars,
+  luminance,
 } from "./components.mjs";
 import { allFontsLink } from "./data.mjs";
 
@@ -61,6 +62,25 @@ function breadcrumbJsonLd(ctx, trail) {
 
 function categoryPath(category) {
   return `/category/${category.slug}/`;
+}
+
+function hexChannels(hex) {
+  const clean = String(hex || "").replace("#", "");
+  const full =
+    clean.length === 3
+      ? clean.split("").map((char) => char + char).join("")
+      : clean.padEnd(6, "0").slice(0, 6);
+  return [0, 2, 4].map((index) => parseInt(full.slice(index, index + 2), 16));
+}
+
+/* Lower is more similar: brand hue first, then canvas polarity, then type. */
+function paletteDistance(a, b) {
+  const [ar, ag, ab] = hexChannels(a.theme.primary);
+  const [br, bg, bb] = hexChannels(b.theme.primary);
+  const color = Math.sqrt((ar - br) ** 2 + (ag - bg) ** 2 + (ab - bb) ** 2);
+  const canvas = Math.abs(luminance(a.theme.canvas) - luminance(b.theme.canvas)) * 255;
+  const type = a.fonts.display?.family === b.fonts.display?.family ? 0 : 30;
+  return color + canvas * 0.5 + type;
 }
 
 function sectionHead({ index, eyebrow, title, lead, id }) {
@@ -364,6 +384,11 @@ export function detailPage(ctx, system) {
       (entry) =>
         entry.category === system.category && entry.slug !== system.slug,
     )
+    .sort(
+      (a, b) =>
+        paletteDistance(system, a) - paletteDistance(system, b) ||
+        a.name.localeCompare(b.name),
+    )
     .slice(0, 6);
   const categoryMeta = ctx.categories.find(
     (category) => category.slug === system.categorySlug,
@@ -516,10 +541,10 @@ export function detailPage(ctx, system) {
     <section class="related">
       <div class="section-heading related-head">
         <div class="section-heading-top">
-          <p class="eyebrow">More in ${esc(system.category)}</p>
+          <p class="eyebrow">Related Design Systems</p>
           <a class="text-link" href="/category/${esc(system.categorySlug)}/">All ${esc(categoryMeta ? countLabel(categoryMeta.count, "system") : "systems")} ${icon("arrow")}</a>
         </div>
-        <h2>Keep <em>looking.</em></h2>
+        <h2>Same category. <em>Similar palette.</em></h2>
       </div>
       <div class="card-grid card-grid-related">
         ${related.map((entry, index) => systemCard(entry, index)).join("")}
@@ -860,6 +885,388 @@ export function categoryPage(ctx, category) {
           { name: "Index", path: "/" },
           { name: "Categories", path: "/categories/" },
           { name: category.name, path: categoryPath(category) },
+        ]),
+      ],
+    },
+  });
+}
+
+/* -------------------------------------------------------------------------- */
+/* Insights                                                                   */
+/* -------------------------------------------------------------------------- */
+
+function barRow({ label, count, max, color = "" }) {
+  const width = max > 0 ? Math.max(4, Math.round((count / max) * 100)) : 0;
+  return `
+    <div class="bar-row">
+      <span class="bar-label">${label}</span>
+      <span class="bar-track"><span class="bar-fill" style="width:${width}%${color ? `;background:${esc(color)}` : ""}"></span></span>
+      <span class="bar-value">${count}</span>
+    </div>`;
+}
+
+function barExamples(systems, prefix = "") {
+  return `<p class="bar-examples">${prefix ? `<span>${esc(prefix)}</span>` : ""}${systems
+    .map((system) => `<a href="${system.pagePath}">${esc(system.name)}</a>`)
+    .join("")}</p>`;
+}
+
+export function insightsPage(ctx, insights) {
+  const { totals } = insights;
+  const maxHue = Math.max(...insights.hueGroups.map((group) => group.count));
+  const maxDisplay = Math.max(...insights.displayFonts.map((font) => font.count));
+  const maxBody = Math.max(...insights.bodyFonts.map((font) => font.count));
+  const maxCategory = Math.max(...insights.categories.map((category) => category.count));
+  const maxRadius = Math.max(...insights.radii.map((item) => item.count));
+  const description = `Real statistics from ${totals.systems} DESIGN.md files: most-used typefaces, dominant color hues, dark vs light ratio, categories and average token counts.`;
+
+  const blocks = [
+    {
+      id: "palettes",
+      heading: `Palette <em>hues</em>`,
+      lead: "Primary brand color, grouped by hue family.",
+      body: `<div class="bars">${insights.hueGroups
+        .map(
+          (group) =>
+            barRow({
+              label: `<i class="bar-swatch" style="background:${esc(group.color)}"></i>${esc(group.name)}`,
+              count: group.count,
+              max: maxHue,
+              color: group.color,
+            }) + barExamples(group.systems),
+        )
+        .join("")}</div>`,
+    },
+    {
+      id: "typography",
+      heading: `Display <em>type</em>`,
+      lead: "Most-used display families across the 334 files.",
+      body: `<div class="bars">${insights.displayFonts
+        .map(
+          (font) =>
+            barRow({ label: esc(font.family), count: font.count, max: maxDisplay }) +
+            barExamples(font.systems),
+        )
+        .join("")}</div>`,
+    },
+    {
+      id: "body-type",
+      heading: `Body <em>type</em>`,
+      lead: "The families carrying reading text.",
+      body: `<div class="bars">${insights.bodyFonts
+        .map(
+          (font) =>
+            barRow({ label: esc(font.family), count: font.count, max: maxBody }) +
+            barExamples(font.systems),
+        )
+        .join("")}</div>`,
+    },
+    {
+      id: "categories",
+      heading: `Category <em>spread</em>`,
+      lead: "Systems per category. Each bar links to its category page.",
+      body: `<div class="bars">${insights.categories
+        .map((category) =>
+          barRow({
+            label: `<a href="/category/${category.slug}/">${esc(category.name)}</a>`,
+            count: category.count,
+            max: maxCategory,
+          }),
+        )
+        .join("")}</div>`,
+    },
+    {
+      id: "mode",
+      heading: `Light <em>vs dark</em>`,
+      lead: "Canvas polarity of every design language.",
+      body: `
+        <div class="mode-split" role="img" aria-label="${totals.light} light and ${totals.dark} dark systems">
+          <span class="mode-split-light" style="width:${100 - totals.darkPct}%"></span>
+          <span class="mode-split-dark" style="width:${totals.darkPct}%"></span>
+        </div>
+        <div class="mode-legend">
+          <span><i class="mode-swatch is-light"></i>Light <b>${totals.light}</b></span>
+          <span><i class="mode-swatch is-dark"></i>Dark <b>${totals.dark}</b></span>
+        </div>
+        ${barExamples(insights.darkExamples, "Dark")}
+        ${barExamples(insights.lightExamples, "Light")}`,
+    },
+    {
+      id: "shape",
+      heading: `Corner <em>radius</em>`,
+      lead: "The default radius declared by each system.",
+      body: `<div class="bars">${insights.radii
+        .map((item) => barRow({ label: esc(item.value), count: item.count, max: maxRadius }))
+        .join("")}</div>`,
+    },
+  ];
+
+  const content = `
+  <div class="insights-page container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Index</a><span>/</span>
+      <span aria-current="page">Insights</span>
+    </nav>
+    <header class="insights-hero">
+      <p class="eyebrow eyebrow-pulse"><i></i> Insights · computed at build time</p>
+      <h1>What ${totals.systems} design files<br><em>actually contain.</em></h1>
+      <p class="insights-lede">Every number on this page is calculated directly from the ${totals.systems} DESIGN.md files in the library - no estimates and no external data. Follow the links under each bar to the systems behind it.</p>
+    </header>
+  </div>
+
+  <section class="stats-strip" aria-label="Library statistics">
+    <div class="container stats-inner">
+      <div class="stat"><strong>${totals.systems}</strong><span>design systems</span></div>
+      <div class="stat"><strong>${totals.colorTokens.toLocaleString("en-US")}</strong><span>color tokens</span></div>
+      <div class="stat"><strong>${totals.typeStyles.toLocaleString("en-US")}</strong><span>type styles</span></div>
+      <div class="stat"><strong>${totals.darkPct}%</strong><span>dark themes</span></div>
+      <div class="stat stat-note"><span>Average per file: ${totals.avgColors} colors and ${totals.avgTypeStyles} type styles.<br>${totals.light} light / ${totals.dark} dark. Recomputed on every build.</span></div>
+    </div>
+  </section>
+
+  <div class="container insights-grid">
+    ${blocks
+      .map(
+        (block) => `
+    <article class="insight-block" id="${block.id}">
+      <div class="insight-head">
+        <h2>${block.heading}</h2>
+        <p>${block.lead}</p>
+      </div>
+      ${block.body}
+    </article>`,
+      )
+      .join("")}
+  </div>`;
+
+  return page(ctx, {
+    title: `design-md.online · Design System Insights & Stats`,
+    description,
+    pathname: "/insights/",
+    content,
+    active: "insights",
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": `${ctx.baseUrl}/insights/#webpage`,
+          name: "Design system insights",
+          url: `${ctx.baseUrl}/insights/`,
+          description,
+          isPartOf: { "@id": `${ctx.baseUrl}/#website` },
+          mainEntity: { "@id": `${ctx.baseUrl}/insights/#dataset` },
+        },
+        {
+          "@type": "Dataset",
+          "@id": `${ctx.baseUrl}/insights/#dataset`,
+          name: "Design system token statistics",
+          description: `Aggregated palette, typography, theme, category and radius statistics computed from ${totals.systems} DESIGN.md files.`,
+          creator: { "@type": "Organization", name: SITE.name, url: `${ctx.baseUrl}/` },
+          variableMeasured: [
+            "Primary color hue",
+            "Display typeface",
+            "Body typeface",
+            "Theme mode",
+            "Category",
+            "Corner radius",
+          ],
+          encodingFormat: "text/html",
+        },
+        breadcrumbJsonLd(ctx, [
+          { name: "Index", path: "/" },
+          { name: "Insights", path: "/insights/" },
+        ]),
+      ],
+    },
+  });
+}
+
+/* -------------------------------------------------------------------------- */
+/* Guide                                                                      */
+/* -------------------------------------------------------------------------- */
+
+const GUIDE_FEATURED = [
+  "linear.app",
+  "vercel",
+  "stripe",
+  "claude",
+  "raycast",
+  "supabase",
+  "notion",
+  "figma",
+  "framer",
+  "tailwindcss",
+  "github",
+  "openai",
+];
+
+export function guidePage(ctx) {
+  const featured = GUIDE_FEATURED.map((slug) =>
+    ctx.systems.find((system) => system.slug === slug),
+  ).filter(Boolean);
+  const description =
+    "A practical guide to using DESIGN.md with Cursor, Claude, OpenCode and v0: setup, copyable prompt patterns and 12 featured systems for consistent UI.";
+
+  const content = `
+  <div class="about container guide">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Index</a><span>/</span>
+      <span aria-current="page">DESIGN.md for AI agents</span>
+    </nav>
+
+    <header class="about-hero">
+      <p class="eyebrow eyebrow-pulse"><i></i> Guide · DESIGN.md for AI agents</p>
+      <h1>DESIGN.md<br><em>for AI agents.</em></h1>
+      <p class="about-lede">A practical guide to giving Cursor, Claude, OpenCode or v0 a consistent visual language: what goes in the file, where to attach it, and the prompts that keep output on-system.</p>
+    </header>
+
+    <section class="about-section about-two-col">
+      <div>
+        <p class="eyebrow">Why it works</p>
+        <h2>Context beats <em>adjectives.</em></h2>
+      </div>
+      <div class="about-prose">
+        <p>An agent asked for a “clean dashboard” has no way to know which grey you mean. A <code>DESIGN.md</code> turns taste into tokens: exact hex values, a type ramp, spacing steps, radii and component states. The agent stops guessing and starts following.</p>
+        <p>It is plain Markdown on purpose. Every tool below can read a file or a pasted block, so the same document works across editors, chat windows and app builders without a plugin. Start from a system in the <a href="/#collection">library</a> or browse the <a href="/insights/">insights</a> to see what the files contain.</p>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <p class="eyebrow">The loop</p>
+      <h2>Three steps, repeated.</h2>
+      <div class="about-grid">
+        <article class="about-card"><span class="about-num">01</span><h3>Choose</h3><p>Pick one system - not three. The file only works if it is the single visual source of truth.</p></article>
+        <article class="about-card"><span class="about-num">02</span><h3>Attach</h3><p>Put DESIGN.md at the project root and reference it in the first message of every session.</p></article>
+        <article class="about-card"><span class="about-num">03</span><h3>Constrain</h3><p>Ask for one screen at a time, then review the result against the tokens before asking for more.</p></article>
+      </div>
+    </section>
+
+    <section class="about-section about-two-col">
+      <div>
+        <p class="eyebrow">Tool setup</p>
+        <h2>Where to put <em>the file.</em></h2>
+      </div>
+      <div class="about-prose guide-tools">
+        <h3>Cursor</h3>
+        <p>Keep DESIGN.md at the repository root and reference it with <code>@DESIGN.md</code> in chat. For persistent behavior, add a project rule that makes reading it mandatory before UI edits.</p>
+        <pre class="guide-code"><code>Read DESIGN.md before touching any UI file.
+Treat its colors, type ramp, spacing and radii as the only allowed tokens.</code></pre>
+
+        <h3>Claude</h3>
+        <p>Attach the file to the project or paste it into the conversation, then point <code>CLAUDE.md</code> at it so every session starts with the same context.</p>
+        <pre class="guide-code"><code>DESIGN.md is the visual source of truth.
+Before writing components, quote the palette and type tokens you plan to use.</code></pre>
+
+        <h3>OpenCode</h3>
+        <p>Reference DESIGN.md from <code>AGENTS.md</code> or pass it in the session. Ask the agent to list the tokens it used after each change - it makes deviations obvious.</p>
+        <pre class="guide-code"><code>Read DESIGN.md, then build the settings screen.
+After the diff, list every token you used and flag anything outside the file.</code></pre>
+
+        <h3>v0</h3>
+        <p>v0 has no project file system: paste the DESIGN.md (or its Color, Typography and Components sections) into the prompt before describing the screen. Shorter files survive the context window better.</p>
+        <pre class="guide-code"><code>Use this DESIGN.md as the design system.
+Build a pricing page with three tiers.
+Do not invent colors, fonts or spacing outside the document.</code></pre>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <p class="eyebrow">Prompt patterns</p>
+      <h2>Copy these.</h2>
+      <div class="recipe-grid">
+        <article class="recipe">
+          <span class="recipe-tag">Build a screen</span>
+          <p>“Read DESIGN.md first. Build a pricing page with three tiers using only the tokens in the file. Keep one primary action per section and show me the palette you used.”</p>
+        </article>
+        <article class="recipe">
+          <span class="recipe-tag">Critique</span>
+          <p>“Compare this screenshot with DESIGN.md. List every deviation by section - color, type, spacing, radius - and propose the smallest fix for each. Do not redesign what already matches.”</p>
+        </article>
+        <article class="recipe">
+          <span class="recipe-tag">Extend the system</span>
+          <p>“Add a destructive confirmation dialog following the component rules. Reuse the existing radii and type styles. If a new token is unavoidable, propose it with a name and hex value instead of inventing one silently.”</p>
+        </article>
+        <article class="recipe">
+          <span class="recipe-tag">Handoff brief</span>
+          <p>“Summarize DESIGN.md as a five-bullet brief for another agent: palette roles, type ramp, spacing rhythm, shape language and the three rules that must never be broken.”</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section about-two-col">
+      <div>
+        <p class="eyebrow">Common mistakes</p>
+        <h2>What breaks <em>consistency.</em></h2>
+      </div>
+      <div class="about-prose">
+        <ul class="guide-list">
+          <li><strong>Mixing two systems.</strong> Two palettes produce a third, unintended one.</li>
+          <li><strong>Attaching the file late.</strong> Context added after the first component is usually ignored.</li>
+          <li><strong>Asking for the whole app.</strong> One screen per request keeps the token budget focused.</li>
+          <li><strong>Accepting silent substitutions.</strong> If the agent invents a hex value, ask it to justify or revert it.</li>
+          <li><strong>Never updating the file.</strong> When a real decision changes, edit DESIGN.md first, then the code.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <p class="eyebrow">12 systems worth studying</p>
+      <h2>Start <em>here.</em></h2>
+      <div class="category-links category-links-large">
+        ${featured
+          .map(
+            (system) =>
+              `<a href="${system.pagePath}"><b>${esc(system.name)}</b><span>${esc(system.category)}</span></a>`,
+          )
+          .join("")}
+      </div>
+    </section>
+
+    <section class="about-cta">
+      <h2>Pick one. <em>Paste it.</em></h2>
+      <p>Every system in the library is a complete DESIGN.md you can copy, download and hand to an agent.</p>
+      <a class="button button-primary" href="/#collection">Browse the library ${icon("arrow")}</a>
+    </section>
+  </div>`;
+
+  return page(ctx, {
+    title: `design-md.online · DESIGN.md for AI Agents`,
+    description,
+    pathname: "/guides/design-md-for-ai-agents/",
+    content,
+    active: "guide",
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "TechArticle",
+          "@id": `${ctx.baseUrl}/guides/design-md-for-ai-agents/#article`,
+          headline: "DESIGN.md for AI agents: a practical guide",
+          description,
+          url: `${ctx.baseUrl}/guides/design-md-for-ai-agents/`,
+          mainEntityOfPage: {
+            "@id": `${ctx.baseUrl}/guides/design-md-for-ai-agents/#webpage`,
+          },
+          image: `${ctx.baseUrl}/assets/og.png`,
+          datePublished: ctx.date,
+          dateModified: ctx.date,
+          inLanguage: "en",
+          author: { "@type": "Organization", name: SITE.name, url: `${ctx.baseUrl}/` },
+          publisher: { "@type": "Organization", name: SITE.name, url: `${ctx.baseUrl}/` },
+          about: ["DESIGN.md", "AI coding agents", "UI consistency"],
+          mentions: featured.map((system) => ({
+            "@type": "SoftwareSourceCode",
+            name: `${system.name} DESIGN.md`,
+            url: `${ctx.baseUrl}${system.pagePath}`,
+          })),
+        },
+        breadcrumbJsonLd(ctx, [
+          { name: "Index", path: "/" },
+          {
+            name: "DESIGN.md for AI agents",
+            path: "/guides/design-md-for-ai-agents/",
+          },
         ]),
       ],
     },

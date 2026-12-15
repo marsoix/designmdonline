@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en" data-theme="light" class="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>design-md.online · Design System Insights &amp; Stats</title>
+  <meta name="description" content="Real statistics from 334 DESIGN.md files: most-used typefaces, dominant color hues, dark vs light ratio, categories and average token counts.">
+  <link rel="canonical" href="https://design-md.online/insights/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#f4efe4">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="design-md.online">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="design-md.online · Design System Insights &amp; Stats">
+  <meta property="og:description" content="Real statistics from 334 DESIGN.md files: most-used typefaces, dominant color hues, dark vs light ratio, categories and average token counts.">
+  <meta property="og:url" content="https://design-md.online/insights/">
+  <meta property="og:image" content="https://design-md.online/assets/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="design-md.online · Design System Insights &amp; Stats">
+  <meta name="twitter:description" content="Real statistics from 334 DESIGN.md files: most-used typefaces, dominant color hues, dark vs light ratio, categories and average token counts.">
+  <meta name="twitter:image" content="https://design-md.online/assets/og.png">
+  <meta name="twitter:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://design-md.online/insights/#webpage","name":"Design system insights","url":"https://design-md.online/insights/","description":"Real statistics from 334 DESIGN.md files: most-used typefaces, dominant color hues, dark vs light ratio, categories and average token counts.","isPartOf":{"@id":"https://design-md.online/#website"},"mainEntity":{"@id":"https://design-md.online/insights/#dataset"}},{"@type":"Dataset","@id":"https://design-md.online/insights/#dataset","name":"Design system token statistics","description":"Aggregated palette, typography, theme, category and radius statistics computed from 334 DESIGN.md files.","creator":{"@type":"Organization","name":"design-md.online","url":"https://design-md.online/"},"variableMeasured":["Primary color hue","Display typeface","Body typeface","Theme mode","Category","Corner radius"],"encodingFormat":"text/html"},{"@type":"BreadcrumbList","@id":"https://design-md.online/insights/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Index","item":"https://design-md.online/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://design-md.online/insights/"}]}]}</script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("adm-theme");
+        var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.dataset.theme = theme;
+      } catch (error) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+        <span class="brand-type">design-md<span class="brand-dot">.</span>online</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/#collection">Library</a><a href="/insights/" aria-current="page">Insights</a><a href="/guides/design-md-for-ai-agents/">Guide</a><a href="/#how">How it works</a><a href="/about/">About</a>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-sun"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg></span>
+          <span class="theme-moon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg></span>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="menu-open"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+          <span class="menu-close"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </header><main id="main">
+  <div class="insights-page container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Index</a><span>/</span>
+      <span aria-current="page">Insights</span>
+    </nav>
+    <header class="insights-hero">
+      <p class="eyebrow eyebrow-pulse"><i></i> Insights · computed at build time</p>
+      <h1>What 334 design files<br><em>actually contain.</em></h1>
+      <p class="insights-lede">Every number on this page is calculated directly from the 334 DESIGN.md files in the library - no estimates and no external data. Follow the links under each bar to the systems behind it.</p>
+    </header>
+  </div>
+
+  <section class="stats-strip" aria-label="Library statistics">
+    <div class="container stats-inner">
+      <div class="stat"><strong>334</strong><span>design systems</span></div>
+      <div class="stat"><strong>6,135</strong><span>color tokens</span></div>
+      <div class="stat"><strong>4,531</strong><span>type styles</span></div>
+      <div class="stat"><strong>22%</strong><span>dark themes</span></div>
+      <div class="stat stat-note"><span>Average per file: 18.4 colors and 13.6 type styles.<br>259 light / 75 dark. Recomputed on every build.</span></div>
+    </div>
+  </section>
+
+  <div class="container insights-grid">
+    
+    <article class="insight-block" id="palettes">
+      <div class="insight-head">
+        <h2>Palette <em>hues</em></h2>
+        <p>Primary brand color, grouped by hue family.</p>
+      </div>
+      <div class="bars">
+    <div class="bar-row">
+      <span class="bar-label"><i class="bar-swatch" style="background:#1d65d2"></i>Blue</span>
+      <span class="bar-track"><span class="bar-fill" style="width:100%;background:#1d65d2"></span></span>
+      <span class="bar-value">99</span>
+    </div><p class="bar-examples"><a href="/design/affinity/">Affinity</a><a href="/design/airtable/">Airtable</a><a href="/design/algolia/">Algolia</a></p>
+    <div class="bar-row">
+      <span class="bar-label"><i class="bar-swatch" style="background:#3f3f3f"></i>Neutral</span>
+      <span class="bar-track"><span class="bar-fill" style="width:65%;background:#3f3f3f"></span></span>
+      <span class="bar-value">64</span>
+    </div><p class="bar-examples"><a href="/design/adidas/">Adidas</a><a href="/design/anthropic/">Anthropic</a><a href="/design/apple-1998/">Apple (1998)</a></p>
+    <div class="bar-row">
+      <span class="bar-label"><i class="bar-swatch" style="background:#e72927"></i>Red</span>
+      <span class="bar-track"><span class="bar-fill" style="width:46%;background:#e72927"></span></span>
+      <span class="bar-value">46</span>
+    </div><p class="bar-examples"><a href="/design/adobe/">Adobe</a><a href="/design/airbnb/">Airbnb</a><a href="/design/aliexpress/">AliExpress</a></p>
+    <div class="bar-row">
+      <span class="bar-label"><i class="bar-swatch" style="background:#2eb353"></i>Green</span>
+      <span class="bar-track"><span class="bar-fill" style="width:40%;background:#2eb353"></span></span>
+      <span class="bar-value">40</span>
+    </div><p class="bar-examples"><a href="/design/1win/">1win</a><a href="/design/bcg/">BCG</a><a href="/design/bentley/">Bentley</a></p>
+    <div class="bar-row">
+      <span class="bar-label"><i class="bar-swatch" style="background:#f26b0f"></i>Orange</span>
+      <span class="bar-track"><span class="bar-fill" style="width:33%;background:#f26b0f"></span></span>
+      <span class="bar-value">33</span>
+    </div><p class="bar-examples"><a href="/design/aljazeera/">Al Jazeera</a><a href="/design/amazon/">Amazon</a><a href="/design/amazon-1999/">Amazon (1999)</a></p>
+    <div class="bar-row">
+      <span class="bar-label"><i class="bar-swatch" style="background:#7c3ee5"></i>Purple</span>
+      <span class="bar-track"><span class="bar-fill" style="width:17%;background:#7c3ee5"></span></span>
+      <span class="bar-value">17</span>
+    </div><p class="bar-examples"><a href="/design/accenture/">Accenture</a><a href="/design/affirm/">Affirm</a><a href="/design/canva/">Canva</a></p>
+    <div class="bar-row">
+      <span class="bar-label"><i class="bar-swatch" style="background:#f5d323"></i>Yellow</span>
+      <span class="bar-track"><span class="bar-fill" style="width:16%;background:#f5d323"></span></span>
+      <span class="bar-value">16</span>
+    </div><p class="bar-examples"><a href="/design/binance/">Binance</a><a href="/design/bloomberg/">Bloomberg</a><a href="/design/clickhouse/">ClickHouse</a></p>
+    <div class="bar-row">
+      <span class="bar-label"><i class="bar-swatch" style="background:#0eaf9a"></i>Teal</span>
+      <span class="bar-track"><span class="bar-fill" style="width:12%;background:#0eaf9a"></span></span>
+      <span class="bar-value">12</span>
+    </div><p class="bar-examples"><a href="/design/aston-martin/">Aston Martin</a><a href="/design/chatgpt/">ChatGPT</a><a href="/design/deno/">Deno</a></p>
+    <div class="bar-row">
+      <span class="bar-label"><i class="bar-swatch" style="background:#d04c93"></i>Pink</span>
+      <span class="bar-track"><span class="bar-fill" style="width:7%;background:#d04c93"></span></span>
+      <span class="bar-value">7</span>
+    </div><p class="bar-examples"><a href="/design/bun/">Bun</a><a href="/design/fly-io/">Fly.io</a><a href="/design/klarna/">Klarna</a></p></div>
+    </article>
+    <article class="insight-block" id="typography">
+      <div class="insight-head">
+        <h2>Display <em>type</em></h2>
+        <p>Most-used display families across the 334 files.</p>
+      </div>
+      <div class="bars">
+    <div class="bar-row">
+      <span class="bar-label">Inter</span>
+      <span class="bar-track"><span class="bar-fill" style="width:100%"></span></span>
+      <span class="bar-value">122</span>
+    </div><p class="bar-examples"><a href="/design/1win/">1win</a><a href="/design/affinity/">Affinity</a><a href="/design/affirm/">Affirm</a></p>
+    <div class="bar-row">
+      <span class="bar-label">Helvetica Neue</span>
+      <span class="bar-track"><span class="bar-fill" style="width:10%"></span></span>
+      <span class="bar-value">12</span>
+    </div><p class="bar-examples"><a href="/design/adidas/">Adidas</a><a href="/design/amex/">American Express</a><a href="/design/audi/">Audi</a></p>
+    <div class="bar-row">
+      <span class="bar-label">Georgia</span>
+      <span class="bar-track"><span class="bar-fill" style="width:9%"></span></span>
+      <span class="bar-value">11</span>
+    </div><p class="bar-examples"><a href="/design/apple-1998/">Apple (1998)</a><a href="/design/aston-martin/">Aston Martin</a><a href="/design/bcg/">BCG</a></p>
+    <div class="bar-row">
+      <span class="bar-label">Arial</span>
+      <span class="bar-track"><span class="bar-fill" style="width:7%"></span></span>
+      <span class="bar-value">8</span>
+    </div><p class="bar-examples"><a href="/design/aliexpress/">AliExpress</a><a href="/design/aol/">AOL (2000)</a><a href="/design/blockbuster/">Blockbuster (1998)</a></p>
+    <div class="bar-row">
+      <span class="bar-label">system-ui</span>
+      <span class="bar-track"><span class="bar-fill" style="width:5%"></span></span>
+      <span class="bar-value">6</span>
+    </div><p class="bar-examples"><a href="/design/evernote/">Evernote</a><a href="/design/linkedin/">LinkedIn</a><a href="/design/stackoverflow/">Stack Overflow</a></p>
+    <div class="bar-row">
+      <span class="bar-label">Graphik</span>
+      <span class="bar-track"><span class="bar-fill" style="width:4%"></span></span>
+      <span class="bar-value">4</span>
+    </div><p class="bar-examples"><a href="/design/accenture/">Accenture</a><a href="/design/basecamp/">Basecamp</a><a href="/design/hulu/">Hulu</a></p>
+    <div class="bar-row">
+      <span class="bar-label">Mona Sans</span>
+      <span class="bar-track"><span class="bar-fill" style="width:4%"></span></span>
+      <span class="bar-value">4</span>
+    </div><p class="bar-examples"><a href="/design/dribbble/">Dribbble</a><a href="/design/github/">GitHub</a><a href="/design/github-actions/">GitHub Actions</a></p>
+    <div class="bar-row">
+      <span class="bar-label">Roboto</span>
+      <span class="bar-track"><span class="bar-fill" style="width:4%"></span></span>
+      <span class="bar-value">4</span>
+    </div><p class="bar-examples"><a href="/design/aljazeera/">Al Jazeera</a><a href="/design/chrome/">Google Chrome</a><a href="/design/google-fonts/">Google Fonts</a></p>
+    <div class="bar-row">
+      <span class="bar-label">Tahoma</span>
+      <span class="bar-track"><span class="bar-fill" style="width:4%"></span></span>
+      <span class="bar-value">4</span>
+    </div><p class="bar-examples"><a href="/design/icq/">ICQ (2000)</a><a href="/design/msn-messenger/">MSN Messenger (2003)</a><a href="/design/windows-95/">Windows 95</a></p>
+    <div class="bar-row">
+      <span class="bar-label">Charlie Display</span>
+      <span class="bar-track"><span class="bar-fill" style="width:4%"></span></span>
+      <span class="bar-value">3</span>
+    </div><p class="bar-examples"><a href="/design/bitbucket/">Bitbucket</a><a href="/design/loom/">Loom</a><a href="/design/trello/">Trello</a></p></div>
+    </article>
+    <article class="insight-block" id="body-type">
+      <div class="insight-head">
+        <h2>Body <em>type</em></h2>
+        <p>The families carrying reading text.</p>
+      </div>
+      <div class="bars">
+    <div class="bar-row">
+      <span class="bar-label">Inter</span>
+      <span class="bar-track"><span class="bar-fill" style="width:100%"></span></span>
+      <span class="bar-value">142</span>
+    </div><p class="bar-examples"><a href="/design/1win/">1win</a><a href="/design/affinity/">Affinity</a><a href="/design/affirm/">Affirm</a></p>
+    <div class="bar-row">
+      <span class="bar-label">Helvetica Neue</span>
+      <span class="bar-track"><span class="bar-fill" style="width:11%"></span></span>
+      <span class="bar-value">15</span>
+    </div><p class="bar-examples"><a href="/design/adidas/">Adidas</a><a href="/design/amex/">American Express</a><a href="/design/aston-martin/">Aston Martin</a></p>
+    <div class="bar-row">
+      <span class="bar-label">Arial</span>
+      <span class="bar-track"><span class="bar-fill" style="width:6%"></span></span>
+      <span class="bar-value">9</span>
+    </div><p class="bar-examples"><a href="/design/aliexpress/">AliExpress</a><a href="/design/aol/">AOL (2000)</a><a href="/design/blockbuster/">Blockbuster (1998)</a></p>
+    <div class="bar-row">
+      <span class="bar-label">system-ui</span>
+      <span class="bar-track"><span class="bar-fill" style="width:5%"></span></span>
+      <span class="bar-value">7</span>
+    </div><p class="bar-examples"><a href="/design/evernote/">Evernote</a><a href="/design/jenkins/">Jenkins</a><a href="/design/linkedin/">LinkedIn</a></p>
+    <div class="bar-row">
+      <span class="bar-label">Graphik</span>
+      <span class="bar-track"><span class="bar-fill" style="width:4%"></span></span>
+      <span class="bar-value">4</span>
+    </div><p class="bar-examples"><a href="/design/accenture/">Accenture</a><a href="/design/basecamp/">Basecamp</a><a href="/design/hulu/">Hulu</a></p>
+    <div class="bar-row">
+      <span class="bar-label">Mona Sans</span>
+      <span class="bar-track"><span class="bar-fill" style="width:4%"></span></span>
+      <span class="bar-value">4</span>
+    </div><p class="bar-examples"><a href="/design/dribbble/">Dribbble</a><a href="/design/github/">GitHub</a><a href="/design/github-actions/">GitHub Actions</a></p>
+    <div class="bar-row">
+      <span class="bar-label">Roboto</span>
+      <span class="bar-track"><span class="bar-fill" style="width:4%"></span></span>
+      <span class="bar-value">4</span>
+    </div><p class="bar-examples"><a href="/design/aljazeera/">Al Jazeera</a><a href="/design/chrome/">Google Chrome</a><a href="/design/google-fonts/">Google Fonts</a></p>
+    <div class="bar-row">
+      <span class="bar-label">DM Sans</span>
+      <span class="bar-track"><span class="bar-fill" style="width:4%"></span></span>
+      <span class="bar-value">3</span>
+    </div><p class="bar-examples"><a href="/design/databricks/">Databricks</a><a href="/design/deepseek/">DeepSeek</a><a href="/design/minimax/">Minimax</a></p></div>
+    </article>
+    <article class="insight-block" id="categories">
+      <div class="insight-head">
+        <h2>Category <em>spread</em></h2>
+        <p>Systems per category. Each bar links to its category page.</p>
+      </div>
+      <div class="bars">
+    <div class="bar-row">
+      <span class="bar-label"><a href="/category/ai-and-llm-platforms/">AI &amp; LLM Platforms</a></span>
+      <span class="bar-track"><span class="bar-fill" style="width:100%"></span></span>
+      <span class="bar-value">43</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label"><a href="/category/developer-tools-and-ides/">Developer Tools &amp; IDEs</a></span>
+      <span class="bar-track"><span class="bar-fill" style="width:95%"></span></span>
+      <span class="bar-value">41</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label"><a href="/category/media-and-consumer-tech/">Media &amp; Consumer Tech</a></span>
+      <span class="bar-track"><span class="bar-fill" style="width:95%"></span></span>
+      <span class="bar-value">41</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label"><a href="/category/backend-database-and-devops/">Backend, Database &amp; DevOps</a></span>
+      <span class="bar-track"><span class="bar-fill" style="width:93%"></span></span>
+      <span class="bar-value">40</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label"><a href="/category/productivity-and-saas/">Productivity &amp; SaaS</a></span>
+      <span class="bar-track"><span class="bar-fill" style="width:81%"></span></span>
+      <span class="bar-value">35</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label"><a href="/category/fintech-and-crypto/">Fintech &amp; Crypto</a></span>
+      <span class="bar-track"><span class="bar-fill" style="width:70%"></span></span>
+      <span class="bar-value">30</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label"><a href="/category/design-and-creative-tools/">Design &amp; Creative Tools</a></span>
+      <span class="bar-track"><span class="bar-fill" style="width:56%"></span></span>
+      <span class="bar-value">24</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label"><a href="/category/e-commerce-and-retail/">E-commerce &amp; Retail</a></span>
+      <span class="bar-track"><span class="bar-fill" style="width:56%"></span></span>
+      <span class="bar-value">24</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label"><a href="/category/retro-web-design-md-nostalgia/">Retro Web · DESIGN.md Nostalgia</a></span>
+      <span class="bar-track"><span class="bar-fill" style="width:51%"></span></span>
+      <span class="bar-value">22</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label"><a href="/category/automotive/">Automotive</a></span>
+      <span class="bar-track"><span class="bar-fill" style="width:49%"></span></span>
+      <span class="bar-value">21</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label"><a href="/category/enterprise-and-consulting/">Enterprise &amp; Consulting</a></span>
+      <span class="bar-track"><span class="bar-fill" style="width:30%"></span></span>
+      <span class="bar-value">13</span>
+    </div></div>
+    </article>
+    <article class="insight-block" id="mode">
+      <div class="insight-head">
+        <h2>Light <em>vs dark</em></h2>
+        <p>Canvas polarity of every design language.</p>
+      </div>
+      
+        <div class="mode-split" role="img" aria-label="259 light and 75 dark systems">
+          <span class="mode-split-light" style="width:78%"></span>
+          <span class="mode-split-dark" style="width:22%"></span>
+        </div>
+        <div class="mode-legend">
+          <span><i class="mode-swatch is-light"></i>Light <b>259</b></span>
+          <span><i class="mode-swatch is-dark"></i>Dark <b>75</b></span>
+        </div>
+        <p class="bar-examples"><span>Dark</span><a href="/design/1win/">1win</a><a href="/design/affinity/">Affinity</a><a href="/design/aston-martin/">Aston Martin</a></p>
+        <p class="bar-examples"><span>Light</span><a href="/design/accenture/">Accenture</a><a href="/design/adidas/">Adidas</a><a href="/design/adobe/">Adobe</a></p>
+    </article>
+    <article class="insight-block" id="shape">
+      <div class="insight-head">
+        <h2>Corner <em>radius</em></h2>
+        <p>The default radius declared by each system.</p>
+      </div>
+      <div class="bars">
+    <div class="bar-row">
+      <span class="bar-label">0px</span>
+      <span class="bar-track"><span class="bar-fill" style="width:40%"></span></span>
+      <span class="bar-value">43</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">2px</span>
+      <span class="bar-track"><span class="bar-fill" style="width:7%"></span></span>
+      <span class="bar-value">7</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">3px</span>
+      <span class="bar-track"><span class="bar-fill" style="width:4%"></span></span>
+      <span class="bar-value">3</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">4px</span>
+      <span class="bar-track"><span class="bar-fill" style="width:41%"></span></span>
+      <span class="bar-value">44</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">6px</span>
+      <span class="bar-track"><span class="bar-fill" style="width:47%"></span></span>
+      <span class="bar-value">50</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">8px</span>
+      <span class="bar-track"><span class="bar-fill" style="width:100%"></span></span>
+      <span class="bar-value">107</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">10px</span>
+      <span class="bar-track"><span class="bar-fill" style="width:19%"></span></span>
+      <span class="bar-value">20</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">11px</span>
+      <span class="bar-track"><span class="bar-fill" style="width:4%"></span></span>
+      <span class="bar-value">3</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">12px</span>
+      <span class="bar-track"><span class="bar-fill" style="width:27%"></span></span>
+      <span class="bar-value">29</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">14px</span>
+      <span class="bar-track"><span class="bar-fill" style="width:4%"></span></span>
+      <span class="bar-value">2</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">16px</span>
+      <span class="bar-track"><span class="bar-fill" style="width:9%"></span></span>
+      <span class="bar-value">10</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">20px</span>
+      <span class="bar-track"><span class="bar-fill" style="width:4%"></span></span>
+      <span class="bar-value">3</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">24px</span>
+      <span class="bar-track"><span class="bar-fill" style="width:12%"></span></span>
+      <span class="bar-value">13</span>
+    </div></div>
+    </article>
+  </div></main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-lead">
+        <div class="footer-brand">
+          <span class="brand-mark brand-mark-lg"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+          <p class="footer-wordmark">design-md<span>.</span>online<br><em>index</em></p>
+          <p class="footer-blurb">A field guide to design systems, written for humans and their agents.</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <p class="footer-heading">Library</p>
+            <a href="/#collection">All systems</a>
+            <a href="/#categories">Categories</a>
+            <a href="/insights/">Insights</a>
+            <a href="/#how">How it works</a>
+            <a href="/about/">About the index</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">Categories</p>
+            <a href="/category/ai-and-llm-platforms/">AI &amp; LLM Platforms</a><a href="/category/developer-tools-and-ides/">Developer Tools &amp; IDEs</a><a href="/category/backend-database-and-devops/">Backend, Database &amp; DevOps</a><a href="/category/productivity-and-saas/">Productivity &amp; SaaS</a><a href="/category/design-and-creative-tools/">Design &amp; Creative Tools</a><a href="/category/fintech-and-crypto/">Fintech &amp; Crypto</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">For agents</p>
+            <a href="/guides/design-md-for-ai-agents/">AI agent guide</a>
+            <a href="/llms.txt">llms.txt</a>
+            <a href="/data/systems.json">systems.json</a>
+            <a href="/sitemap.xml">sitemap.xml</a>
+            <a href="/design/stripe/DESIGN.md" download>Example DESIGN.md</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>An independent, open-source index of the awesome-design-md collection.</p>
+        <p>Brand names and design languages belong to their owners. Built for study, not imitation.</p>
+      </div>
+    </div>
+  </footer><div class="toast" role="status" aria-live="polite" data-toast></div><script src="/assets/app.js" defer></script></body></html>

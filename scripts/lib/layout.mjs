@@ -112,6 +112,8 @@ export function head(ctx, options) {
 export function header(ctx, active = "") {
   const links = [
     { href: "/#collection", label: "Library", key: "library" },
+    { href: "/insights/", label: "Insights", key: "insights" },
+    { href: "/guides/design-md-for-ai-agents/", label: "Guide", key: "guide" },
     { href: "/#how", label: "How it works", key: "how" },
     { href: "/about/", label: "About", key: "about" },
   ];
@@ -160,6 +162,7 @@ export function footer(ctx, categories = []) {
             <p class="footer-heading">Library</p>
             <a href="/#collection">All systems</a>
             <a href="/#categories">Categories</a>
+            <a href="/insights/">Insights</a>
             <a href="/#how">How it works</a>
             <a href="/about/">About the index</a>
           </div>
@@ -174,6 +177,7 @@ export function footer(ctx, categories = []) {
           </div>
           <div class="footer-col">
             <p class="footer-heading">For agents</p>
+            <a href="/guides/design-md-for-ai-agents/">AI agent guide</a>
             <a href="/llms.txt">llms.txt</a>
             <a href="/data/systems.json">systems.json</a>
             <a href="/sitemap.xml">sitemap.xml</a>

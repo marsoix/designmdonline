@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en" data-theme="light" class="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>design-md.online · DESIGN.md for AI Agents</title>
+  <meta name="description" content="A practical guide to using DESIGN.md with Cursor, Claude, OpenCode and v0: setup, copyable prompt patterns and 12 featured systems for consistent UI.">
+  <link rel="canonical" href="https://design-md.online/guides/design-md-for-ai-agents/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#f4efe4">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="design-md.online">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="design-md.online · DESIGN.md for AI Agents">
+  <meta property="og:description" content="A practical guide to using DESIGN.md with Cursor, Claude, OpenCode and v0: setup, copyable prompt patterns and 12 featured systems for consistent UI.">
+  <meta property="og:url" content="https://design-md.online/guides/design-md-for-ai-agents/">
+  <meta property="og:image" content="https://design-md.online/assets/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="design-md.online · DESIGN.md for AI Agents">
+  <meta name="twitter:description" content="A practical guide to using DESIGN.md with Cursor, Claude, OpenCode and v0: setup, copyable prompt patterns and 12 featured systems for consistent UI.">
+  <meta name="twitter:image" content="https://design-md.online/assets/og.png">
+  <meta name="twitter:image:alt" content="design-md.online - a field guide to design systems, written for humans and their agents.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://design-md.online/guides/design-md-for-ai-agents/#article","headline":"DESIGN.md for AI agents: a practical guide","description":"A practical guide to using DESIGN.md with Cursor, Claude, OpenCode and v0: setup, copyable prompt patterns and 12 featured systems for consistent UI.","url":"https://design-md.online/guides/design-md-for-ai-agents/","mainEntityOfPage":{"@id":"https://design-md.online/guides/design-md-for-ai-agents/#webpage"},"image":"https://design-md.online/assets/og.png","datePublished":"2026-12-15","dateModified":"2026-12-15","inLanguage":"en","author":{"@type":"Organization","name":"design-md.online","url":"https://design-md.online/"},"publisher":{"@type":"Organization","name":"design-md.online","url":"https://design-md.online/"},"about":["DESIGN.md","AI coding agents","UI consistency"],"mentions":[{"@type":"SoftwareSourceCode","name":"Linear DESIGN.md","url":"https://design-md.online/design/linear.app/"},{"@type":"SoftwareSourceCode","name":"Vercel DESIGN.md","url":"https://design-md.online/design/vercel/"},{"@type":"SoftwareSourceCode","name":"Stripe DESIGN.md","url":"https://design-md.online/design/stripe/"},{"@type":"SoftwareSourceCode","name":"Claude DESIGN.md","url":"https://design-md.online/design/claude/"},{"@type":"SoftwareSourceCode","name":"Raycast DESIGN.md","url":"https://design-md.online/design/raycast/"},{"@type":"SoftwareSourceCode","name":"Supabase DESIGN.md","url":"https://design-md.online/design/supabase/"},{"@type":"SoftwareSourceCode","name":"Notion DESIGN.md","url":"https://design-md.online/design/notion/"},{"@type":"SoftwareSourceCode","name":"Figma DESIGN.md","url":"https://design-md.online/design/figma/"},{"@type":"SoftwareSourceCode","name":"Framer DESIGN.md","url":"https://design-md.online/design/framer/"},{"@type":"SoftwareSourceCode","name":"Tailwind CSS DESIGN.md","url":"https://design-md.online/design/tailwindcss/"},{"@type":"SoftwareSourceCode","name":"GitHub DESIGN.md","url":"https://design-md.online/design/github/"},{"@type":"SoftwareSourceCode","name":"OpenAI DESIGN.md","url":"https://design-md.online/design/openai/"}]},{"@type":"BreadcrumbList","@id":"https://design-md.online/guides/design-md-for-ai-agents/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Index","item":"https://design-md.online/"},{"@type":"ListItem","position":2,"name":"DESIGN.md for AI agents","item":"https://design-md.online/guides/design-md-for-ai-agents/"}]}]}</script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("adm-theme");
+        var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.dataset.theme = theme;
+      } catch (error) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+        <span class="brand-type">design-md<span class="brand-dot">.</span>online</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/#collection">Library</a><a href="/insights/">Insights</a><a href="/guides/design-md-for-ai-agents/" aria-current="page">Guide</a><a href="/#how">How it works</a><a href="/about/">About</a>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <span class="theme-sun"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg></span>
+          <span class="theme-moon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg></span>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="menu-open"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+          <span class="menu-close"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </header><main id="main">
+  <div class="about container guide">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Index</a><span>/</span>
+      <span aria-current="page">DESIGN.md for AI agents</span>
+    </nav>
+
+    <header class="about-hero">
+      <p class="eyebrow eyebrow-pulse"><i></i> Guide · DESIGN.md for AI agents</p>
+      <h1>DESIGN.md<br><em>for AI agents.</em></h1>
+      <p class="about-lede">A practical guide to giving Cursor, Claude, OpenCode or v0 a consistent visual language: what goes in the file, where to attach it, and the prompts that keep output on-system.</p>
+    </header>
+
+    <section class="about-section about-two-col">
+      <div>
+        <p class="eyebrow">Why it works</p>
+        <h2>Context beats <em>adjectives.</em></h2>
+      </div>
+      <div class="about-prose">
+        <p>An agent asked for a “clean dashboard” has no way to know which grey you mean. A <code>DESIGN.md</code> turns taste into tokens: exact hex values, a type ramp, spacing steps, radii and component states. The agent stops guessing and starts following.</p>
+        <p>It is plain Markdown on purpose. Every tool below can read a file or a pasted block, so the same document works across editors, chat windows and app builders without a plugin. Start from a system in the <a href="/#collection">library</a> or browse the <a href="/insights/">insights</a> to see what the files contain.</p>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <p class="eyebrow">The loop</p>
+      <h2>Three steps, repeated.</h2>
+      <div class="about-grid">
+        <article class="about-card"><span class="about-num">01</span><h3>Choose</h3><p>Pick one system - not three. The file only works if it is the single visual source of truth.</p></article>
+        <article class="about-card"><span class="about-num">02</span><h3>Attach</h3><p>Put DESIGN.md at the project root and reference it in the first message of every session.</p></article>
+        <article class="about-card"><span class="about-num">03</span><h3>Constrain</h3><p>Ask for one screen at a time, then review the result against the tokens before asking for more.</p></article>
+      </div>
+    </section>
+
+    <section class="about-section about-two-col">
+      <div>
+        <p class="eyebrow">Tool setup</p>
+        <h2>Where to put <em>the file.</em></h2>
+      </div>
+      <div class="about-prose guide-tools">
+        <h3>Cursor</h3>
+        <p>Keep DESIGN.md at the repository root and reference it with <code>@DESIGN.md</code> in chat. For persistent behavior, add a project rule that makes reading it mandatory before UI edits.</p>
+        <pre class="guide-code"><code>Read DESIGN.md before touching any UI file.
+Treat its colors, type ramp, spacing and radii as the only allowed tokens.</code></pre>
+
+        <h3>Claude</h3>
+        <p>Attach the file to the project or paste it into the conversation, then point <code>CLAUDE.md</code> at it so every session starts with the same context.</p>
+        <pre class="guide-code"><code>DESIGN.md is the visual source of truth.
+Before writing components, quote the palette and type tokens you plan to use.</code></pre>
+
+        <h3>OpenCode</h3>
+        <p>Reference DESIGN.md from <code>AGENTS.md</code> or pass it in the session. Ask the agent to list the tokens it used after each change - it makes deviations obvious.</p>
+        <pre class="guide-code"><code>Read DESIGN.md, then build the settings screen.
+After the diff, list every token you used and flag anything outside the file.</code></pre>
+
+        <h3>v0</h3>
+        <p>v0 has no project file system: paste the DESIGN.md (or its Color, Typography and Components sections) into the prompt before describing the screen. Shorter files survive the context window better.</p>
+        <pre class="guide-code"><code>Use this DESIGN.md as the design system.
+Build a pricing page with three tiers.
+Do not invent colors, fonts or spacing outside the document.</code></pre>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <p class="eyebrow">Prompt patterns</p>
+      <h2>Copy these.</h2>
+      <div class="recipe-grid">
+        <article class="recipe">
+          <span class="recipe-tag">Build a screen</span>
+          <p>“Read DESIGN.md first. Build a pricing page with three tiers using only the tokens in the file. Keep one primary action per section and show me the palette you used.”</p>
+        </article>
+        <article class="recipe">
+          <span class="recipe-tag">Critique</span>
+          <p>“Compare this screenshot with DESIGN.md. List every deviation by section - color, type, spacing, radius - and propose the smallest fix for each. Do not redesign what already matches.”</p>
+        </article>
+        <article class="recipe">
+          <span class="recipe-tag">Extend the system</span>
+          <p>“Add a destructive confirmation dialog following the component rules. Reuse the existing radii and type styles. If a new token is unavoidable, propose it with a name and hex value instead of inventing one silently.”</p>
+        </article>
+        <article class="recipe">
+          <span class="recipe-tag">Handoff brief</span>
+          <p>“Summarize DESIGN.md as a five-bullet brief for another agent: palette roles, type ramp, spacing rhythm, shape language and the three rules that must never be broken.”</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section about-two-col">
+      <div>
+        <p class="eyebrow">Common mistakes</p>
+        <h2>What breaks <em>consistency.</em></h2>
+      </div>
+      <div class="about-prose">
+        <ul class="guide-list">
+          <li><strong>Mixing two systems.</strong> Two palettes produce a third, unintended one.</li>
+          <li><strong>Attaching the file late.</strong> Context added after the first component is usually ignored.</li>
+          <li><strong>Asking for the whole app.</strong> One screen per request keeps the token budget focused.</li>
+          <li><strong>Accepting silent substitutions.</strong> If the agent invents a hex value, ask it to justify or revert it.</li>
+          <li><strong>Never updating the file.</strong> When a real decision changes, edit DESIGN.md first, then the code.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <p class="eyebrow">12 systems worth studying</p>
+      <h2>Start <em>here.</em></h2>
+      <div class="category-links category-links-large">
+        <a href="/design/linear.app/"><b>Linear</b><span>Productivity &amp; SaaS</span></a><a href="/design/vercel/"><b>Vercel</b><span>Developer Tools &amp; IDEs</span></a><a href="/design/stripe/"><b>Stripe</b><span>Fintech &amp; Crypto</span></a><a href="/design/claude/"><b>Claude</b><span>AI &amp; LLM Platforms</span></a><a href="/design/raycast/"><b>Raycast</b><span>Developer Tools &amp; IDEs</span></a><a href="/design/supabase/"><b>Supabase</b><span>Backend, Database &amp; DevOps</span></a><a href="/design/notion/"><b>Notion</b><span>Productivity &amp; SaaS</span></a><a href="/design/figma/"><b>Figma</b><span>Design &amp; Creative Tools</span></a><a href="/design/framer/"><b>Framer</b><span>Design &amp; Creative Tools</span></a><a href="/design/tailwindcss/"><b>Tailwind CSS</b><span>Developer Tools &amp; IDEs</span></a><a href="/design/github/"><b>GitHub</b><span>Developer Tools &amp; IDEs</span></a><a href="/design/openai/"><b>OpenAI</b><span>AI &amp; LLM Platforms</span></a>
+      </div>
+    </section>
+
+    <section class="about-cta">
+      <h2>Pick one. <em>Paste it.</em></h2>
+      <p>Every system in the library is a complete DESIGN.md you can copy, download and hand to an agent.</p>
+      <a class="button button-primary" href="/#collection">Browse the library <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+    </section>
+  </div></main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-lead">
+        <div class="footer-brand">
+          <span class="brand-mark brand-mark-lg"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></span>
+          <p class="footer-wordmark">design-md<span>.</span>online<br><em>index</em></p>
+          <p class="footer-blurb">A field guide to design systems, written for humans and their agents.</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <p class="footer-heading">Library</p>
+            <a href="/#collection">All systems</a>
+            <a href="/#categories">Categories</a>
+            <a href="/insights/">Insights</a>
+            <a href="/#how">How it works</a>
+            <a href="/about/">About the index</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">Categories</p>
+            <a href="/category/ai-and-llm-platforms/">AI &amp; LLM Platforms</a><a href="/category/developer-tools-and-ides/">Developer Tools &amp; IDEs</a><a href="/category/backend-database-and-devops/">Backend, Database &amp; DevOps</a><a href="/category/productivity-and-saas/">Productivity &amp; SaaS</a><a href="/category/design-and-creative-tools/">Design &amp; Creative Tools</a><a href="/category/fintech-and-crypto/">Fintech &amp; Crypto</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-heading">For agents</p>
+            <a href="/guides/design-md-for-ai-agents/">AI agent guide</a>
+            <a href="/llms.txt">llms.txt</a>
+            <a href="/data/systems.json">systems.json</a>
+            <a href="/sitemap.xml">sitemap.xml</a>
+            <a href="/design/stripe/DESIGN.md" download>Example DESIGN.md</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>An independent, open-source index of the awesome-design-md collection.</p>
+        <p>Brand names and design languages belong to their owners. Built for study, not imitation.</p>
+      </div>
+    </div>
+  </footer><div class="toast" role="status" aria-live="polite" data-toast></div><script src="/assets/app.js" defer></script></body></html>

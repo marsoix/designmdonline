@@ -210,14 +210,18 @@ if (!fs.existsSync(DIST)) {
     }
 
     if (!noindex) {
-      const requiredTypes =
-        relative === "index.html"
-          ? ["WebSite", "CollectionPage", "ItemList"]
-          : /^category\//.test(relative) || relative === "categories/index.html"
-            ? ["CollectionPage", "ItemList", "BreadcrumbList"]
-            : /^design\/.+\/index\.html$/.test(relative)
-              ? ["SoftwareSourceCode", "BreadcrumbList"]
-              : [];
+      let requiredTypes = [];
+      if (relative === "index.html") {
+        requiredTypes = ["WebSite", "CollectionPage", "ItemList"];
+      } else if (/^category\//.test(relative) || relative === "categories/index.html") {
+        requiredTypes = ["CollectionPage", "ItemList", "BreadcrumbList"];
+      } else if (relative === "insights/index.html") {
+        requiredTypes = ["CollectionPage", "Dataset", "BreadcrumbList"];
+      } else if (relative === "guides/design-md-for-ai-agents/index.html") {
+        requiredTypes = ["TechArticle", "BreadcrumbList"];
+      } else if (/^design\/.+\/index\.html$/.test(relative)) {
+        requiredTypes = ["SoftwareSourceCode", "BreadcrumbList"];
+      }
       for (const type of requiredTypes) {
         if (!jsonLdTypes.has(type)) error(`${relative}: JSON-LD missing ${type}`);
       }
