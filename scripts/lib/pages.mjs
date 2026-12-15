@@ -274,7 +274,7 @@ export function homePage(ctx) {
   </section>`;
 
   return page(ctx, {
-    title: `Design Systems Library: ${ctx.systems.length} DESIGN.md Files · design-md.online`,
+    title: `design-md.online · ${ctx.systems.length} Design Systems in DESIGN.md`,
     description:
       `Browse ${ctx.systems.length} real-world design systems as DESIGN.md files: colors, typography, spacing and component rules for AI coding agents. Copy or download free.`,
     pathname: "/",
@@ -371,13 +371,13 @@ export function detailPage(ctx, system) {
   const fontLink = allFontsLink(system.googleFonts);
   const prompt = docPrompt(system);
   const base = sentence(system.tagline);
-  const extra = ` ${system.colorCount} colors, the type ramp and components. Copy or download the DESIGN.md.`;
+  const extra = ` ${system.colorCount} color tokens, ${system.typeStyleCount} type styles. Copy or download the DESIGN.md.`;
   const description =
-    base.length + extra.length <= 160
+    base.length + extra.length <= 158
       ? base + extra
-      : base.length <= 160
+      : base.length <= 158
         ? base
-        : clampText(base, 160);
+        : clampText(base, 158);
 
   const content = `
   <div class="detail container">
@@ -528,7 +528,7 @@ export function detailPage(ctx, system) {
   </div>`;
 
   return page(ctx, {
-    title: `${system.name} Design System & DESIGN.md`,
+    title: `${system.name} · ${system.category} DESIGN.md`,
     description,
     pathname: system.pagePath,
     content,
@@ -756,7 +756,7 @@ export function categoriesPage(ctx) {
   </div>`;
 
   return page(ctx, {
-    title: `All Design System Categories (${ctx.categories.length})`,
+    title: `design-md.online · Design System Categories (${ctx.categories.length})`,
     description: clampText(
       `Browse ${ctx.systems.length} design systems by category: AI, developer tools, SaaS, fintech, commerce, media, automotive and more. Every entry includes a copyable DESIGN.md.`,
     ),
@@ -826,7 +826,7 @@ export function categoryPage(ctx, category) {
   </div>`;
 
   return page(ctx, {
-    title: `${category.name} Design Systems (${category.count})`,
+    title: `design-md.online · ${category.name} (${countLabel(category.count, "system")})`,
     description: clampText(
       `Explore ${category.count} ${category.name} design systems as DESIGN.md files: exact colors, typography, spacing and component rules you can copy into a project or prompt an AI agent with.`,
     ),

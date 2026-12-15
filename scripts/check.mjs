@@ -66,6 +66,7 @@ if (!fs.existsSync(DIST)) {
   const files = walk(DIST);
   const htmlFiles = files.filter((file) => file.endsWith(".html"));
   const titles = new Map();
+  const descriptions = new Map();
   const canonicals = new Map();
   let externalAnchors = 0;
 
@@ -122,9 +123,20 @@ if (!fs.existsSync(DIST)) {
     if (!description) {
       error(`${relative}: missing meta description`);
     } else {
+      if (descriptions.has(description)) {
+        error(`Duplicate description in ${descriptions.get(description)} and ${relative}`);
+      }
+      descriptions.set(description, relative);
       if (description.length < 50) error(`${relative}: description is ${description.length} chars`);
       else if (description.length > 170) warn(`${relative}: description is ${description.length} chars`);
       if (description.length > 200) error(`${relative}: description is ${description.length} chars`);
+      if (relative === "index.html" && (description.length < 140 || description.length > 158)) {
+        error(`home: description is ${description.length} chars (expected 140-158)`);
+      }
+    }
+
+    for (const tag of html.matchAll(/<img\b[^>]*>/g)) {
+      if (!/\balt="[^"]*"/.test(tag[0])) error(`${relative}: <img> without alt`);
     }
 
     if (!noindex) {
@@ -142,14 +154,72 @@ if (!fs.existsSync(DIST)) {
       if ((html.match(/<h1\b/g) || []).length !== 1) {
         error(`${relative}: expected exactly one <h1>`);
       }
+
+      const headings = [...html.matchAll(/<h([1-4])\b/g)].map((match) => Number(match[1]));
+      if (headings[0] !== 1) {
+        error(`${relative}: first heading is h${headings[0] || "none"}`);
+      }
+      for (let index = 1; index < headings.length; index++) {
+        if (headings[index] > headings[index - 1] + 1) {
+          error(
+            `${relative}: heading jump h${headings[index - 1]} -> h${headings[index]}`,
+          );
+        }
+      }
+
+      const meta = (name) =>
+        html.match(
+          new RegExp(`<meta (?:property|name)="${name}" content="([^"]*)">`),
+        )?.[1];
+      for (const key of [
+        "og:title",
+        "og:description",
+        "og:type",
+        "og:url",
+        "og:image",
+        "og:site_name",
+        "twitter:card",
+        "twitter:title",
+        "twitter:description",
+        "twitter:image",
+      ]) {
+        if (!meta(key)) error(`${relative}: missing ${key}`);
+      }
+      if (meta("og:url") && canonical && meta("og:url") !== canonical) {
+        error(`${relative}: og:url ${meta("og:url")} != canonical ${canonical}`);
+      }
+      for (const key of ["og:image", "twitter:image"]) {
+        const value = meta(key);
+        if (value && !value.startsWith(`${BASE}/`)) {
+          error(`${relative}: ${key} is not absolute on ${BASE}: ${value}`);
+        }
+      }
     }
 
+    const jsonLdTypes = new Set();
     for (const match of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
       try {
         const data = JSON.parse(match[1]);
         if (!data["@context"]) error(`${relative}: JSON-LD without @context`);
+        for (const node of data["@graph"] || [data]) {
+          if (node["@type"]) jsonLdTypes.add(node["@type"]);
+        }
       } catch (parseError) {
         error(`${relative}: invalid JSON-LD (${parseError.message})`);
+      }
+    }
+
+    if (!noindex) {
+      const requiredTypes =
+        relative === "index.html"
+          ? ["WebSite", "CollectionPage", "ItemList"]
+          : /^category\//.test(relative) || relative === "categories/index.html"
+            ? ["CollectionPage", "ItemList", "BreadcrumbList"]
+            : /^design\/.+\/index\.html$/.test(relative)
+              ? ["SoftwareSourceCode", "BreadcrumbList"]
+              : [];
+      for (const type of requiredTypes) {
+        if (!jsonLdTypes.has(type)) error(`${relative}: JSON-LD missing ${type}`);
       }
     }
   }
@@ -183,6 +253,24 @@ if (!fs.existsSync(DIST)) {
     for (const [canonical, file] of canonicals) {
       if (!seen.has(canonical)) error(`sitemap: ${canonical} (${file}) is missing`);
     }
+  }
+
+  /* Robots & social image ------------------------------------------------ */
+
+  const robotsPath = path.join(DIST, "robots.txt");
+  if (!fs.existsSync(robotsPath)) {
+    error("dist/robots.txt is missing");
+  } else {
+    const robots = fs.readFileSync(robotsPath, "utf8");
+    if (!/^User-agent: \*/m.test(robots)) error("robots.txt: missing User-agent: *");
+    if (!/^Allow: \//m.test(robots)) error("robots.txt: missing Allow: /");
+    if (!robots.includes(`Sitemap: ${BASE}/sitemap.xml`)) {
+      error(`robots.txt: missing Sitemap: ${BASE}/sitemap.xml`);
+    }
+  }
+
+  if (!fs.existsSync(path.join(DIST, "assets", "og.png"))) {
+    error("OG image missing: dist/assets/og.png");
   }
 
   console.log(
