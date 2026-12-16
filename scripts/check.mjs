@@ -18,6 +18,14 @@ const warnings = [];
 const error = (message) => errors.push(message);
 const warn = (message) => warnings.push(message);
 
+const decodeEntities = (value) =>
+  String(value)
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'");
+
 function walk(dir, files = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const full = path.join(dir, entry.name);
@@ -119,14 +127,16 @@ if (!fs.existsSync(DIST)) {
     if (!title) {
       error(`${relative}: missing <title>`);
     } else {
-      const value = title.replace(/\s+/g, " ").trim();
+      const value = decodeEntities(title.replace(/\s+/g, " ").trim());
       if (titles.has(value)) error(`Duplicate title "${value}" in ${titles.get(value)} and ${relative}`);
       titles.set(value, relative);
       if (value.length > 90) error(`${relative}: title is ${value.length} chars`);
       else if (value.length > 68) warn(`${relative}: title is ${value.length} chars`);
     }
 
-    const description = html.match(/<meta name="description" content="([^"]*)"/)?.[1];
+    const description = decodeEntities(
+      html.match(/<meta name="description" content="([^"]*)"/)?.[1] || "",
+    );
     if (!description) {
       error(`${relative}: missing meta description`);
     } else {
@@ -226,8 +236,12 @@ if (!fs.existsSync(DIST)) {
         requiredTypes = ["CollectionPage", "Dataset", "BreadcrumbList"];
       } else if (relative === "guides/design-md-for-ai-agents/index.html") {
         requiredTypes = ["TechArticle", "BreadcrumbList"];
+      } else if (relative === "contact/index.html") {
+        requiredTypes = ["ContactPage", "BreadcrumbList"];
+      } else if (relative === "privacy/index.html" || relative === "legal/index.html") {
+        requiredTypes = ["WebPage", "BreadcrumbList"];
       } else if (/^design\/.+\/index\.html$/.test(relative)) {
-        requiredTypes = ["SoftwareSourceCode", "BreadcrumbList"];
+        requiredTypes = ["TechArticle", "SoftwareSourceCode", "BreadcrumbList"];
       }
       for (const type of requiredTypes) {
         if (!jsonLdTypes.has(type)) error(`${relative}: JSON-LD missing ${type}`);

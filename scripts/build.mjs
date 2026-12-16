@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { loadSystems } from "./lib/data.mjs";
-import { homePage, detailPage, aboutPage, notFoundPage, categoryPage, categoriesPage, insightsPage, guidePage } from "./lib/pages.mjs";
+import { homePage, detailPage, aboutPage, notFoundPage, categoryPage, categoriesPage, insightsPage, guidePage, contactPage, privacyPage, legalNoticePage } from "./lib/pages.mjs";
 import { computeInsights } from "./lib/insights.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
@@ -168,6 +168,9 @@ function buildSitemap(ctx) {
       changefreq: "monthly",
       priority: "0.7",
     },
+    { loc: `${baseUrl}/contact/`, changefreq: "yearly", priority: "0.3" },
+    { loc: `${baseUrl}/privacy/`, changefreq: "yearly", priority: "0.3" },
+    { loc: `${baseUrl}/legal/`, changefreq: "yearly", priority: "0.3" },
     ...ctx.systems.map((system) => ({
       loc: `${baseUrl}${system.pagePath}`,
       changefreq: "monthly",
@@ -233,6 +236,9 @@ function build() {
   }
   write("insights/index.html", insightsPage(ctx, computeInsights(systems, categories)));
   write("guides/design-md-for-ai-agents/index.html", guidePage(ctx));
+  write("contact/index.html", contactPage(ctx));
+  write("privacy/index.html", privacyPage(ctx));
+  write("legal/index.html", legalNoticePage(ctx));
   write("about/index.html", aboutPage(ctx));
   write("404.html", notFoundPage(ctx));
   write("design/index.html", buildRedirect());
@@ -246,6 +252,11 @@ function build() {
   fs.cpSync(path.join(SITE_DIR, "assets"), path.join(OUT, "assets"), {
     recursive: true,
   });
+
+  const adsTxt = path.join(SITE_DIR, "ads.txt");
+  if (fs.existsSync(adsTxt)) {
+    write("ads.txt", fs.readFileSync(adsTxt));
+  }
 
   write("data/systems.json", buildSystemsJson(ctx));
   write("llms.txt", buildLlms(ctx));
@@ -278,7 +289,7 @@ function build() {
 `,
   );
 
-  const pageCount = systems.length + categories.length + 7;
+  const pageCount = systems.length + categories.length + 10;
   const seconds = ((Date.now() - started) / 1000).toFixed(1);
   console.log(
     `Built ${pageCount} HTML pages, ${systems.length} raw files, ${categories.length} categories in ${seconds}s → dist/`,

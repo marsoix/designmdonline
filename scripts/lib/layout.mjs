@@ -51,9 +51,9 @@ export function head(ctx, options) {
     noindex = false,
   } = options;
   const canonical = `${ctx.baseUrl}${pathname === "/" ? "/" : pathname}`;
-  const fullTitle = title.includes(SITE.name)
-    ? title
-    : `${title} — ${SITE.name}`;
+  const withBrand = `${title} — ${SITE.name}`;
+  const fullTitle =
+    title.includes(SITE.name) || withBrand.length > 66 ? title : withBrand;
   const fontHref =
     "https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap";
   const fontLinks = [
@@ -188,6 +188,12 @@ export function footer(ctx, categories = []) {
       <div class="footer-bottom">
         <p>An independent, open-source index of the awesome-design-md collection.</p>
         <p>Brand names and design languages belong to their owners. Built for study, not imitation.</p>
+      </div>
+      <div class="footer-legal">
+        <a href="/about/">About</a><span>·</span>
+        <a href="/contact/">Contact</a><span>·</span>
+        <a href="/privacy/">Privacy</a><span>·</span>
+        <a href="/legal/">Legal</a>
       </div>
     </div>
   </footer>`;

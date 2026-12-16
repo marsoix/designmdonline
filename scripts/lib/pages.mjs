@@ -60,6 +60,27 @@ function breadcrumbJsonLd(ctx, trail) {
   };
 }
 
+function overviewItem(label, value, note) {
+  const isHex = /^#[0-9a-f]{3,8}$/i.test(value);
+  return `<div class="overview-item">
+    <span class="overview-label">${esc(label)}</span>
+    <span class="overview-value">${isHex ? `<i class="overview-swatch" style="background:${esc(value)}"></i>` : ""}${esc(value)}</span>
+    <span class="overview-note">${esc(note)}</span>
+  </div>`;
+}
+
+function overviewJsonLd(ctx, pathname, name, description, type = "WebPage") {
+  return {
+    "@type": type,
+    "@id": `${ctx.baseUrl}${pathname}#webpage`,
+    name,
+    description,
+    url: `${ctx.baseUrl}${pathname}`,
+    isPartOf: { "@id": `${ctx.baseUrl}/#website` },
+    inLanguage: "en",
+  };
+}
+
 function categoryPath(category) {
   return `/category/${category.slug}/`;
 }
@@ -395,14 +416,21 @@ export function detailPage(ctx, system) {
   );
   const fontLink = allFontsLink(system.googleFonts);
   const prompt = docPrompt(system);
-  const base = sentence(system.tagline);
-  const extra = ` ${system.colorCount} color tokens, ${system.typeStyleCount} type styles. Copy or download the DESIGN.md.`;
-  const description =
-    base.length + extra.length <= 158
-      ? base + extra
-      : base.length <= 158
-        ? base
-        : clampText(base, 158);
+  const displayFamily = system.fonts.display?.family || "System Sans";
+  const bodyFamily = system.fonts.body?.family || displayFamily;
+  const typeSizes = system.typographyStyles
+    .map((style) => style.sizePx)
+    .filter((size) => Number.isFinite(size) && size > 0);
+  const minType = typeSizes.length ? Math.min(...typeSizes) : null;
+  const maxType = typeSizes.length ? Math.max(...typeSizes) : null;
+  const typeRange =
+    minType && maxType ? `${minType}-${maxType}px` : "a compact ramp";
+  const hasPill = system.radii.some((token) => /9999|pill/i.test(token.value));
+  const description = clampText(
+    `Explore the ${system.name} design system (DESIGN.md). Copy ${system.theme.primary} hex tokens, the ${displayFamily} type scale and UI rules for AI agents and frontend teams.`,
+    160,
+  );
+  const summary = `${system.name} design system (${system.category}): primary ${system.theme.primary}, canvas ${system.theme.canvas}, ink ${system.theme.ink}, display ${displayFamily}, body ${bodyFamily}, radius ${system.theme.radius}px, ${system.colorCount} colors, ${system.typeStyleCount} type styles. https://design-md.online${system.pagePath}`;
 
   const content = `
   <div class="detail container">
@@ -451,6 +479,30 @@ export function detailPage(ctx, system) {
       <a href="#document"><span>DESIGN.md</span><b>Copy · Download</b></a>
     </nav>
 
+    <section class="token-section overview-section" id="overview">
+      ${sectionHead({
+        index: "00",
+        eyebrow: "Quick overview",
+        title: "The system <em>at a glance.</em>",
+        lead: "The tokens that define the look, pulled straight from the file.",
+      })}
+      <div class="overview-grid">
+        ${overviewItem("Primary", system.theme.primary, "actions and active states")}
+        ${overviewItem("Canvas", system.theme.canvas, "page background")}
+        ${overviewItem("Ink", system.theme.ink, "body text")}
+        ${overviewItem("Surface", system.theme.surface, "raised panels")}
+        ${overviewItem("Display type", displayFamily, maxType ? `${maxType}px max` : "headlines")}
+        ${overviewItem("Body type", bodyFamily, typeRange)}
+        ${overviewItem("Radius", `${system.theme.radius}px`, hasPill ? "pill buttons" : "soft corners")}
+        ${overviewItem("Mode", system.theme.mode, `${system.colorCount} colors · ${system.typeStyleCount} type styles`)}
+      </div>
+      <div class="overview-actions">
+        <button class="button button-primary button-sm" type="button" data-copy-url="${esc(system.rawPath)}">${icon("copy")} Copy DESIGN.md</button>
+        <button class="button button-ghost button-sm" type="button" data-copy-text="${esc(summary)}">${icon("copy")} Copy summary</button>
+        <a class="button button-ghost button-sm" href="#document">${icon("file")} Read the file</a>
+      </div>
+    </section>
+
     <section class="specimen-section" aria-label="Live specimen">
       ${specimenStage(system)}
     </section>
@@ -494,9 +546,66 @@ export function detailPage(ctx, system) {
       </div>
     </section>
 
-    <section class="doc-block" id="document">
+    <section class="token-section" id="layout-guide">
       ${sectionHead({
         index: "04",
+        eyebrow: "Layout &amp; components",
+        title: "How to <em>apply it.</em>",
+        lead: `Practical rules for composing ${system.name}-style interfaces from the tokens in the file.`,
+      })}
+      <div class="editorial-grid">
+        <article class="editorial-card">
+          <h3>Navigation &amp; sidebar</h3>
+          <p>Keep navigation on <code>${esc(system.theme.canvas)}</code> with a single <code>${esc(system.theme.line)}</code> hairline. Mark the active item with <code>${esc(system.theme.primary)}</code> text or a 2px underline - not a filled block. In ${esc(system.theme.mode.toLowerCase())} mode, the sidebar is one surface step from the canvas.</p>
+        </article>
+        <article class="editorial-card">
+          <h3>Type hierarchy</h3>
+          <p>Titles use <strong>${esc(displayFamily)}</strong>${maxType ? ` up to ${maxType}px` : ""}; body uses <strong>${esc(bodyFamily)}</strong> across ${esc(typeRange)}. Keep one display size per screen and let spacing, not extra weights, create hierarchy.</p>
+        </article>
+        <article class="editorial-card">
+          <h3>Cards &amp; surfaces</h3>
+          <p>Cards sit on <code>${esc(system.theme.surface)}</code> over <code>${esc(system.theme.canvas)}</code>, with a 1px <code>${esc(system.theme.line)}</code> border and ${esc(system.theme.radius)}px corners. Prefer spacing and borders to shadows; reserve elevation for menus and dialogs.</p>
+        </article>
+        <article class="editorial-card">
+          <h3>Buttons &amp; states</h3>
+          <p>Primary actions use <code>${esc(system.theme.primary)}</code> with <code>${esc(system.theme.onPrimary)}</code> text; secondary actions stay outlined or text-only in <code>${esc(system.theme.ink)}</code>. One filled button per viewport is the rule.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="token-section" id="use-cases">
+      ${sectionHead({
+        index: "05",
+        eyebrow: "Use it with AI",
+        title: "Prompt, <em>then build.</em>",
+        lead: "Two ways to put this file to work: an agent prompt and a frontend theme.",
+      })}
+      <div class="editorial-grid editorial-grid-2">
+        <article class="editorial-card">
+          <h3>For a coding agent</h3>
+          <p>Attach <code>DESIGN.md</code> at the project root and ask for one screen at a time.</p>
+          <pre class="mini-code"><code>Read DESIGN.md first. Build a settings page
+using only its tokens. After the diff, list
+every token you used and flag anything new.</code></pre>
+          <a class="text-link" href="#document">Open the agent prompt ${icon("arrow")}</a>
+        </article>
+        <article class="editorial-card">
+          <h3>For Tailwind or CSS</h3>
+          <p>Map the file to a theme before writing components.</p>
+          <pre class="mini-code"><code>:root {
+  --primary: ${esc(system.theme.primary)};
+  --canvas: ${esc(system.theme.canvas)};
+  --ink: ${esc(system.theme.ink)};
+  --radius: ${esc(system.theme.radius)}px;
+  --font-display: ${esc(displayFamily)};
+}</code></pre>
+        </article>
+      </div>
+    </section>
+
+    <section class="doc-block" id="document">
+      ${sectionHead({
+        index: "06",
         eyebrow: "The source",
         title: "Read the <em>file.</em>",
         lead: `The complete DESIGN.md behind ${system.name}, rendered for reading — or copy the raw Markdown for your agent.`,
@@ -553,7 +662,7 @@ export function detailPage(ctx, system) {
   </div>`;
 
   return page(ctx, {
-    title: `${system.name} · ${system.category} DESIGN.md`,
+    title: `${system.name} Design System (DESIGN.md) | Colors & UI Tokens`,
     description,
     pathname: system.pagePath,
     content,
@@ -563,6 +672,46 @@ export function detailPage(ctx, system) {
     jsonLd: {
       "@context": "https://schema.org",
       "@graph": [
+        overviewJsonLd(
+          ctx,
+          system.pagePath,
+          `${system.name} design system`,
+          system.tagline,
+        ),
+        {
+          "@type": "TechArticle",
+          "@id": `${ctx.baseUrl}${system.pagePath}#article`,
+          headline: `${system.name} Design System & DESIGN.md`,
+          description,
+          url: `${ctx.baseUrl}${system.pagePath}`,
+          mainEntityOfPage: { "@id": `${ctx.baseUrl}${system.pagePath}#webpage` },
+          image: `${ctx.baseUrl}/assets/og.png`,
+          datePublished: ctx.date,
+          dateModified: ctx.date,
+          inLanguage: "en",
+          author: {
+            "@type": "Organization",
+            name: SITE.name,
+            url: `${ctx.baseUrl}/`,
+          },
+          publisher: {
+            "@type": "Organization",
+            name: SITE.name,
+            url: `${ctx.baseUrl}/`,
+          },
+          about: { "@type": "Thing", name: system.category },
+          mainEntity: { "@id": `${ctx.baseUrl}${system.pagePath}#design-md` },
+          keywords: [
+            system.name,
+            "design system",
+            "DESIGN.md",
+            system.category,
+            displayFamily,
+            bodyFamily,
+          ]
+            .filter(Boolean)
+            .join(", "),
+        },
         {
           "@type": "SoftwareSourceCode",
           "@id": `${ctx.baseUrl}${system.pagePath}#design-md`,
@@ -583,16 +732,6 @@ export function detailPage(ctx, system) {
             contentUrl: `${ctx.baseUrl}${system.rawPath}`,
             encodingFormat: "text/markdown",
           },
-          keywords: [
-            system.name,
-            "design system",
-            "DESIGN.md",
-            system.category,
-            system.fonts.display?.family,
-            system.fonts.body?.family,
-          ]
-            .filter(Boolean)
-            .join(", "),
         },
         breadcrumbJsonLd(ctx, [
           { name: "Index", path: "/" },
@@ -1270,5 +1409,174 @@ Do not invent colors, fonts or spacing outside the document.</code></pre>
         ]),
       ],
     },
+  });
+}
+
+/* -------------------------------------------------------------------------- */
+/* Legal pages                                                                */
+/* -------------------------------------------------------------------------- */
+
+function legalPage(ctx, { slug, name, title, description, hero, em, type, sections, updated = false }) {
+  const pathname = `/${slug}/`;
+  const content = `
+  <div class="about container legal-page">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Index</a><span>/</span>
+      <span aria-current="page">${esc(name)}</span>
+    </nav>
+    <header class="about-hero">
+      <p class="eyebrow eyebrow-pulse"><i></i> ${esc(name)}</p>
+      <h1>${hero}<br><em>${em}</em></h1>
+      <p class="about-lede">${esc(description)}</p>
+      ${updated ? `<p class="legal-date">Last updated: ${ctx.date}</p>` : ""}
+    </header>
+    ${sections.join("")}
+  </div>`;
+
+  return page(ctx, {
+    title,
+    description,
+    pathname,
+    content,
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        overviewJsonLd(ctx, pathname, name, description, type),
+        breadcrumbJsonLd(ctx, [
+          { name: "Index", path: "/" },
+          { name, path: pathname },
+        ]),
+      ],
+    },
+  });
+}
+
+export function contactPage(ctx) {
+  const sections = [
+    `<section class="about-section about-two-col">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>One address, <em>no forms.</em></h2>
+      </div>
+      <div class="about-prose">
+        <p>For corrections, missing brands, takedown requests or data questions, write to:</p>
+        <p class="contact-address"><code>contact@design-md.online</code> <button class="copy-btn" type="button" data-copy-text="contact@design-md.online">${icon("copy")}<span>Copy</span></button></p>
+        <p>Please include the URL of the page you are writing about. We usually answer within a few business days.</p>
+        <ul class="guide-list">
+          <li><strong>Corrections</strong> - a wrong hex value, font, category or broken link.</li>
+          <li><strong>Rights holders</strong> - review or removal of a brand entry.</li>
+          <li><strong>Privacy</strong> - access or deletion questions about server logs.</li>
+        </ul>
+      </div>
+    </section>`,
+    `<section class="about-section about-two-col">
+      <div>
+        <p class="eyebrow">What this site is</p>
+        <h2>Independent, <em>not official.</em></h2>
+      </div>
+      <div class="about-prose">
+        <p>design-md.online is an independent index of DESIGN.md analyses. It is not affiliated with, endorsed by or sponsored by the brands listed, and all trademarks belong to their owners. Read the <a href="/legal/">legal notice</a> and the <a href="/privacy/">privacy policy</a>.</p>
+      </div>
+    </section>`,
+  ];
+  return legalPage(ctx, {
+    slug: "contact",
+    name: "Contact",
+    title: "design-md.online · Contact",
+    description:
+      "Contact design-md.online for corrections, missing brands, takedown requests or privacy questions. One email address, no forms and no accounts.",
+    hero: "Say <em>hello,</em>",
+    em: "or flag a fix.",
+    type: "ContactPage",
+    sections,
+  });
+}
+
+export function privacyPage(ctx) {
+  const sections = [
+    `<section class="about-section about-two-col">
+      <div>
+        <p class="eyebrow">Privacy policy</p>
+        <h2>What we <em>collect.</em></h2>
+      </div>
+      <div class="about-prose">
+        <p>design-md.online is a static site. There are no accounts, comments, contact forms or tracking scripts.</p>
+
+        <h3>Data stored on your device</h3>
+        <p>Your light or dark preference is saved in <code>localStorage</code> under <code>adm-theme</code>. It never leaves your browser; clear site data to remove it.</p>
+
+        <h3>Data processed when you visit</h3>
+        <ul class="guide-list">
+          <li><strong>Hosting</strong> - Cloudflare Pages processes IP addresses, user agents and request paths to deliver pages and stop abuse. Policy: https://www.cloudflare.com/privacypolicy/</li>
+          <li><strong>Fonts</strong> - pages load web fonts from Google Fonts, so Google receives your IP address when the fonts are fetched. Policy: https://policies.google.com/privacy</li>
+          <li><strong>Analytics</strong> - none. This site sets no cookies.</li>
+        </ul>
+
+        <h3>Advertising</h3>
+        <p>If advertising is enabled (for example Google AdSense), ad providers may use cookies or similar technologies to serve and measure ads. How Google uses data: https://policies.google.com/technologies/ads - manage preferences at https://adssettings.google.com. Where required, a consent prompt appears before non-essential cookies are set.</p>
+
+        <h3>Your choices</h3>
+        <p>You can block font or ad requests with a browser extension or content blocker. Because the site sets no cookies, there is nothing else to opt out of.</p>
+
+        <h3>Contact</h3>
+        <p>Questions or deletion requests: <code>contact@design-md.online</code>.</p>
+      </div>
+    </section>`,
+  ];
+  return legalPage(ctx, {
+    slug: "privacy",
+    name: "Privacy Policy",
+    title: "design-md.online · Privacy Policy",
+    description:
+      "No accounts, no analytics and no site cookies. What design-md.online processes: theme preference, Cloudflare hosting logs, web fonts and ad partners when ads are enabled.",
+    hero: "Privacy, <em>in plain</em>",
+    em: "language.",
+    type: "WebPage",
+    sections,
+    updated: true,
+  });
+}
+
+export function legalNoticePage(ctx) {
+  const sections = [
+    `<section class="about-section about-two-col">
+      <div>
+        <p class="eyebrow">Legal notice</p>
+        <h2>Informational <em>reference.</em></h2>
+      </div>
+      <div class="about-prose">
+        <p>design-md.online publishes independent studies of public design languages as plain-text DESIGN.md files. It is an informational and educational reference, not an official brand resource.</p>
+
+        <h3>Trademarks</h3>
+        <p>Brand names, logos and design languages belong to their respective owners. Their appearance here describes a public visual language for study and prototyping; it does not imply affiliation, endorsement or partnership.</p>
+
+        <h3>Accuracy</h3>
+        <p>Tokens are transcribed from public interfaces and may differ from current production values. Nothing is guaranteed - verify against the official brand guidelines before commercial use.</p>
+
+        <h3>Use of the files</h3>
+        <p>DESIGN.md files are provided for learning and prototyping. Do not present them as official brand kits or use them to impersonate a company. Where a source repository declares a license, that license governs the file.</p>
+
+        <h3>Advertising</h3>
+        <p>This site may display third-party advertising. Ads are served by the ad network and do not influence which systems are catalogued or how they are described.</p>
+
+        <h3>Rights holder requests</h3>
+        <p>If you own a listed brand and want an entry corrected or removed, write to <code>contact@design-md.online</code> with the URL. We act in good faith and remove on request.</p>
+
+        <h3>Third-party resources</h3>
+        <p>The site loads web fonts from Google Fonts and may load ad resources; it is not responsible for third-party services or their terms.</p>
+      </div>
+    </section>`,
+  ];
+  return legalPage(ctx, {
+    slug: "legal",
+    name: "Legal Notice",
+    title: "design-md.online · Legal Notice",
+    description:
+      "Legal notice for design-md.online: an independent, unofficial reference of DESIGN.md studies. Trademarks belong to their owners and no affiliation is implied.",
+    hero: "The <em>fine</em>",
+    em: "print.",
+    type: "WebPage",
+    sections,
+    updated: true,
   });
 }
